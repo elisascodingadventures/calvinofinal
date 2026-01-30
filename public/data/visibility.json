@@ -1,0 +1,922 @@
+{
+  "memo_title": "VISIBILITY",
+  "arguments": [
+    {
+      "id": "A1",
+      "claim": "Literature depends on a specifically visual imagination (“mental cinema”) that operates alongside—and often prior to—verbal invention.",
+      "summary": "Starting from Dante (and reinforced by Loyola’s Spiritual Exercises), Calvino treats the mind as continually projecting images. In literature, a writer must visualize not only what characters ‘see’ but also dreams, memories, metaphors, and reported scenes. This establishes visibility as a foundational literary power, not a secondary ornament to language."
+    },
+    {
+      "id": "A2",
+      "claim": "Modern imaginative images arrive as semi-autonomous “givens” (from unconscious, memory, epiphany, etc.) that exceed authorial control, yet demand shaping.",
+      "summary": "Once literature is no longer grounded in divine authority or fixed tradition, the origin of images becomes a problem: images ‘rain down’ into the mind from sources that feel transcendent relative to the individual. Calvino aligns this with accounts like Hofstadter’s: the writer chooses among images whose deeper source remains largely hidden, implying creativity begins in receptivity as much as in will."
+    },
+    {
+      "id": "A3",
+      "claim": "Writing is the dynamic negotiation between the spontaneous logic of images and the ordering logic of rational intention and verbal expression.",
+      "summary": "From his own practice, Calvino argues that stories often begin as a charged visual image (the split man, the boy in trees, the empty armor). Images generate further images (analogies, symmetries), after which deliberate design intervenes to test which meanings ‘fit.’ As drafting proceeds, language increasingly takes command, yet visual ‘solutions’ can still decisively determine what thought or phrasing alone cannot resolve."
+    },
+    {
+      "id": "A4",
+      "claim": "Imagination is best understood as a reservoir of potential forms—an engine for exploring the possible and the impossible—and is indispensable to knowledge.",
+      "summary": "Confronted with theories of imagination as (1) an instrument of knowledge or (2) participation in a world-soul, Calvino ultimately privileges a third emphasis (via Giordano Bruno): imagination as an inexhaustible storehouse of unrealized possibilities. This faculty enables both poets and, at key moments, scientists to leap through associations and select compelling combinations—like an ‘electronic machine’ computing possibilities. Yet this operation remains inevitably anthropomorphic: even when science de-anthropomorphizes, human imagining cannot."
+    },
+    {
+      "id": "A5",
+      "claim": "The “civilization of the image” endangers the human capacity for inner visualization; preserving visibility requires cultivating controlled, memorable inner forms.",
+      "summary": "Calvino warns that mass-produced images overwhelm memory until direct experience and mediated fragments blur, making it harder for any image to ‘stand out’ and become personally meaningful. The value to be saved is the ability to form focused visions with eyes shut, to generate images from written lines, and to think in images. He calls for a self-directed ‘pedagogy of the imagination’ that neither stifles inner vision nor lets it dissolve into vague daydreams, but helps images crystallize into ‘icastic’ (well-defined, self-sufficient) forms."
+    },
+    {
+      "id": "A6",
+      "claim": "If prefabricated images proliferate, fantastic literature can survive only by either recontextualizing inherited imagery or radical reduction that restarts from near-zero.",
+      "summary": "Calvino frames the future of the fantastic as a choice between two viable strategies: (1) recycling stock media-images ironically or estranging them through new narrative mechanisms (a postmodern path), and (2) wiping the slate clean by stripping language and visuals down to the minimum (Beckett’s post-apocalyptic austerity). Both strategies respond to the same pressure: the inflation of ready-made imagery that threatens originality and genuine inner vision."
+    },
+    {
+      "id": "A7",
+      "claim": "Balzac’s ‘The Unknown Masterpiece’ reveals the permanent, undecidable gap between lived reality, imagined vision, and verbal (or pictorial) realization—yet only writing can mediate these infinities.",
+      "summary": "Reading Balzac as a parable of modern art and of literature, Calvino argues that the artist’s imagination contains potentials no finished work can exhaust, while lived experience follows different orders of meaning. The written page (or painted canvas) becomes a third world—more controllable, but at risk of closing in on itself. The link among these worlds is the ‘indefinable’ (which Calvino reframes as the ‘undecidable’): the paradox of infinities embedded within one another. Nonetheless, all realities and fantasies can take form only through writing’s uniform signs, which must somehow contain the polymorphic spectacle of inner and outer vision."
+    }
+  ],
+  "rhetorical_moves": [
+    {
+      "move": "ETHOS+LOGOS: Opens the memo with a Dante epigraph and immediately glosses/paraphrases it to ground “visibility” in classical-theological authority (Dante/Aquinas) and frame the problem of image-origins.",
+      "contribution": "By quoting Dante at the outset and then explaining his philosophical/theological reasoning, Calvino establishes authoritative precedent (ethos) while laying out a causal account of how imagination receives images (logos), positioning the lecture’s central question—where images come from and how they seize us—inside a venerable intellectual tradition.",
+      "text_reference": "“Visibility,” opening epigraph and first paragraph (VISIBILITY, p. 82; continuing into the initial discussion of Dante/Aquinas).",
+      "full_text_snippet": "O imaginativa che ne rube talvolta si di fuor,\nch’om non s’accorge perché dintorno suonin mille tube,\nchi move te, se 'l senso non ti porge?\nMoveti lume che nel ciel s’informa\nper sé o per voler che giu lo scorge.\n\nIt goes without saying that we are here concerned with “high fantasy”: that is, with the loftier part of the imagination as distinct from the corporeal imagination, such as is revealed in the chaos of dreams. With this point in mind, let us try to follow Dante’s reasoning, which faithfully reproduces that of the philosophy of his time. I will paraphrase: O imagination, you who have the power to impose yourself on our faculties and our wills, stealing us away from the outer world and carrying us off into an inner one, so that even if a thousand trumpets were to sound we would not hear them, what is the source of the visual messages that you receive, if they are not formed from sensations deposited in the memory? “Moveti lume che nel ciel s’informa” (You are moved by a light that is formed in heaven): according to Dante— and also Thomas Aquinas—there is a kind of luminous source in the skies that transmits ideal images, which are formed either according to the intrinsic logic of the imaginary world (“per s¢”) or according to the will of God: “o per voler che giti lo scorge” (or by a will that guides it downward).",
+      "textual_tools": [
+        "citation",
+        "philosophical_reference"
+      ],
+      "supports_arguments": [
+        "A1",
+        "A2"
+      ]
+    },
+    {
+      "move": "LOGOS: Define the scope as “high fantasy” distinct from dream-chaos",
+      "contribution": "Calvino establishes an explicit boundary for the chapter’s argument by specifying that his concern is with the “loftier” (intellectual/ideal) imagination—“high fantasy”—and not with the bodily, oneiric, dreamlike disorder, thereby delimiting what kinds of imagination/imagery will count as evidence in the discussion that follows.",
+      "text_reference": "VISIBILITY, p. 82 (immediately after the epigraph from Dante, Purgatorio XVII.13–18)",
+      "full_text_snippet": "It goes without saying that we are here concerned with “high fantasy”: that is, with the loftier part of the imagination as distinct from the corporeal imagination, such as is revealed in the chaos of dreams. With this point in mind, let us try to follow Dante’s reasoning, which faithfully reproduces that of the philosophy of his time.",
+      "textual_tools": [
+        "definition",
+        "contrast"
+      ],
+      "supports_arguments": [
+        "A1",
+        "A4"
+      ]
+    },
+    {
+      "move": "ETHOS+LOGOS: Paraphrase Dante via medieval philosophy (Aquinas) to construct an explanatory model of image-source",
+      "contribution": "Calvino invokes Dante’s authority and the “philosophy of his time,” then paraphrases Dante’s question about images not derived from sensory memory and aligns Dante with Aquinas to propose a rationalized model: a heavenly “luminous source” transmitting ideal images (either by the internal logic of the imaginary world or by divine will).",
+      "text_reference": "VISIBILITY, pp. 82–83 (paragraph beginning “It goes without saying that we are here concerned with ‘high fantasy’…”)",
+      "full_text_snippet": "It goes without saying that we are here concerned with “high fantasy”: that is, with the loftier part of the imagination as distinct from the corporeal imagination, such as is revealed in the chaos of dreams. With this point in mind, let us try to follow Dante’s reasoning, which faithfully reproduces that of the philosophy of his time. I will paraphrase: O imagination, you who have the power to impose yourself on our faculties and our wills, stealing us away from the outer world and carrying us off into an inner one, so that even if a thousand trumpets were to sound we would not hear them, what is the source of the visual messages that you receive, if they are not formed from sensations deposited in the memory? “Moveti lume che nel ciel s’informa” (You are moved by a light that is formed in heaven): according to Dante— and also Thomas Aquinas—there is a kind of luminous source in the skies that transmits ideal images, which are formed either according to the intrinsic logic of the imaginary world (“per s¢”) or according to the will of God: “o per voler che giti lo scorge” (or by a will that guides it downward).",
+      "textual_tools": [
+        "philosophical_reference",
+        "analogy"
+      ],
+      "supports_arguments": [
+        "A2",
+        "A4"
+      ]
+    },
+    {
+      "move": "LOGOS: Introduce the “screen” analogy (film/TV projection) to make inner vision technically thinkable.",
+      "contribution": "By likening Dante’s visions to film/TV images on a separate screen, Calvino offers a concrete, modern technical model for how mental images can appear as vivid, autonomous “projections,” clarifying (in contemporary terms) their separation from objective reality.",
+      "text_reference": "VISIBILITY, pp. 82–83 (paragraph beginning “Dante speaks of the visions presented to him…”)",
+      "full_text_snippet": "Dante speaks of the visions presented to him (that is, to Dante the actor in the poem) almost as if they were film projections or television images seen on a screen that is quite separate from the objective reality of his journey beyond the earth. But for Dante the poet as well, the entire journey of Dante the actor is of the same nature as these visions. The poet has to imagine visually both what his actor sees and what he thinks he sees, what he dreams, what he remembers, what he sees represented, or what is told to him, just as he has to imagine the visual content of the metaphors he uses to facilitate this process of visual evocation.",
+      "textual_tools": [
+        "analogy",
+        "metaphor"
+      ],
+      "supports_arguments": [
+        "A1",
+        "A3"
+      ]
+    },
+    {
+      "move": "LOGOS: Expand the poet’s task into a layered inventory of what must be imagined visually",
+      "contribution": "Calvino logically enlarges “the poet’s task” by enumerating multiple layers of visual imagining—perception, misperception, dream, memory, representation, reported sight, and even metaphor—showing that Dante’s poetic work requires a comprehensive visual inventory beyond straightforward seeing.",
+      "text_reference": "VISIBILITY (pp. 82–83), paragraph beginning “Dante speaks of the visions presented to him …”",
+      "full_text_snippet": "Dante speaks of the visions presented to him (that is, to Dante the actor in the poem) almost as if they were film projections or television images seen on a screen that is quite separate from the objective reality of his journey beyond the earth. But for Dante the poet as well, the entire journey of Dante the actor is of the same nature as these visions. The poet has to imagine visually both what his actor sees and what he thinks he sees, what he dreams, what he remembers, what he sees represented, or what is told to him, just as he has to imagine the visual content of the metaphors he uses to facilitate this process of visual evocation.",
+      "textual_tools": [
+        "catalog",
+        "definition"
+      ],
+      "supports_arguments": [
+        "A1",
+        "A3"
+      ]
+    },
+    {
+      "move": "LOGOS: Formulate a two-process model (word→image vs. image→word)",
+      "contribution": "Calvino explicitly differentiates two imaginative processes—one that begins with language and produces mental images (typical of reading) and one that begins with mental images and seeks verbal expression (typical of writing)—creating a clear analytical framework for how imagination operates in literature.",
+      "text_reference": "Calvino, “Visibility,” VISIBILITY p. 83 (in the paragraph beginning “What Dante is attempting to define, therefore…”)",
+      "full_text_snippet": "What Dante is attempting to define, therefore, is the role of the imagination in the Commedia, in particular the visual part of his fantasy, which precedes or is simultaneous with verbal imagination. ‘We may distinguish between two types of imaginative process: the one that starts with the word and arrives at the visual image, and the one that starts with the visual image and arrives at its verbal expression. The first process is the one that normally occurs when we read. For example, we read a scene in a novel or the report of some event in a newspaper and, according to the greater or lesser effectiveness of the text, we are brought to witness the scene as if it were taking place before our eyes, or at least to witness certain fragments or details of the scene that are singled out.",
+      "textual_tools": [
+        "definition",
+        "contrast"
+      ],
+      "supports_arguments": [
+        "A1",
+        "A3"
+      ]
+    },
+    {
+      "move": "LOGOS: Exemplify word→image with everyday reading (novel/newspaper)",
+      "contribution": "Calvino logically clarifies his distinction between two imaginative processes by giving a concrete, everyday example of reading (novel or newspaper) that turns words into mental images, showing how textual effectiveness determines the vividness of what the reader “sees.”",
+      "text_reference": "VISIBILITY, p. 83",
+      "full_text_snippet": "‘We may distinguish between two types of imaginative process: the one that starts with the word and arrives at the visual image, and the one that starts with the visual image and arrives at its verbal expression. The first process is the one that normally occurs when we read. For example, we read a scene in a novel or the report of some event in a newspaper and, according to the greater or lesser effectiveness of the text, we are brought to witness the scene as if it were taking place before our eyes, or at least to witness certain fragments or details of the scene that are singled out. In the cinema the image we see on the screen has also passed through the stage of a written text, has then been “visualized” in the mind of the director, then physically reconstructed on the set, and finally fixed in the frames of the film itself.",
+      "textual_tools": [
+        "exemplum"
+      ],
+      "supports_arguments": [
+        "A1"
+      ]
+    },
+    {
+      "move": "LOGOS: Map cinema as a multi-stage chain from script to screen to argue for a prior “mental cinema.”",
+      "contribution": "Calvino lays out film’s successive phases (written text → director’s mental visualization → set reconstruction → frames → editing on the moviola) to reason that an internal, ever-active “mental cinema” is indispensable throughout—and historically prior to the invention of cinema.",
+      "text_reference": "VISIBILITY, pp. 83–84 (paragraph beginning “In the cinema the image we see on the screen…”)",
+      "full_text_snippet": "In the cinema the image we see on the screen has also passed through the stage of a written text, has then been “visualized” in the mind of the director, then physically reconstructed on the set, and finally fixed in the frames of the film itself. A film is therefore the outcome of a succession of phases, both material and otherwise, in the course of which the images acquire form. During this process, the “mental cinema” of the imagination has a function no less important than that of the actual creation of the sequences as they will be recorded by the camera and then put together on the moviola. This mental cinema is always at work in each one of us, and it always has been, even before the invention of the cinema. Nor does it ever stop projecting images before our mind’s eye.",
+      "textual_tools": [
+        "analogy",
+        "definition"
+      ],
+      "supports_arguments": [
+        "A1",
+        "A3"
+      ]
+    },
+    {
+      "move": "LOGOS: Universalize “mental cinema” as a permanent, pre-technological projector",
+      "contribution": "Calvino reasons from how film images are produced (text → mental visualization → set reconstruction → filmed frames) to the general conclusion that an analogous image-projecting mechanism—the imagination’s “mental cinema”—operates continuously in everyone, historically prior to cinema and independent of it.",
+      "text_reference": "VISIBILITY, around pp. 83–84 (paragraph beginning “In the cinema the image we see on the screen…”)",
+      "full_text_snippet": "In the cinema the image we see on the screen has also passed through the stage of a written text, has then been “visualized” in the mind of the director, then physically reconstructed on the set, and finally fixed in the frames of the film itself. A film is therefore the outcome of a succession of phases, both material and otherwise, in the course of which the images acquire form. During this process, the “mental cinema” of the imagination has a function no less important than that of the actual creation of the sequences as they will be recorded by the camera and then put together on the moviola. This mental cinema is always at work in each one of us, and it always has been, even before the invention of the cinema. Nor does it ever stop projecting images before our mind’s eye.",
+      "textual_tools": [
+        "definition",
+        "metaphor"
+      ],
+      "supports_arguments": [
+        "A1",
+        "A5"
+      ]
+    },
+    {
+      "move": "ETHOS+LOGOS: Invoke Ignatius of Loyola as a surprising authority for disciplined visualization",
+      "contribution": "Calvino bolsters his claim about the centrality of visual imagination by appealing to an unexpected but weighty authority (Ignatius of Loyola) and supplying concrete procedural evidence (a quoted instruction from the Spiritual Exercises) that codifies visualization as a disciplined method: to “see… with the view of the imagination the physical place.”",
+      "text_reference": "VISIBILITY (around pp. 84–85 in the provided excerpt): paragraph beginning “It is significant that great importance is given to the visual imagination in Ignatius of Loyola’s…”",
+      "full_text_snippet": "It is significant that great importance is given to the visual imagination in Ignatius of Loyola’s Ejercicios espirituales (Spiritual Exercises). At the beginning of his manual, Loyola prescribes the “composicién viendo el lugar” (visual composition of the place) in terms that might be instructions for the mise-en-scéne of a theatrical performance: “en la contemplacién o meditacién visible, asf como contemplar a Christo nuestro Sefior, el qual es visible, la composicién seré ver con la vista de la imaginacién el lugar corpéreo, donde se halla la cosa que quiero contemplar. Digo el lugar corpéreo, asi como un templo o monte, donde se halla Jesu Christo o Nuestra Sefiora,” (in visual contemplation or meditation, especially in the contemplation of Christ our Lord insofar as he is visible, this composition will consist in seeing from the view of the imagination the physical place where the thing I wish to contemplate is to be found. I say the physical place, as for example a temple or a hill where Jesus Christ or Our Lady is).",
+      "textual_tools": [
+        "citation",
+        "exemplum"
+      ],
+      "supports_arguments": [
+        "A1",
+        "A4",
+        "A5"
+      ]
+    },
+    {
+      "move": "LOGOS: Treat Loyola’s directions as stagecraft (mise-en-scène) to literalize inner visualization as compositional labor.",
+      "contribution": "By likening Loyola’s “visual composition of the place” to theatrical mise-en-scène, Calvino frames inner visualization as a technical, deliberate process—constructing places, bodies, and settings as if staging a performance—thereby emphasizing the crafted, work-like character of mental image-making.",
+      "text_reference": "VISIBILITY, pp. 83–84 (paragraph beginning “It is significant that great importance is given to the visual imagination…”; contains “might be instructions for the mise-en-scène”).",
+      "full_text_snippet": "It is significant that great importance is given to the visual imagination in Ignatius of Loyola’s Ejercicios espirituales (Spiritual Exercises). At the beginning of his manual, Loyola prescribes the “composicién viendo el lugar” (visual composition of the place) in terms that might be instructions for the mise-en-scéne of a theatrical performance: “en la contemplacién o meditacién visible, asf como contemplar a Christo nuestro Sefior, el qual es visible, la composicién seré ver con la vista de la imaginacién el lugar corpéreo, donde se halla la cosa que quiero contemplar. Digo el lugar corpéreo, asi como un templo o monte, donde se halla Jesu Christo o Nuestra Sefiora,” (in visual contemplation or meditation, especially in the contemplation of Christ our Lord insofar as he is visible, this composition will consist in seeing from the view of the imagination the physical place where the thing I wish to contemplate is to be found. I say the physical place, as for example a temple or a hill where Jesus Christ or Our Lady is).",
+      "textual_tools": [
+        "analogy",
+        "metaphor"
+      ],
+      "supports_arguments": [
+        "A3",
+        "A5"
+      ]
+    },
+    {
+      "move": "LOGOS: Uses Loyola’s crowd-scene catalog to demonstrate how a written spiritual exercise can generate a \"grandiose\" mental spectacle (a \"vast visionary panorama\").",
+      "contribution": "Calvino explicitly frames Loyola’s instructions as producing a large-scale visual tableau (“vast visionary panorama” / “spectacular crowd scenes”), then cites Loyola’s itemized enumeration (“some white… some black… in peace… at war… weeping… laughing… born… dying”) as evidence of how text can script and prompt expansive inner visualization.",
+      "text_reference": "VISIBILITY, pp. 84–85: paragraph beginning “Further on, in the first day of the second week…” (Loyola’s Spiritual Exercises crowd-scene catalog).",
+      "full_text_snippet": "Further on, in the first day of the second week, the spiritual exercise opens with a vast visionary panorama and with spectacular crowd scenes: 1° puncto. El primer puncto es ver las personas, las unas y las otras; y primero las de la haz de la tierra, en tanta diversidad, asf en trajes como en gestos, unos blancos y otros negros, unos en paz y otros en guerra, unos llorando y otros riendo, unos sanos, otros enféermos, unos nasciendo y otros muriendo, etc. 2% ver y considerar las tres personas divinas, como en el su solio real o throno de la su divina majestad, c6mo miran toda la haz y redondez de la tierra y todas las gentes en tanta ceguedad, y cémo mueren y descienden al infierno.",
+      "textual_tools": [
+        "catalog",
+        "citation"
+      ],
+      "supports_arguments": [
+        "A1",
+        "A5"
+      ]
+    },
+    {
+      "move": "PATHOS+LOGOS: Deploy ironic critique about biblical iconoclasm to highlight the audacity of Loyola’s visual regime",
+      "contribution": "Calvino juxtaposes the Mosaic prohibition on visual representations of God (a logical-theological premise) with Ignatius’s directive to “see” the divine persons, using the pointedly ironic phrasing “does not ever seem to have occurred” to provoke readerly discomfort and underline how brazen Loyola’s program of mandated visualization is—more expansive, even, than Dante’s self-imposed restraint.",
+      "text_reference": "VISIBILITY, p. 85 (paragraph beginning “The idea that the God of Moses…”)",
+      "full_text_snippet": "The idea that the God of Moses does not tolerate being represented in visual images does not ever seem to have occurred to Ignatius of Loyola. On the contrary, one might say that he claims for each and every Christian the grandiose visionary gifts of Dante or Michelangelo—without even the restraint that Dante seems obliged to impose on his own visual imagination when face to face with the celestial visions of Paradise.",
+      "textual_tools": [
+        "contrast",
+        "reversal"
+      ],
+      "supports_arguments": [
+        "A5"
+      ]
+    },
+    {
+      "move": "LOGOS+PATHOS: Escalate comparison (Loyola vs Dante/Michelangelo) to dramatize the intensity and risks of cultivated vision",
+      "contribution": "By asserting that Loyola effectively grants ordinary believers visionary powers on par with supreme artistic/poetic geniuses—and even lacks Dante’s self-imposed restraint in Paradise—Calvino heightens both the appeal and the peril of Loyola’s method, stressing how forcefully Counter-Reformation spirituality mobilizes (and potentially overdrives) visual imagination.",
+      "text_reference": "VISIBILITY, pp. 84–85 (paragraph following the quoted 2nd point of the exercise; begins “The idea that the God of Moses…”).",
+      "full_text_snippet": "The idea that the God of Moses does not tolerate being represented in visual images does not ever seem to have occurred to Ignatius of Loyola. On the contrary, one might say that he claims for each and every Christian the grandiose visionary gifts of Dante or Michelangelo—without even the restraint that Dante seems obliged to impose on his own visual imagination when face to face with the celestial visions of Paradise.",
+      "textual_tools": [
+        "contrast",
+        "exemplum"
+      ],
+      "supports_arguments": [
+        "A5"
+      ]
+    },
+    {
+      "move": "LOGOS: Spotlight the ‘actor’ instruction (entering the scene) as a rhetoric of embodiment",
+      "contribution": "Calvino underscores Loyola’s directive that the meditator must “put himself into the scene” and “assume the role of an actor,” using this as evidence that visual imagination becomes a performed, embodied experience (“as if I were present there”), not mere spectatorship.",
+      "text_reference": "VISIBILITY, pp. 85–86 (paragraph beginning “In Loyola’s spiritual exercise for the following day…”)",
+      "full_text_snippet": "In Loyola’s spiritual exercise for the following day (second meditation), the person meditating has to put himself into the scene and assume the role of an actor in the imaginary action: El primer puncto es ver las personas, es a saber, ver a Nuestra Sefiora y a Joseph y a la ancila y al nifio Jesd, después de ser nascido, haciéndome yo un pobrecito y esclavito indigno, miréndolos, contempléndolos y serviéndolos en sus necessidades, como si presente me hallase, con todo acatamiento y reverencia possible; y después reflectir en mf mismo para sacar algin provecho. The first point is to see the people concerned, that is, to see Our Lady and Joseph and the handmaiden and the Child Jesus newly born, making myself into a poor wretch, a base slave, gazing on them, contemplating them and serving their needs, as if I were present there, with all possible devotion and reverence; and thereafter to reflect upon myself, in order to obtain some profit.",
+      "textual_tools": [
+        "citation",
+        "exemplum"
+      ],
+      "supports_arguments": [
+        "A4",
+        "A5"
+      ]
+    },
+    {
+      "move": "LOGOS: Contrast Counter-Reformation ‘given’ images with Loyola’s word-driven imaginative production",
+      "contribution": "Calvino reasons that Counter-Reformation sacred art works by supplying believers with Church-provided images that emotionally reinforce doctrine, whereas Loyola’s method reverses the direction: starting from words/theological propositions and requiring believers to generate (produce) the visual scene internally—thereby opening a space for individual imaginative construction.",
+      "text_reference": "Calvino, “Visibility” (Lezioni americane / Six Memos for the Next Millennium), section discussing Ignatius of Loyola’s Spiritual Exercises; paragraph beginning “Certainly Catholicism of the Counter-Reformation possessed…” (VISIBILITY, pp. 86–87 in the provided excerpt).",
+      "full_text_snippet": "Certainly Catholicism of the Counter-Reformation possessed a fundamental vehicle, in its ability to use visual communication: through the emotional stimuli of sacred art, the believer was supposed to grasp the meaning of the verbal teachings of the Church. But it was always a matter of starting from a given image, one proposed by the Church itself and not “imagined” by the believer. What I think distinguishes Loyola’s procedure, even with regard to the forms of devotion of his own time, is the shift from the word to the visual image as a way of attaining knowledge of the most profound meaning. Here too the point of departure and the point of arrival are already established, but in the middle there opens up a field of infinite possibilities in the application of the individual imagination, in how one depicts characters, places, and scenes in motion. The believer is called upon personally to paint frescoes crowded with figures on the walls of his mind, starting out from the stimuli that his visual imagination succeeds in extracting from a theological proposition or a laconic verse from the gospels.",
+      "textual_tools": [
+        "contrast",
+        "definition"
+      ],
+      "supports_arguments": [
+        "A5",
+        "A6"
+      ]
+    },
+    {
+      "move": "LOGOS: Describe the mind as painting inner frescoes—an emblem for controlled, complex inner composition.",
+      "contribution": "Calvino reasons that Ignatius of Loyola’s method converts doctrinal language into internally constructed, richly organized visual scenes, making imaginative “composition” a disciplined cognitive procedure (a rational method of attaining meaning), not mere reverie.",
+      "text_reference": "“Visibility” section, VISIBILITY p. 86 (paragraph beginning “What I think distinguishes Loyola’s procedure…”).",
+      "full_text_snippet": "What I think distinguishes Loyola’s procedure, even with regard to the forms of devotion of his own time, is the shift from the word to the visual image as a way of attaining knowledge of the most profound meaning. Here too the point of departure and the point of arrival are already established, but in the middle there opens up a field of infinite possibilities in the application of the individual imagination, in how one depicts characters, places, and scenes in motion. The believer is called upon personally to paint frescoes crowded with figures on the walls of his mind, starting out from the stimuli that his visual imagination succeeds in extracting from a theological proposition or a laconic verse from the gospels.",
+      "textual_tools": [
+        "metaphor",
+        "exemplum"
+      ],
+      "supports_arguments": [
+        "A3",
+        "A5"
+      ]
+    },
+    {
+      "move": "LOGOS: Disciplinary reset (“purely literary problematics”) followed by framing modern originality/novelty as the new condition for asking about the genesis of the imaginary.",
+      "contribution": "Calvino pivots from religious/visual-spiritual practices (Loyola) back to a specifically literary inquiry, redefining the problem of imagination under modern literature’s drive for “novelty, originality, and invention” (rather than authority/tradition), and he advances a thesis that this modern condition shifts priority toward visual imagination over verbal expression.",
+      "text_reference": "Calvino, \"Visibility\" (Six Memos for the Next Millennium), paragraph beginning “Let us return to purely literary problematics…,” approx. pp. 86–87 in the provided excerpt.",
+      "full_text_snippet": "Let us return to purely literary problematics and ask ourselves about the genesis of the imaginary at a time when literature no longer refers back to an authority or a tradition as its origin or goal, but aims at novelty, originality, and invention. It seems to me that in this situation the question of the priority of the visual image or verbal expression (which is rather like the problem of the chicken and the egg) tends definitely to lean toward the side of the visual imagination.",
+      "textual_tools": [
+        "question",
+        "contrast"
+      ],
+      "supports_arguments": [
+        "A2",
+        "A3"
+      ]
+    },
+    {
+      "move": "LOGOS: Uses the “chicken and egg” analogy to frame the priority question (image vs. word) and argues that, in modern literature oriented toward novelty, the balance “leans” toward the priority of the visual image/visual imagination.",
+      "contribution": "Advances a reasoned claim that contemporary literary invention is more likely to originate in visual imagination than in verbal expression, setting up his broader argument about visibility as a crucial literary value.",
+      "text_reference": "VISIBILITY, p. 86 (end of the Loyola discussion; paragraph concluding with the ‘chicken and egg’ analogy).",
+      "full_text_snippet": "Let us return to purely literary problematics and ask ourselves about the genesis of the imaginary at a time when literature no longer refers back to an authority or a tradition as its origin or goal, but aims at novelty, originality, and invention. It seems to me that in this situation the question of the priority of the visual image or verbal expression (which is rather like the problem of the chicken and the egg) tends definitely to lean toward the side of the visual imagination.",
+      "textual_tools": [
+        "analogy",
+        "definition"
+      ],
+      "supports_arguments": [
+        "A1",
+        "A2"
+      ]
+    },
+    {
+      "move": "LOGOS: Ask ‘Where do they come from?’ and answer with a secular catalog of transmitters (unconscious, memory, epiphany).",
+      "contribution": "He poses the origin-question for imaginative images and then grounds the answer in non-divine, modern mechanisms—psychological (unconscious), temporal/affective (time regained), and experiential/aesthetic (epiphany)—to rationally explain inspiration as mediated by “earthly transmitters.”",
+      "text_reference": "VISIBILITY, p. 87 (paragraph beginning “Where do they come from, these images that rain down into the fantasy?”).",
+      "full_text_snippet": "Where do they come from, these images that rain down into the fantasy? Dante, justifiably, had a high opinion of himself, to the point of having no scruples about proclaiming the direct divine inspiration of his visions. Writers closer to us in time (with the exception of those few cases of prophetic vocation) establish their contacts through earthly transmitters, such as the individual or the collective unconscious; the time regained in feelings that reemerges from time lost; or “epiphanies,” concentrations of being in a single spot or point of time. In short, it is a question of processes that, even if they do not originate in the heavens, certainly go beyond our intentions and our control, acquiring— with respect to the individual—a kind of transcendence.",
+      "textual_tools": [
+        "question",
+        "catalog"
+      ],
+      "supports_arguments": [
+        "A2"
+      ]
+    },
+    {
+      "move": "LOGOS: Concede non-divine origins yet insist on their ‘transcendence’ beyond control",
+      "contribution": "Calvino shifts from Dante’s divine-source model to modern, secular “earthly transmitters” (unconscious, memory, epiphany), conceding non-heavenly origins while arguing that these processes still exceed individual intention and control, thus retaining a quasi-transcendent status.",
+      "text_reference": "VISIBILITY, p. 87 (paragraph beginning “Where do they come from, these images that rain down into the fantasy?”)",
+      "full_text_snippet": "Where do they come from, these images that rain down into the fantasy? Dante, justifiably, had a high opinion of himself, to the point of having no scruples about proclaiming the direct divine inspiration of his visions. Writers closer to us in time (with the exception of those few cases of prophetic vocation) establish their contacts through earthly transmitters, such as the individual or the collective unconscious; the time regained in feelings that reemerges from time lost; or “epiphanies,” concentrations of being in a single spot or point of time. In short, it is a question of processes that, even if they do not originate in the heavens, certainly go beyond our intentions and our control, acquiring— with respect to the individual—a kind of transcendence.",
+      "textual_tools": [
+        "concession",
+        "definition"
+      ],
+      "supports_arguments": [
+        "A2",
+        "A3"
+      ]
+    },
+    {
+      "move": "ETHOS+LOGOS: Import a cognitive-science authority (Hofstadter) to validate the iceberg model of hidden image-source.",
+      "contribution": "Calvino bolsters his claim that imaginative images come from sources beyond conscious control by citing Douglas Hofstadter (an authority on intelligence), using Hofstadter’s “iceberg… deep underwater, unseen” analogy as external validation.",
+      "text_reference": "VISIBILITY, p. 87 (paragraph beginning “Nor is it only poets and novelists who deal with this problem.”)",
+      "full_text_snippet": "Nor is it only poets and novelists who deal with this problem. A specialist on the nature of intelligence, Douglas Hofstadter, does a similar thing in his famous book Gédel, Escher, Bach, in which the real problem is the choice between various images that have rained down into the fantasy: Think, for instance, of a writer who is trying to convey certain ideas which to him are contained in mental images. He isn't quite sure how those images fit together in his mind, and he experiments around, expressing things first one way and then another, and finally settles on some version. But does he know where it all came from? Only in a vague sense. Much of the source, like an iceberg, is deep underwater, unseen—and he knows that. (Vintage edition, 1980, p. 713)",
+      "textual_tools": [
+        "citation",
+        "scientific_reference",
+        "metaphor"
+      ],
+      "supports_arguments": [
+        "A2",
+        "A3"
+      ]
+    },
+    {
+      "move": "ETHOS: Establish critical footing by citing Starobinski as the best history of imagination",
+      "contribution": "Calvino boosts his credibility/authority on the topic by explicitly naming Jean Starobinski’s essay as the most exhaustive, comprehensive, and clear account of the idea of imagination he has found, positioning his own discussion as grounded in a leading critical source.",
+      "text_reference": "VISIBILITY, p. 87 (immediately after the Hofstadter quotation; before the discussion beginning “From the Renaissance magic of the neo-Platonists…”)",
+      "full_text_snippet": "But perhaps we should first to take a look at how this problem has been posed in the past. The most exhaustive, comprehensive, and clear history of the idea of imagination I have found is an essay by Jean Starobinski, “The Empire of the Imaginary” (included in the volume La relation critique, 1970).",
+      "textual_tools": [
+        "citation"
+      ],
+      "supports_arguments": [
+        "A4"
+      ]
+    },
+    {
+      "move": "LOGOS: Lay out Starobinski’s two main traditions (world-soul participation vs. instrument of knowledge)",
+      "contribution": "Calvino summarizes Starobinski’s historical schema by contrasting (1) Renaissance neo-Platonic imagination as communication/participation with the world soul (later recurring in Romanticism and Surrealism) with (2) imagination as an instrument of knowledge that can coexist with—and even assist—scientific inquiry; he then extends the contrast via compatibility/incompatibility with science and via Freudian vs. Jungian models.",
+      "text_reference": "Visibility, p. 88",
+      "full_text_snippet": "The most exhaustive, comprehensive, and clear history of the idea of imagination I have found is an essay by Jean Starobinski, “The Empire of the Imaginary” (included in the volume La relation critique, 1970). From the Renais- | | i il 88 - VISIBILITY sance magic of the neo-Platonists originates the idea of the imagination as a communication with the world soul, an idea that was to recur in romanticism and surrealism. This notion contrasts with that of the imagination as an instrument of knowledge, according to which the imagination, while following channels other than those of scientific knowledge, can coexist with the latter and even assist it, indeed be a phase the scientist needs in order to formulate his hypotheses. On the other hand, theories of the imagination as a depository of the truths of the universe can agree with a Naturphilosophie or with a kind of theosophical knowledge, but are incompatible with scientific knowledge—unless we divide what can be known into two parts, leaving the external world to science and isolating imaginative knowledge in the inner self of the individual. It is this second attitude that Starobinski recognizes as the method of Freudian analysis, while Jung’s method, which bestows universal validity on archetypes and the collective unconscious, is linked to the idea of imagination as participation in the truth of the world.",
+      "textual_tools": [
+        "definition",
+        "contrast",
+        "philosophical_reference"
+      ],
+      "supports_arguments": [
+        "A4"
+      ]
+    },
+    {
+      "move": "LOGOS: Differentiate Freud and Jung to show how theories of imagination imply different truth-claims",
+      "contribution": "Calvino (via Starobinski) contrasts Freudian analysis—isolating imaginative knowledge within the individual—with Jung’s archetypal/collective-unconscious approach, which claims a universal, world-truth dimension for imagination.",
+      "text_reference": "VISIBILITY (around p. 88)",
+      "full_text_snippet": "On the other hand, theories of the imagination as a depository of the truths of the universe can agree with a Naturphilosophie or with a kind of theosophical knowledge, but are incompatible with scientific knowledge—unless we divide what can be known into two parts, leaving the external world to science and isolating imaginative knowledge in the inner self of the individual. It is this second attitude that Starobinski recognizes as the method of Freudian analysis, while Jung’s method, which bestows universal validity on archetypes and the collective unconscious, is linked to the idea of imagination as participation in the truth of the world.",
+      "textual_tools": [
+        "contrast",
+        "philosophical_reference"
+      ],
+      "supports_arguments": [
+        "A4"
+      ]
+    },
+    {
+      "move": "ETHOS+PATHOS: stages a self-addressed question he “cannot evade” in order to legitimize turning to autobiographical testimony (“my own experience as a writer”) as evidence.",
+      "contribution": "By presenting the issue as unavoidable and personally pressing, Calvino builds credibility (ethos) and emotional/intellectual urgency (pathos) for shifting from Starobinski’s abstract typology to first-person narrative proof about how his imagination works in practice.",
+      "text_reference": "VISIBILITY, around p. 88 (paragraph beginning “At this point, there is a question I cannot evade…”)",
+      "full_text_snippet": "At this point, there is a question I cannot evade: in which of the two tendencies outlined by Starobinski would I place my own idea of the imagination? To answer that question I am forced to look back at my own experience as a writer, and especially at the part that has to do with “fantastic” narrative writing.",
+      "textual_tools": [
+        "question",
+        "confession"
+      ],
+      "supports_arguments": [
+        "A3",
+        "A4"
+      ]
+    },
+    {
+      "move": "ETHOS+LOGOS: Offer personal origin-images from his fiction as concrete proof that stories begin visually.",
+      "contribution": "Calvino grounds his theoretical claim about the primacy of visual imagination in narrative genesis by citing specific originating images from his own well-known fictions, using autobiographical authority (ethos) and concrete examples as evidence (logos).",
+      "text_reference": "“Visibility,” pp. 88–89 (paragraph beginning “At this point, there is a question I cannot evade…”)",
+      "full_text_snippet": "At this point, there is a question I cannot evade: in which of the two tendencies outlined by Starobinski would I place my own idea of the imagination? To answer that question I am forced to look back at my own experience as a writer, and especially at the part that has to do with “fantastic” narrative writing. When I began to write fantastic stories, I did not yet consider theoretical questions; the only thing I knew was that there was a visual image at the source of all my stories. One of these images was a man cut in two halves, each of which went on living independently. Another example was a boy who climbs a tree and then makes his way from tree to tree without ever coming down to earth. Yet another was an empty suit of armor that moves and speaks as if someone were inside.",
+      "textual_tools": [
+        "exemplum",
+        "anecdote",
+        "catalog"
+      ],
+      "supports_arguments": [
+        "A1",
+        "A2"
+      ]
+    },
+    {
+      "move": "LOGOS: Describe images as ‘charged with meaning’ prior to conceptual formulation",
+      "contribution": "Calvino reasons from his own compositional process that the originating visual image arrives already laden with significance, even before (and sometimes without) being translatable into discursive or conceptual language—asserting the priority of visual imagination over conceptual formulation.",
+      "text_reference": "\"Visibility\" (VISIBILITY), pp. 88–89",
+      "full_text_snippet": "When I began to write fantastic stories, I did not yet consider theoretical questions; the only thing I knew was that there was a visual image at the source of all my stories. One of these images was a man cut in two halves, each of which went on living independently. Another example was a boy who climbs a tree and then makes his way from tree to tree without ever coming down to earth. Yet another was an empty suit of armor that moves and speaks as if someone were inside. In devising a story, therefore, the first thing that comes to my mind is an image that for some reason strikes me as charged with meaning, even if I cannot formulate this meaning in discursive or conceptual terms. As soon as the image has become sufficiently clear in my mind, I set about developing it into a story; or better yet, it is the images themselves that develop their own implicit potentialities, the story they carry within them.",
+      "textual_tools": [
+        "definition"
+      ],
+      "supports_arguments": [
+        "A2",
+        "A3"
+      ]
+    },
+    {
+      "move": "LOGOS: Attribute generative agency to images themselves (they ‘develop their own implicit potentialities’).",
+      "contribution": "Calvino rationally explains the mechanics of his composition process by shifting causal agency from the author to the image itself—claiming that once an image is clear, it autonomously unfolds the story it contains—thereby supporting his broader argument for the primacy and intrinsic logic of visual imagination in literary invention.",
+      "text_reference": "“Visibility,” around VISIBILITY p. 89 (paragraph beginning “When I began to write fantastic stories…” and containing “or better yet, it is the images themselves that develop their own implicit potentialities”).",
+      "full_text_snippet": "When I began to write fantastic stories, I did not yet consider theoretical questions; the only thing I knew was that there was a visual image at the source of all my stories. One of these images was a man cut in two halves, each of which went on living independently. Another example was a boy who climbs a tree and then makes his way from tree to tree without ever coming down to earth. Yet another was an empty suit of armor that moves and speaks as if someone were inside. In devising a story, therefore, the first thing that comes to my mind is an image that for some reason strikes me as charged with meaning, even if I cannot formulate this meaning in discursive or conceptual terms. As soon as the image has become sufficiently clear in my mind, I set about developing it into a story; or better yet, it is the images themselves that develop their own implicit potentialities, the story they carry within them. Around each image others come into being, forming a field of analogies, symmetries, confrontations. Into the organization of this material, which is no longer purely visual but also conceptual, there now enters my deliberate intent to give order and sense to the development of the story; or rather, what I do is try to establish which meanings might be compatible with the overall design I wish to give the story and which meanings are not compatible, always leaving a certain margin of possible alternatives. At the same time, the writing, the verbal product, acquires increasing importance.",
+      "textual_tools": [
+        "metaphor",
+        "reversal"
+      ],
+      "supports_arguments": [
+        "A2",
+        "A3"
+      ]
+    },
+    {
+      "move": "LOGOS: Model composition as a ‘field’ of analogies/symmetries/confrontations",
+      "contribution": "Calvino explains his compositional logic: an initial charged image generates further images that organize themselves into a structured “field” (analogies, symmetries, confrontations), which he then rationally orders into narrative meaning.",
+      "text_reference": "VISIBILITY, p. 89 (paragraph beginning “In devising a story…”; includes “Around each image others come into being…”)",
+      "full_text_snippet": "In devising a story, therefore, the first thing that comes to my mind is an image that for some reason strikes me as charged with meaning, even if I cannot formulate this meaning in discursive or conceptual terms. As soon as the image has become sufficiently clear in my mind, I set about developing it into a story; or better yet, it is the images themselves that develop their own implicit potentialities, the story they carry within them. Around each image others come into being, forming a field of analogies, symmetries, confrontations. Into the organization of this material, which is no longer purely visual but also conceptual, there now enters my deliberate intent to give order and sense to the development of the story; or rather, what I do is try to establish which meanings might be compatible with the overall design I wish to give the story and which meanings are not compatible, always leaving a certain margin of possible alternatives. At the same time, the writing, the verbal product, acquires increasing importance.",
+      "textual_tools": [
+        "catalog",
+        "definition"
+      ],
+      "supports_arguments": [
+        "A3",
+        "A4"
+      ]
+    },
+    {
+      "move": "LOGOS: Present rational intention as a selective filter that still preserves alternatives",
+      "contribution": "Calvino explains that once an initial, meaning-charged visual image generates further images and conceptual material, his deliberate (rational) intention intervenes not to dictate a single meaning, but to test and select which meanings fit the story’s “overall design,” while explicitly retaining a “margin of possible alternatives.”",
+      "text_reference": "VISIBILITY (around pp. 89–90 in the provided excerpt), paragraph beginning “In devising a story, therefore, the first thing that comes to my mind…” and containing “there now enters my deliberate intent… always leaving a certain margin of possible alternatives.”",
+      "full_text_snippet": "In devising a story, therefore, the first thing that comes to my mind is an image that for some reason strikes me as charged with meaning, even if I cannot formulate this meaning in discursive or conceptual terms. As soon as the image has become sufficiently clear in my mind, I set about developing it into a story; or better yet, it is the images themselves that develop their own implicit potentialities, the story they carry within them. Around each image others come into being, forming a field of analogies, symmetries, confrontations. Into the organization of this material, which is no longer purely visual but also conceptual, there now enters my deliberate intent to give order and sense to the development of the story; or rather, what I do is try to establish which meanings might be compatible with the overall design I wish to give the story and which meanings are not compatible, always leaving a certain margin of possible alternatives. At the same time, the writing, the verbal product, acquires increasing importance.",
+      "textual_tools": [
+        "definition",
+        "concession"
+      ],
+      "supports_arguments": [
+        "A3"
+      ]
+    },
+    {
+      "move": "LOGOS+ETHOS: Confess the reversal where writing “dominates the field” and images “tag along.”",
+      "contribution": "Calvino candidly acknowledges (ethos) and logically stages (logos) the shift in control from an initiating visual image to the autonomous demands of prose: once he begins actual composition (“putting black on white”), the written word increasingly governs the story’s development, relegating visual imagination to a secondary, follow-along role.",
+      "text_reference": "VISIBILITY, pp. 89–90 (in the provided excerpt, immediately after his account of developing an initial charged image into a story)",
+      "full_text_snippet": "At the same time, the writing, the verbal product, acquires increasing importance. [I] would say that from the moment I start putting black on white, what really matters is the written word, first as a search for an equivalent of the visual image, then as a coherent development of the initial stylistic direction. Finally, the written word little by little comes to dominate the field. From now on it will be the writing that guides the story toward the most felicitous verbal expression, and the visual imagination has no choice but to tag along.",
+      "textual_tools": [
+        "confession",
+        "reversal",
+        "metaphor"
+      ],
+      "supports_arguments": [
+        "A3",
+        "A1"
+      ]
+    },
+    {
+      "move": "LOGOS: Uses *Cosmicomics* as a counter-example where the generative sequence reverses—starting from an abstract/scientific proposition and producing visual imagery (conceptual/scientific statement → images).",
+      "contribution": "By citing his method in *Cosmicomics*, Calvino argues that even highly non-visual scientific language can function as a logical seed for mythic, image-driven narration, demonstrating that visual imagination can be triggered by conceptual discourse.",
+      "text_reference": "“VISIBILITY,” paragraph beginning “In Cosmicomics (1965) the procedure was a little different…,” spanning the page break around VISIBILITY pp. 89–90.",
+      "full_text_snippet": "In Cosmicomics (1965) the procedure was a little different, since the point of departure was a statement taken from the language of science; the independent play of the visual images had to arise from this conceptual statement. My aim was to show that writing using images typical of myth can grow from any soil, even from language farthest away from any visual image, as the language of science is today. Even in reading the most technical scientific book or the most abstract book of philosophy, one can come across a phrase that unexpectedly stimulates the visual imagination. We are therefore in one of those situations where the image is determined by a preexistent written text (a page or a single sentence that I come across in my reading), and from this may spring an imaginative process that ‘might either be in the spirit of the text or go off in a direction all its own.",
+      "textual_tools": [
+        "exemplum",
+        "scientific_reference"
+      ],
+      "supports_arguments": [
+        "A1",
+        "A4"
+      ]
+    },
+    {
+      "move": "LOGOS: Calvino argues that mythic, image-based writing can originate from any source—including abstract scientific language—because even technical texts can contain an “unexpected phrase” that triggers visual imagination and sets off an imaginative process that may align with or diverge from the source.",
+      "contribution": "He supports the claim by pointing to his own method in *Cosmicomics*: starting from scientific statements, he shows how a single technical phrase can unexpectedly stimulate visualization, thereby providing a rational basis for mythic image-making emerging from non-mythic (scientific/philosophical) discourse.",
+      "text_reference": "\"Visibility\" (pp. 89–90), paragraph beginning “In Cosmicomics (1965) the procedure was a little different...”",
+      "full_text_snippet": "In Cosmicomics (1965) the procedure was a little different, since the point of departure was a statement taken from the language of science; the independent play of the visual images had to arise from this conceptual statement. My aim was to show that writing using images typical of myth can grow from any soil, even from language farthest away from any visual image, as the language of science is today. Even in reading the most technical scientific book or the most abstract book of philosophy, one can come across a phrase that unexpectedly stimulates the visual imagina- 90  VISIBILITY tion. We are therefore in one of those situations where the image is determined by a preexistent written text (a page or a single sentence that I come across in my reading), and from this may spring an imaginative process that ‘might either be in the spirit of the text or go off in a direction all its own.",
+      "textual_tools": [
+        "exemplum",
+        "analogy"
+      ],
+      "supports_arguments": [
+        "A4",
+        "A1"
+      ]
+    },
+    {
+      "move": "LOGOS: Mini–case study of ‘The Distance of the Moon’ as dream-door left open by physics",
+      "contribution": "Calvino uses his own writing practice in *Cosmicomics* as a concrete example to argue (logically, by case study) that a scientific premise—here gravitation physics—can function as a rational “impulse” that nonetheless opens onto dreamlike/surreal imaginative fantasy, showing how mythic imagery can grow from scientific language.",
+      "text_reference": "VISIBILITY lecture, paragraph beginning “In Cosmicomics (1965) the procedure was a little different…,” around pp. 89–90 in the provided excerpt (the section that includes: “The first cosmicomic I wrote, ‘The Distance of the Moon,’ is possibly the most ‘surrealistic’…”).",
+      "full_text_snippet": "In Cosmicomics (1965) the procedure was a little different, since the point of departure was a statement taken from the language of science; the independent play of the visual images had to arise from this conceptual statement. My aim was to show that writing using images typical of myth can grow from any soil, even from language farthest away from any visual image, as the language of science is today. Even in reading the most technical scientific book or the most abstract book of philosophy, one can come across a phrase that unexpectedly stimulates the visual imagina- tion. We are therefore in one of those situations where the image is determined by a preexistent written text (a page or a single sentence that I come across in my reading), and from this may spring an imaginative process that ‘might either be in the spirit of the text or go off in a direction all its own. The first cosmicomic I wrote, “The Distance of the Moon,” is possibly the most “surrealistic,” in the sense that the impulse, derived from gravitationa.l physics, leaves the door open to a dreamlike fantasy. In other cosmicomics the plot is guided by an idea more in keeping with the scientific point of departure, but always clad in a shell of imagination and feeling, and spoken by either one voice or two. In short, my procedure aims at uniting the spontaneous generation of images and the intentionality of discursive thought.",
+      "textual_tools": [
+        "exemplum",
+        "contrast"
+      ],
+      "supports_arguments": [
+        "A3",
+        "A4"
+      ]
+    },
+    {
+      "move": "LOGOS: Synthesize his method as uniting spontaneous image-generation and discursive intentionality",
+      "contribution": "Calvino explicitly formulates his compositional procedure as a rational synthesis: spontaneous, intrinsically-logical image-production is progressively constrained and organized by reasoning and verbal-discursive logic, while still insisting that visual invention can remain decisively determinative when conceptual/linguistic resources fall short.",
+      "text_reference": "Calvino, “Visibility” (Six Memos for the Next Millennium), pp. 90–91 (paragraph beginning “In short, my procedure aims…”)",
+      "full_text_snippet": "In short, my procedure aims at uniting the spontaneous generation of images and the intentionality of discursive thought. Even when the opening gambit is played by the visual imagination, putting its own intrinsic logic to work, it finds itself sooner or later caught in a web where reasoning and verbal expression also impose their logic. Yet the visual solutions continue to be determining factors and sometimes unexpectedly come to decide situations that neither the conjectures of thought nor the resources of language would be capable of resolving.",
+      "textual_tools": [
+        "definition",
+        "contrast"
+      ],
+      "supports_arguments": [
+        "A3"
+      ]
+    },
+    {
+      "move": "LOGOS + CONCESSION: asserts imagination is inevitably anthropomorphic despite science’s anti-anthropomorphic drive",
+      "contribution": "Calvino concedes that science attracts him because it strives to escape anthropomorphic ways of knowing, but then reasons that imagination cannot avoid anthropomorphism; this logical pivot justifies Cosmicomics’ anthropomorphic, speaking-universe premise even in a cosmos where humans never existed.",
+      "text_reference": "VISIBILITY, pp. 90–91 (paragraph beginning “One point to be cleared up about anthropomorphism in Cosmicomics”)",
+      "full_text_snippet": "One point to be cleared up about anthropomorphism in Cosmicomics: although science interests me just because of its efforts to escape from anthropomorphic knowledge, 1 am nonetheless convinced that our imagination cannot be anything but anthropomorphic. This is the reason for my anthropomorphic treatment of a universe in which man has never existed, and I would add that it seems extremely unlikely that man could ever exist in such a universe.",
+      "textual_tools": [
+        "concession",
+        "contrast"
+      ],
+      "supports_arguments": [
+        "A4"
+      ]
+    },
+    {
+      "move": "LOGOS+ETHOS: Answer Starobinski by adopting a deliberately ambivalent stance (instrument + world-soul aspiration).",
+      "contribution": "Calvino explicitly weighs Starobinski’s two models of imagination, stating that by the logic of his own method he “ought” to endorse imagination-as-instrument (rational plan + image-logic), yet ethically/epistemically he confesses a counter-impulse toward a non-subjective knowledge “outside the individual,” aligning him with world-soul identification—before reframing with a third definition (imagination as the repertory of the potential).",
+      "text_reference": "VISIBILITY lecture, paragraph beginning “The time has come for me to answer the question I put to myself regarding Starobinski’s two modes of thought…,” approx. pp. 90–91 in the provided excerpt (immediately after the Starobinski summary).",
+      "full_text_snippet": "The time has come for me to answer the question I put to myself regarding Starobinski’s two modes of thought: imagination as an instrument of knowledge or as identification with the world soul. Which do I choose? From what I have said, I ought to be a determined supporter of the first tendency, since for me the story is the union of a spontaneous logic of images and a plan carried out on the basis of a rational intention. But, at the same time, | have always sought out in the imagination a means to attain a knowledge that is outside the individual, outside the subjective. It is right, then, for me to declare myself closer to the second position, that of identification with the world soul. Still there is another definition in which I recognize myself fully, and that is the imagination as a repertory of what is potential, what is hypothetical, of what does not exist and has never existed, and perhaps will never exist but might have existed. In Starobinski’s treatment of the subject, this comes up when he mentions Giordano Bruno. According to Bruno, the spiritus phantasticus is “mundus quidem et sinus inexplebilis formarum et specierum,” that is, a world or a gulf, never saturable, of forms and images. So, then, I believe that to draw on this gulf of potential multiplicity is indispensable to any form of knowledge. The poet’s mind, and at a few decisive moments the mind of the scientist, works according to a process of association of images that is the quickest way to link and to choose between the infinite forms of the possible and the impossible. The imagination is a kind of \" electronic machine that takes account of all possible combinations and chooses the ones that are appropriate to a particular purpose, or are simply the most interesting, pleasing, or amusing.",
+      "textual_tools": [
+        "confession",
+        "contrast"
+      ],
+      "supports_arguments": [
+        "A4",
+        "A3"
+      ]
+    },
+    {
+      "move": "LOGOS: Introduce a third definition—imagination as a repertory of the potential/hypothetical",
+      "contribution": "After weighing Starobinski’s two broad tendencies (imagination as knowledge-instrument vs. identification with the world soul), Calvino adds a third, more comprehensive definition that he claims fits him “fully”: imagination as a storehouse of the merely possible (including what does not and may never exist), grounding it in Giordano Bruno’s concept of the spiritus phantasticus as an inexhaustible “gulf” of forms.",
+      "text_reference": "\"Visibility\" (Lezioni americane / Six Memos for the Next Millennium), paragraph beginning “Still there is another definition in which I recognize myself fully …” (in the provided excerpt, immediately after “Still there is another definition…”; around VISIBILITY p. 91).",
+      "full_text_snippet": "Still there is another definition in which I recognize myself fully, and that is the imagination as a repertory of what is potential, what is hypothetical, of what does not exist and has never existed, and perhaps will never exist but might have existed. In Starobinski’s treatment of the subject, this comes up when he mentions Giordano Bruno. According to Bruno, the spiritus phantasticus is “mundus quidem et sinus inexplebilis formarum et specierum,” that is, a world or a gulf, never saturable, of forms and images. So, then, I believe that to draw on this gulf of potential multiplicity is indispensable to any form of knowledge.",
+      "textual_tools": [
+        "definition",
+        "contrast"
+      ],
+      "supports_arguments": [
+        "A4"
+      ]
+    },
+    {
+      "move": "ETHOS+LOGOS: Cite Giordano Bruno (spiritus phantasticus) to authorize the ‘bottomless gulf’ metaphor",
+      "contribution": "By invoking Bruno’s Latin formulation and immediately glossing it, Calvino borrows philosophical authority (ethos) while supplying a definitional/logical warrant (logos) for conceiving imagination as an inexhaustible “gulf” of forms and images from which knowledge and artistic/scientific selection proceed.",
+      "text_reference": "VISIBILITY (section discussing Starobinski; around ‘VISIBILITY – 91’ in the provided text), paragraph beginning “Still there is another definition…”",
+      "full_text_snippet": "Still there is another definition in which I recognize myself fully, and that is the imagination as a repertory of what is potential, what is hypothetical, of what does not exist and has never existed, and perhaps will never exist but might have existed. In Starobinski’s treatment of the subject, this comes up when he mentions Giordano Bruno. According to Bruno, the spiritus phantasticus is “mundus quidem et sinus inexplebilis formarum et specierum,” that is, a world or a gulf, never saturable, of forms and images. So, then, I believe that to draw on this gulf of potential multiplicity is indispensable to any form of knowledge. The poet’s mind, and at a few decisive moments the mind of the scientist, works according to a process of association of images that is the quickest way to link and to choose between the infinite forms of the possible and the impossible. The imagination is a kind of \" electronic machine\" that takes account of all possible combinations and chooses the ones that are appropriate to a particular purpose, or are simply the most interesting, pleasing, or amusing.",
+      "textual_tools": [
+        "citation",
+        "philosophical_reference",
+        "metaphor"
+      ],
+      "supports_arguments": [
+        "A4"
+      ]
+    },
+    {
+      "move": "LOGOS: Argue imagination is indispensable to knowledge for poet and (at decisive moments) scientist via rapid image-association.",
+      "contribution": "Calvino reasons from Giordano Bruno’s definition of the spiritus phantasticus as an inexhaustible “gulf” of forms to claim that accessing this reservoir of potentiality is necessary for knowledge. He then generalizes the cognitive mechanism: both poets and, at key moments, scientists think by rapid association of images as the quickest way to connect and select among possible/impossible forms, likening imagination to an “electronic machine” that computes combinations and chooses fitting ones.",
+      "text_reference": "“Visibility,” paragraph beginning “Still there is another definition in which I recognize myself fully…” (around VISIBILITY pp. 91–92 in the provided excerpt).",
+      "full_text_snippet": "Still there is another definition in which I recognize myself fully, and that is the imagination as a repertory of what is potential, what is hypothetical, of what does not exist and has never existed, and perhaps will never exist but might have existed. In Starobinski’s treatment of the subject, this comes up when he mentions Giordano Bruno. According to Bruno, the spiritus phantasticus is “mundus quidem et sinus inexplebilis formarum et specierum,” that is, a world or a gulf, never saturable, of forms and images. So, then, I believe that to draw on this gulf of potential multiplicity is indispensable to any form of knowledge. The poet’s mind, and at a few decisive moments the mind of the scientist, works according to a process of association of images that is the quickest way to link and to choose between the infinite forms of the possible and the impossible. The imagination is a kind of \" electronic machine that takes account of all possible combinations and chooses the ones that are appropriate to a particular purpose, or are simply the most interesting, pleasing, or amusing.",
+      "textual_tools": [
+        "definition",
+        "scientific_reference"
+      ],
+      "supports_arguments": [
+        "A4"
+      ]
+    },
+    {
+      "move": "LOGOS: Metaphorize imagination as an “electronic machine” that enumerates possible combinations and selects the apt/interesting ones.",
+      "contribution": "Calvino uses a quasi-scientific, rational metaphor to explain imagination as a combinatorial, selection-driven process—linking poetic/scientific creativity to the rapid linking and choosing among infinite possibilities (possible/impossible) according to purpose or interest.",
+      "text_reference": "VISIBILITY (Six Memos for the Next Millennium), around p. 91: paragraph beginning “So, then, I believe that to draw on this gulf of potential multiplicity…” and containing “The imagination is a kind of ‘electronic machine’…”",
+      "full_text_snippet": "So, then, I believe that to draw on this gulf of potential multiplicity is indispensable to any form of knowledge. The poet’s mind, and at a few decisive moments the mind of the scientist, works according to a process of association of images that is the quickest way to link and to choose between the infinite forms of the possible and the impossible. The imagination is a kind of \" electronic machine that takes account of all possible combinations and chooses the ones that are appropriate to a particular purpose, or are simply the most interesting, pleasing, or amusing.",
+      "textual_tools": [
+        "metaphor",
+        "analogy"
+      ],
+      "supports_arguments": [
+        "A4"
+      ]
+    },
+    {
+      "move": "LOGOS: Raises the problem of the ‘indirect imaginary’ (culture’s supply of images) in order to pivot into a critique/questioning of media saturation and its effects on imagination.",
+      "contribution": "Calvino explicitly flags an unresolved explanatory problem—how culturally supplied (including mass-cultural) images feed the imaginative ‘gulf’ of potentiality—and immediately converts that problem into a forward-looking inquiry about whether individual imaginative power can survive the modern ‘civilization of the image,’ i.e., inundation by prefabricated media images.",
+      "text_reference": "VISIBILITY, around pp. 91–92 (paragraph beginning “I have yet to explain what part the indirect imaginary…”).",
+      "full_text_snippet": "I have yet to explain what part the indirect imaginary has in this gulf of the fantastic, by which I mean the images supplied by culture, whether this be mass culture or any other kind of tradition. This leads to another question: What will be the future of the individual imagination in what is usually called the “civilization of the image”? Will the power of evoking images of things that are not there continue to develop in a human race increasingly inundated by a flood of prefabricated images?",
+      "textual_tools": [
+        "question",
+        "definition"
+      ],
+      "supports_arguments": [
+        "A5",
+        "A6"
+      ]
+    },
+    {
+      "move": "PATHOS+LOGOS: Diagnose image-bombardment as eroding the distinction between lived experience and fleeting TV impressions.",
+      "contribution": "Calvino uses a cause-and-effect diagnosis (inundation of prefabricated images → degraded memory and perceptual discrimination) to create urgency for why “visibility” must be defended as a human faculty.",
+      "text_reference": "“Visibility,” paragraph beginning “At one time the visual memory of an individual was limited…” (p. 92 in the provided excerpt).",
+      "full_text_snippet": "At one time the \nvisual memory of an individual was limited to the heritage of his direct experiences and to a restricted repertory of images reflected in culture. The possibility of giving form to personal myths arose from the way in which the fragments of this memory came together in unexpected and evocative combinations. We are bombarded today by such a quantity of images that we can no longer distinguish direct experience from what we have seen for a few seconds on television. The memory s littered with bits and pieces of images, like a rubbish dump, and it is more and more unlikely that any one form among so many will succeed in standing out.",
+      "textual_tools": [
+        "contrast",
+        "metaphor"
+      ],
+      "supports_arguments": [
+        "A5"
+      ]
+    },
+    {
+      "move": "PATHOS: Depict memory as a ‘rubbish dump’ of fragments where no form stands out",
+      "contribution": "Calvino uses a vivid, emotionally charged metaphor (“rubbish dump”) to evoke anxiety and loss: modern image-saturation degrades memory into scattered debris, making it difficult for any coherent, meaningful form to emerge or remain distinct.",
+      "text_reference": "VISIBILITY, p. 92 (paragraph beginning “At one time the visual memory of an individual was limited…” and ending “…will succeed in standing out.”)",
+      "full_text_snippet": "At one time the visual memory of an individual was limited to the heritage of his direct experiences and to a restricted repertory of images reflected in culture. The possibility of giving form to personal myths arose from the way in which the fragments of this memory came together in unexpected and evocative combinations. We are bombarded today by such a quantity of images that we can no longer distinguish direct experience from what we have seen for a few seconds on television. The memory s littered with bits and pieces of images, like a rubbish dump, and it is more and more unlikely that any one form among so many will succeed in standing out.",
+      "textual_tools": [
+        "metaphor"
+      ],
+      "supports_arguments": [
+        "A5"
+      ]
+    },
+    {
+      "move": "LOGOS+PATHOS: Issues an explicit warning that “visibility” is a value to be saved because modern image-saturation threatens our inner capacity to focus and visualize (to form images with eyes shut, to visualize from written words, to think in images).",
+      "contribution": "Calvino justifies including “visibility” among the values by explicitly warning that the contemporary flood of prefabricated images endangers a basic human faculty—inner visualization and image-based thinking—thereby making “visibility” something that must be actively preserved.",
+      "text_reference": "VISIBILITY, p. 92 (paragraph beginning “If I have included visibility in my list of values to be saved…”)",
+      "full_text_snippet": "If I have included visibility in my list of values to be saved, it is to give warning of the danger we run in losing a basic human faculty: the power of bringing visions into focus with our eyes shut, of bringing forth forms and colors from the lines of black letters on a white page, and in fact of thinking in terms of images.",
+      "textual_tools": [
+        "definition",
+        "contrast"
+      ],
+      "supports_arguments": [
+        "A5",
+        "A1"
+      ]
+    },
+    {
+      "move": "LOGOS: Propose a self-directed ‘pedagogy of the imagination’ aimed at crystallized ‘icastic’ forms",
+      "contribution": "Calvino argues (as a rational response to the contemporary “civilization of the image”) that we must deliberately train ourselves to discipline inner vision—neither repressing it nor letting it dissolve into vague daydreams—so that mental images become clear, memorable, and autonomous (“icastic”).",
+      "text_reference": "Calvino, “Visibility,” paragraph beginning “If I have included visibility in my list of values to be saved…” (in the provided excerpt, immediately after the discussion of being ‘bombarded’ by prefabricated images; pp. ~92–93).",
+      "full_text_snippet": "If I have included visibility in my list of values to be saved, it is to give warning of the danger we run in losing a basic human faculty: the power of bringing visions into focus with our eyes shut, of bringing forth forms and colors from the lines of black letters on a white page, and in fact of thinking in terms of images. I have in mind some possible pedagogy of the imagination that would accustom us to control our own inner vision without suffocating it or letting it fall, on the other hand, into confused, ephemeral daydreams, but would enable the images to crystallize into a well-defined, memorable, and self-sufficient form, the icastic form. This is of course a kind of pedagogy that we can only exercise upon ourselves, according to methods invented for the occasion and with unpredictable results.",
+      "textual_tools": [
+        "definition",
+        "contrast"
+      ],
+      "supports_arguments": [
+        "A5"
+      ]
+    },
+    {
+      "move": "ETHOS: Situate himself biographically as a child of an early ‘civilization of images’ (intermediate period)",
+      "contribution": "Calvino builds authorial credibility by grounding his claims about the ‘civilization of images’ in firsthand autobiography, presenting himself as formed in an intermediate historical moment of illustrated print culture and then shaped by a later, consuming passion for cinema.",
+      "text_reference": "VISIBILITY (pp. 92–93 in the provided excerpt), paragraph beginning “In my own early development…”",
+      "full_text_snippet": "In my own early development, 1 was already a child of the “civilization of images,” even if this was still in its infancy and a far cry from the inflations of today. Let us say that I am a product of an intermediate period, when the colored illustrations that were our childhood companions, in books, weekly magazines, and toys, were very important to us. I think that being born during that period made a profound mark on my development. My imaginary world was first influenced by the illustrations in the Corriere dei piccoli, the most widely circulated weekly for children. I am speaking of my life between three and thirteen years of age, before a passion for the cinema became an absolute obsession, one that lasted all through my adolescence.",
+      "textual_tools": [
+        "anecdote",
+        "confession"
+      ],
+      "supports_arguments": [
+        "A5",
+        "A1"
+      ]
+    },
+    {
+      "move": "ETHOS+LOGOS: Describe pre-literacy comics-reading as pure image-sequencing that trains narrative invention",
+      "contribution": "Calvino grounds his claim in autobiographical authority (ethos), then reasons from that experience (logos): because he couldn’t read the captions, he followed only the sequence of images, mentally generating narrative links, variants, and crossovers—presenting this as an early, systematic training in storytelling/invention.",
+      "text_reference": "VISIBILITY, pp. 93–94 (Corriere dei piccoli episode, pre-literacy comics reading)",
+      "full_text_snippet": "I used to live with this little magazine, which my mother had begun buying and collecting even before I was born and had bound into volumes year by year. I would spend hours following the cartoons of each series from one issue to another, while in my mind I told myself the stories, interpreting the scenes in different ways—I produced variants, put together the single episodes into a story of broader scope, thought out and isolated and then connected the recurring elements in each series, mixing up one series with another, and invented new series in which the secondary characters became protagonists.",
+      "textual_tools": [
+        "anecdote",
+        "exemplum",
+        "catalog"
+      ],
+      "supports_arguments": [
+        "A1",
+        "A3"
+      ]
+    },
+    {
+      "move": "ETHOS+LOGOS: Calvino concedes a drawback of his wordless-comic reading habit (it delayed his ability to concentrate on written text), then reframes that same habit as a formative benefit (training in narrative invention, stylization, and compositional technique).",
+      "contribution": "Builds ethos by candidly admitting a developmental deficit, and logos by offering a causal, experience-based justification that the deficit was offset by concrete artistic gains (fablemaking, stylization, image composition).",
+      "text_reference": "VISIBILITY, in the childhood-comics section (around pp. 93–94 in the excerpt provided), paragraph beginning “In any case, | preferred to ignore the written lines…”",
+      "full_text_snippet": "In any case, | preferred to ignore the written lines and to continue with my favorite occupation of daydreaming within the pictures and their sequence. This habit undeniably caused a delay in my ability to concentrate on the written word, and I acquired the attention needed for reading only at a later stage and with effort. But reading the pictures without words was certainly a schooling in fablemaking, in stylization, in the composition of the image. For example, the elegant way in which Pat O’Sullivan could draw the background in a little, square cartoon showing the black silhouette of Felix the Cat on a road that lost itself in a landscape beneath a full moon in a black sky: I think that has remained an ideal for me.",
+      "textual_tools": [
+        "confession",
+        "reversal"
+      ],
+      "supports_arguments": [
+        "A5",
+        "A3",
+        "A1"
+      ]
+    },
+    {
+      "move": "PATHOS: Offers a single unforgettable visual ideal (Felix’s silhouette under the moon) as an emblem of “icastic” clarity—an image he says has “remained an ideal for me.”",
+      "contribution": "By anchoring his abstract value of visual precision in a vivid childhood memory, Calvino makes “icastic” clarity emotionally legible and memorable, showing how one sharply defined image can become a lifelong aesthetic standard.",
+      "text_reference": "VISIBILITY, pp. 93–94 (paragraph beginning “When I learned to read…” and ending “has remained an ideal for me.”)",
+      "full_text_snippet": "When [ learned to read, the advantage I gained was minimal. Those simple-minded rhyming couplets provided no illuminating information; often they were stabs in the dark like my own, and it was evident that the rhymster had no idea of what might have been in the balloons of the original, either because he did not understand English or because he was working from cartoons that had already been redrawn and rendered wordless. In any case, | preferred to ignore the written lines and to continue with my favorite occupation of daydreaming within the pictures and their sequence. This habit undeniably caused a delay in my ability to concentrate on the written word, and I acquired the attention needed for reading only at a later stage and with effort. But reading the pictures without words was certainly a schooling in fablemaking, in stylization, in the composition of the image. For example, the elegant way in which Pat O’Sullivan could draw the background in a little, square cartoon showing the black silhouette of Felix the Cat on a road that lost itself in a landscape beneath a full moon in a black sky: I think that has remained an ideal for me.",
+      "textual_tools": [
+        "exemplum",
+        "metaphor"
+      ],
+      "supports_arguments": [
+        "A5",
+        "A1"
+      ]
+    },
+    {
+      "move": "LOGOS+ETHOS: Link childhood image-combinatorics to later constraints-based recomposition (tarot; fantastic iconology)",
+      "contribution": "Calvino explicitly grounds his later constraints-driven method (deriving multiple narratives from fixed images like tarot cards, then extending the same recombinatory reading to famous paintings) in his childhood practice of inventing and varying stories by poring over wordless comic-strip sequences—thus providing both personal credibility (ethos) and a causal explanation (logos) for The Castle of Crossed Destinies as a “fantastic iconology.”",
+      "text_reference": "VISIBILITY, around pp. 94–95 (paragraph beginning “The work I did later in life…”)",
+      "full_text_snippet": "The work I did later in life, extracting stories from the mysterious figures of the tarot and interpreting the same figure in a different way each time, certainly had its roots in my obsessive porings over pages and pages of cartoons when I was a child. What I was trying to do in The Castle of Crossed Destinies (Il castello dei destini incrociati) is a kind of “fantastic iconology,” not only with the tarot but also with great paintings. In fact I attempted to interpret the paintings of Carpaccio in San Giorgio degli Schiavoni in Venice, following the cycles of St. George and St. Jerome as if they were one story, the life of a single person, and to identify my own life with that of this George-Jerome. This fantastic iconology has become my habitual way of expressing my love of painting. I have adopted the method of telling my own stories, starting from pictures famous in the history of art or at any rate pictures that have made an impact on me.",
+      "textual_tools": [
+        "anecdote",
+        "exemplum",
+        "definition"
+      ],
+      "supports_arguments": [
+        "A6",
+        "A3",
+        "A4"
+      ]
+    },
+    {
+      "move": "LOGOS+PATHOS: Exemplify radical recontextualization by narrativizing Carpaccio’s cycles into one life and identifying it with his own.",
+      "contribution": "Calvino logically explains his interpretive method (“fantastic iconology”) while emotionally/persuasively grounding it in autobiographical identification—reframing Carpaccio’s separate saint cycles as a single life-story that becomes a mirror for his own.",
+      "text_reference": "VISIBILITY, paragraph beginning “What I was trying to do in The Castle of Crossed Destinies…,” in the provided excerpt (around pp. 94–95).",
+      "full_text_snippet": "What I was trying to do in The Castle of Crossed Destinies (Il castello dei destini incrociati) is a kind of “fantastic iconology,” not only with the tarot but also with great paintings. In fact I attempted to interpret the paintings of Carpaccio in San Giorgio degli Schiavoni in Venice, following the cycles of St. George and St. Jerome as if they were one story, the life of a single person, and to identify my own life with that of this George-Jerome. This fantastic iconology has become my habitual way of expressing my love of painting. I have adopted the method of telling my own stories, starting from pictures famous in the history of art or at any rate pictures that have made an impact on me.",
+      "textual_tools": [
+        "exemplum",
+        "anecdote"
+      ],
+      "supports_arguments": [
+        "A6",
+        "A4"
+      ]
+    },
+    {
+      "move": "LOGOS: Provide a four-factor catalog of what constitutes literary visual imagination",
+      "contribution": "Calvino enumerates four constituent sources/processes of the literary visual imagination—(1) direct observation, (2) oneiric/phantasmic transfiguration, (3) culturally transmitted figurative worlds, and (4) abstraction/condensation/interiorization of sense experience—explicitly tying this last process to both visualization and verbalization, thereby grounding his argument in an analytical taxonomy rather than example alone.",
+      "text_reference": "VISIBILITY, p. 95",
+      "full_text_snippet": "Let us say that various elements concur in forming the visual part of the literary imagination: direct observation of the real world, phantasmic and oneiric transfiguration, the figurative world as it is transmitted by culture at its various levels, and a process of abstraction, condensation, and interiorization of sense experience, a matter of prime importance to both the visualization and the verbalization of thought. All these features are to some extent to be found in the authors I acknowledge as models, above all at those times particularly favorable to the visual imagination—that is, in the literatures of the Renaissance, the Baroque, and the Romantic age. In an anthology that I compiled of nineteenth-century fantastic tales, [ followed the visionary and spectacular vein that pulses in the stories of Hoffmann, Chamisso, Arnim, Eichendorff, Potocki, Gogol, Nerval, Gautier, Hawthorne, Poe, Dickens, Turgenev, Leskov, and continues down to Stevenson, Kipling, and Wells. And along with this I followed another, sometimes in the very same authors: the vein that makes fantastic events spring from the everyday—an inner, mental, invisible fantasy, culminating in Henry James.",
+      "textual_tools": [
+        "catalog",
+        "definition"
+      ],
+      "supports_arguments": [
+        "A1",
+        "A4",
+        "A6"
+      ]
+    },
+    {
+      "move": "ETHOS: Build a historical canon of ‘favorable’ periods (Renaissance/Baroque/Romantic) and acknowledged models",
+      "contribution": "Calvino establishes credibility by aligning his account of “visibility” with a lineage of respected literary periods and a roster of canonical authors he names as his models, presenting these eras (Renaissance, Baroque, Romantic) as especially conducive to visual imagination.",
+      "text_reference": "VISIBILITY, around pp. 95–96 (paragraph beginning “Let us say that various elements concur…” and containing “Renaissance, the Baroque, and the Romantic age”).",
+      "full_text_snippet": "Let us say that various elements concur in forming the visual part of the literary imagination: direct observation of the real world, phantasmic and oneiric transfiguration, the figurative world as it is transmitted by culture at its various levels, and a process of abstraction, condensation, and interiorization of sense experience, a matter of prime importance to both the visualization and the verbalization of thought. All these features are to some extent to be found in the authors I acknowledge as models, above all at those times particularly favorable to the visual imagination—that is, in the literatures of the Renaissance, the Baroque, and the Romantic age. In an anthology that I compiled of nineteenth-century fantastic tales, [ followed the visionary and spectacular vein that pulses in the stories of Hoffmann, Chamisso, Arnim, Eichendorff, Potocki, Gogol, Nerval, Gautier, Hawthorne, Poe, Dickens, Turgenev, Leskov, and continues down to Stevenson, Kipling, and Wells. And along with this I followed another, sometimes in the very same authors: the vein that makes fantastic events spring from the everyday—an inner, mental, invisible fantasy, culminating in Henry James.",
+      "textual_tools": [
+        "exemplum",
+        "catalog"
+      ],
+      "supports_arguments": [
+        "A6",
+        "A1"
+      ]
+    },
+    {
+      "move": "ETHOS+LOGOS: Catalog a transnational lineage of fantastic writers to map a tradition of the visible (the “visionary and spectacular vein,” from Hoffmann through Wells).",
+      "contribution": "Calvino bolsters his credibility (ethos) by situating his account of visibility within an established, international canon of fantastic literature, and he organizes that canon analytically (logos) by naming a specific “vein” of the fantastic and tracing its continuity across authors and decades.",
+      "text_reference": "VISIBILITY, p. 95 (paragraph beginning “Let us say that various elements concur in forming the visual part of the literary imagination…”).",
+      "full_text_snippet": "Let us say that various elements concur in forming the visual part of the literary imagination: direct observation of the real world, phantasmic and oneiric transfiguration, the figurative world as it is transmitted by culture at its various levels, and a process of abstraction, condensation, and interiorization of sense experience, a matter of prime importance to both the visualization and the verbalization of thought. All these features are to some extent to be found in the authors I acknowledge as models, above all at those times particularly favorable to the visual imagination—that is, in the literatures of the Renaissance, the Baroque, and the Romantic age. In an anthology that I compiled of nineteenth-century fantastic tales, I followed the visionary and spectacular vein that pulses in the stories of Hoffmann, Chamisso, Arnim, Eichendorff, Potocki, Gogol, Nerval, Gautier, Hawthorne, Poe, Dickens, Turgenev, Leskov, and continues down to Stevenson, Kipling, and Wells. And along with this I followed another, sometimes in the very same authors: the vein that makes fantastic events spring from the everyday—an inner, mental, invisible fantasy, culminating in Henry James.",
+      "textual_tools": [
+        "catalog",
+        "exemplum"
+      ],
+      "supports_arguments": [
+        "A6"
+      ]
+    },
+    {
+      "move": "LOGOS: Distinguish two veins of the fantastic (spectacular/visionary vs everyday-born inner/invisible, culminating in Henry James).",
+      "contribution": "Calvino logically classifies “fantastic” narrative into two contrasting but sometimes coexisting tendencies—one driven by outward spectacle and visionary effects, the other generated from quotidian reality and moving inward toward mental/invisible phenomena—thereby clarifying the tradition he draws on and the lineage of each vein.",
+      "text_reference": "VISIBILITY (around p. 95), paragraph beginning “Let us say that various elements concur…” and ending “…culminating in Henry James.”",
+      "full_text_snippet": "Let us say that various elements concur in forming the visual part of the literary imagination: direct observation of the real world, phantasmic and oneiric transfiguration, the figurative world as it is transmitted by culture at its various levels, and a process of abstraction, condensation, and interiorization of sense experience, a matter of prime importance to both the visualization and the verbalization of thought. All these features are to some extent to be found in the authors I acknowledge as models, above all at those times particularly favorable to the visual imagination—that is, in the literatures of the Renaissance, the Baroque, and the Romantic age. In an anthology that I compiled of nineteenth-century fantastic tales, \\[ followed the visionary and spectacular vein that pulses in the stories of Hoffmann, Chamisso, Arnim, Eichendorff, Potocki, Gogol, Nerval, Gautier, Hawthorne, Poe, Dickens, Turgenev, Leskov, and continues down to Stevenson, Kipling, and Wells. And along with this I followed another, sometimes in the very same authors: the vein that makes fantastic events spring from the everyday—an inner, mental, invisible fantasy, culminating in Henry James.",
+      "textual_tools": [
+        "contrast",
+        "definition"
+      ],
+      "supports_arguments": [
+        "A6"
+      ]
+    },
+    {
+      "move": "LOGOS: Poses a future-facing dilemma about the viability of fantastic literature under a flood of prefabricated images, then logically enumerates two concrete survival strategies—(1) recycling existing images in new contexts and (2) wiping the slate clean via radical reduction/minimalism (Beckett).",
+      "contribution": "Calvino advances his argument in “Visibility” by diagnosing a looming cultural condition (image saturation) and offering a reasoned, two-pronged set of responses for how literature—especially the fantastic—might continue to generate meaningful imaginative visions despite mass-media cliché and overproduction of images.",
+      "text_reference": "Visibility, pp. 95–96 (paragraph beginning “Will the literature of the fantastic be possible in the twentyfirst century…”)",
+      "full_text_snippet": "Will the literature of the fantastic be possible in the twentyfirst century, with the growing inflation of prefabricated images? Two paths seem to be open from now on. (1) We could recycle used images in a new context that changes their meaning. Postmodernism may be seen as the tendency to make ironic use of the stock images of the mass media, or to inject the taste for the marvelous inherited from literary tradition into narrative mechanisms that accentuate its alienation. (2) We could wipe the slate clean and start from scratch. Samuel Beckett has obtained the most extraordinary results by reducing visual and linguistic elements to a minimum, as if in a world after the end of the world.",
+      "textual_tools": [
+        "question",
+        "catalog",
+        "contrast",
+        "exemplum"
+      ],
+      "supports_arguments": [
+        "A6",
+        "A5"
+      ]
+    },
+    {
+      "move": "ETHOS+LOGOS: Elevate Balzac’s “The Unknown Masterpiece” as an early ‘nodal’ prophecy where these tensions converge.",
+      "contribution": "Calvino asserts Balzac’s tale as “perhaps the first” text where the modern problems of visibility/imagination/language converge, grounds this claim by situating Balzac historically at a ‘nodal’/liminal point (visionary and realistic at once), and supports it with factual evidence about Balzac’s revisions (1831–1837) and shifting genre labels (“conte fantastique” → “étude philosophique”).",
+      "text_reference": "VISIBILITY, pp. 95–96 (paragraph beginning “Perhaps the first text in which all these problems are present…”).",
+      "full_text_snippet": "Perhaps the first text in which all these problems are present at the same time is Balzac’s Le chef-d’oeuvre inconnu (The Unknown Masterpiece). And it is no coincidence that what we may call a prophetic insight came from Balzac, situated as he was at a nodal point in the history of literature, in a liminal experience, now visionary and now realistic, now both together—always apparently drawn by the forces of nature, though always very much aware of what he was doing. Le chef-d'oeuvre inconnu, on which he worked from 1831 to 1837, at first carried the subtitle of “conte fantastique,” while in the final version it figures as an “étude philosophique.” What happened in between was that—as Balzac himself puts it in another story—literature had killed the fantastic.",
+      "textual_tools": [
+        "exemplum",
+        "definition"
+      ],
+      "supports_arguments": [
+        "A7",
+        "A6"
+      ]
+    },
+    {
+      "move": "LOGOS: Uses Balzac’s revision history as evidence that modernity tightens its criteria—reclassifying the tale from ‘fantastic’ to ‘philosophical study’ and reinterpreting Frenhofer from visionary seer to madman.",
+      "contribution": "By narrating how Balzac repeatedly revises the story’s framing (subtitle), reception (admiration → incomprehension), and ending (mystic isolation → madness/suicide), Calvino argues that the modern literary moment increasingly delegitimizes the fantastic and pathologizes visionary imagination.",
+      "text_reference": "VISIBILITY, paragraph beginning “Perhaps the first text in which all these problems…” (around pp. 95–96 in the provided excerpt).",
+      "full_text_snippet": "Perhaps the first text in which all these problems are present at the same time is Balzac’s Le chef-d’oeuvre inconnu (The Unknown 96 - VISIBILITY Masterpiece). And it is no coincidence that what we may call a prophetic insight came from Balzac, situated as he was at a nodal point in the history of literature, in a liminal experience, now visionary and now realistic, now both together—always apparently drawn by the forces of nature, though always very much aware of what he was doing. Le chef-d'oeuvre inconnu, on which he worked from 1831 to 1837, at first carried the subtitle of “conte fantastique,” while in the final version it figures as an “étude philosophique.” What happened in between was that—as Balzac himself puts it in another story—literature had killed the fantastic. In the first version of the story (published in a magazine in 1831), the elderly painter Frenhofer’s perfect picture, in which only a woman’s foot emerges from a chaos of color, from a shapeless fog, is both understood and admired by the artist’s two colleagues, Pourbus and Nicholas Poussin: “Combien de jouissances sur ce morceau de toile!” (How many delights on this small piece of canvas!). And even the model, who does not understand it, is nonetheless impressed in some way. In the second version, still 1831 but in book form, a few added scraps of conversation reveal the incomprehension of Frenhofer’s colleagues. He is still an inspired mystic who lives for his ideal, but he is condemned to solitude. The final version (1837) adds many pages of technical reflection on painting, and an ending that makes it clear that Frenhofer is a madman doomed to lock himself up with his supposed masterpiece, then to burn it and commit suicide.",
+      "textual_tools": [
+        "exemplum",
+        "contrast",
+        "reversal"
+      ],
+      "supports_arguments": [
+        "A7",
+        "A6"
+      ]
+    },
+    {
+      "move": "LOGOS+ETHOS: Cite Hubert Damisch’s study to reframe Balzac’s story as a parable of literature’s unbridgeable gap between language and sense experience (and the elusiveness of visual imagination).",
+      "contribution": "By invoking Damisch as an authoritative critic (ethos) and adopting his interpretive frame (logos), Calvino legitimizes and redirects the reading of Balzac’s Le chef-d’oeuvre inconnu from a parable of modern art to a parable about literature’s structural limits—specifically, the gulf between linguistic expression and sensory/visual experience.",
+      "text_reference": "VISIBILITY, paragraph beginning “Le chef-d’oeuvre inconnu has often been commented on as a parable of modern art.” (pp. 96–97 in the provided excerpt).",
+      "full_text_snippet": "Le chef-d’oeuvre inconnu has often been commented on as a parable of modern art. Reading the latest of these studies, by Hubert Damisch (in Fenétre jaune cadmium, 1984), I realized that the story can also be read as a parable of literature, about the unbridgeable gulf between linguistic expression and sense experience, and the elusiveness of the visual imagination.",
+      "textual_tools": [
+        "citation",
+        "philosophical_reference",
+        "analogy"
+      ],
+      "supports_arguments": [
+        "A7"
+      ]
+    },
+    {
+      "move": "LOGOS: Close-read Balzac’s “indefinable” as a functional definition of the fantastic (launching the reader into imaginary space)",
+      "contribution": "Calvino treats “indefinable” not as mere vagueness but as an operative mechanism: once the writer places it before the reader’s eyes, it propels the reader into an imaginative dimension—thereby defining how the fantastic works.",
+      "text_reference": "VISIBILITY, p. 97 (paragraph beginning “Balzac’s first version contains a definition of the fantastic as indefinable…”)",
+      "full_text_snippet": "Balzac’s first version contains a definition of the fantastic as indefinable: “Pour toutes ces singularités, I'idiome moderne n’a qu’un mot: c’était indefinissable .. Admirable expression. Elle résume la littérature fantastique; elle dit tout ce qui échappe aux perceptions bornées de notre esprit; et quand vous l'avez placées sous les yeux d’un lecteur, il est lancé dans Pespace imaginaire” (For all these remarkable things, modern idiom has but the one word: it was indefinable . . . An admirable expression. It sums up the literature of the fantastic; it says everything that eludes the limited perceptions of our spirit; and when you have placed it before the eyes of a reader, he is launched into imaginary space).",
+      "textual_tools": [
+        "citation",
+        "definition"
+      ],
+      "supports_arguments": [
+        "A1",
+        "A7"
+      ]
+    },
+    {
+      "move": "LOGOS+PATHOS: Coins and theorizes “the undecidable” as the link among three infinities (imagination, lived experience, writing), answers the finite-lifetime objection via Bruno/Balzac/Hofstadter’s recursion, and culminates in the affective “dunes-of-letters” image.",
+      "contribution": "Calvino reframes Balzac’s “indefinable” into a conceptual hinge (“the undecidable”) connecting three infinite domains, then uses philosophical/scientific analogies (Bruno’s bottomless well; Balzac’s homology; Hofstadter/Escher recursion) to intensify the claim that all realities and fantasies only take form through writing—ending with the tactile, pathos-charged image of letters as sand-dunes.",
+      "text_reference": "VISIBILITY, near the end of the lecture (in this excerpt spanning VISIBILITY pp. 97–99), paragraph beginning “The artist’s imagination is a world of potentialities…” and ending “like dunes shifted by the desert wind.”",
+      "full_text_snippet": "The artist’s imagination is a world of potentialities that no work will succeed in realizing. What we experience by living is another world, answering to other forms of order and disorder. The layers of words that accumulate on the page, like the layers of colors on the canvas, are yet another world, also infinite but more easily controlled, less refractory to formulation. The link between the three worlds is the indefinable spoken of by Balzac: or, rather, I would call it the undecidable, the paradox of an infinite whole that contains other infinite wholes. A writer—and I am speaking of a writer of infinite ambitions, like Balzac—carries out operations that involve the infinity of his imagination or the infinity of the contingency that may be attempted, or both, by means of the infinity of linguistic possibili- ties in writing. Some might object that a single lifetime, from birth to death, can contain only a finite amount of information. How can the individual’s stock of images and individual experience extend beyond that limit? Well, I believe that these attempts to escape the vortex of multiplicity are useless. Giordano Bruno explained to us that the spiritus phantasticus from which the writer’s imagination draws forms and figures is a bottomless well; and as for external reality, Balzac’s Comédie humaine starts from the assumption that the written world can be homologous to the living world, not only that of today but also of yesterday or tomorrow. As a writer of fantasy, Balzac tried to capture the world soul in a single symbol among the infinite number imaginable; but to do this he was forced to load the written word with such intensity that it would have ended by no longer referring to a world outside its own self, like the colors and lines in Frenhofer’s picture. When he reached this threshold, Balzac stopped and changed his whole program: no longer intensive but extensive writing. Balzac the realist would try through writing to embrace the infinite stretch of space and time, swarming with multitudes, lives, and stories. But could it not happen as it does in Escher’s pictures, which Douglas Hofstadter cites as an illustration of Gédel’s paradox? In a gallery of paintings, a man is looking at the landscape of a city, and this landscape opens up to embrace the gallery that contains it and the man who is looking at it. In his infinite Comédie humaine Balzac should also have included the writer of fantasy that he was or had been, with all his infinite fantasies; and he should have included the realistic writer that he was or wanted to be, intent on capturing the infinite real world in his “human comedy.” (Though maybe it is the infinite inner world of Balzac the fantasist that includes the inner world of Balzac the realist, because one of the infinite fantasies of the former coincides with the realistic infinity of the Comédie humaine . . . ... ) Still, all “realities” and “fantasies” can take on form only by ‘means of writing, in which outwardness and innerness, the world and I, experience and fantasy, appear composed of the same verbal material. The polymorphic visions of the eyes and the spirit are contained in uniform lines of small or capital letters, periods, commas, parentheses—pages of signs, packed as closely together as grains of sand, representing the many-colored spectacle of the world on a surface that is always the same and always different, like dunes shifted by the desert wind.",
+      "textual_tools": [
+        "definition",
+        "metaphor",
+        "analogy",
+        "concession",
+        "question",
+        "scientific_reference",
+        "philosophical_reference"
+      ],
+      "supports_arguments": [
+        "A7",
+        "A3",
+        "A1",
+        "A4"
+      ]
+    }
+  ]
+}

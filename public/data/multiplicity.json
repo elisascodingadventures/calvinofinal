@@ -1,0 +1,1099 @@
+{
+  "memo_title": "MULTIPLICITY",
+  "arguments": [
+    {
+      "id": "A1",
+      "claim": "The contemporary novel’s central “calling” is to function as an encyclopedia: a method of knowledge that maps reality as a network of connections.",
+      "summary": "Calvino frames multiplicity as an epistemological demand. Modern narrative (exemplified by Gadda) tries to represent each event as the convergence of many heterogeneous causes and relations—historical, linguistic, psychological, technical—so that any detail can radiate outward toward the whole world. The novel becomes not just storytelling but a cognitive instrument for grasping interdependence (a ‘system of systems’)."
+    },
+    {
+      "id": "A2",
+      "claim": "Modern literary totality cannot be closed and complete; it must be an “open encyclopedia,” where totality is only potential, conjectural, and manifold.",
+      "summary": "Against older models that enclosed knowledge within a stable, unitary order (Calvino’s emblem is medieval synthesis), Calvino argues that the modern world can only be rendered through competing interpretive methods, styles, and codes. What matters is not harmonious closure but the centrifugal force that produces plurality—multiple languages and perspectives as the best available guarantee of truth in a world that resists single, final explanations."
+    },
+    {
+      "id": "A3",
+      "claim": "Literature remains alive only by pursuing immeasurable, even unfinishable ambitions—especially the ambition to weave together disparate knowledges that science now keeps specialized.",
+      "summary": "Calvino defends “overambitious projects” in literature: attempts at the ‘novel about the universe,’ the ‘ultimate book,’ the ‘Absolute Book,’ or the ‘book about nothing.’ In an era when science distrusts grand unified explanations, literature’s distinctive challenge is precisely to reconnect domains (scientific, philosophical, poetic, technical) into a multifaceted vision—an integrative task other disciplines increasingly renounce."
+    },
+    {
+      "id": "A4",
+      "claim": "Encyclopedic multiplicity puts traditional novelistic form under pressure, often making endings and stable outlines impossible.",
+      "summary": "Through Gadda, Musil, and even Proust, Calvino treats incompletion not as mere failure but as a structural symptom of multiplicity: as the web of relations thickens, the work proliferates beyond containment. The novel’s attempt to include ‘everything’ destabilizes plot resolution and formal limits, because the very logic of connectivity keeps generating further ramifications."
+    },
+    {
+      "id": "A5",
+      "claim": "Multiplicity can be artistically mastered through exactitude, combinatory form, and constraint—rigorous structures that generate freedom rather than restrict it.",
+      "summary": "Calvino links multiplicity to techniques of concentration and controlled proliferation: Borges condenses whole cosmologies into a few pages; modern long novels tend to become modular and combinatory (“hypernovels”); Perec’s rule-governed architecture shows that constraints can produce inexhaustible invention and protect writing from vagueness. The broader claim is that mental orderliness and precision (Valéry’s ideal) are compatible with, and enabling of, maximal plurality."
+    },
+    {
+      "id": "A6",
+      "claim": "Multiplicity is not opposed to the self’s truth; the self is itself a combinatorial encyclopedia, and literature can move beyond the ego to give voice to the nonhuman.",
+      "summary": "Calvino answers the objection that proliferating possibilities dilutes personal sincerity by redefining identity: each person is a shifting compilation of experiences, readings, memories, and imagined materials. From there he extends multiplicity ethically and imaginatively: the most radical escape from the ego is a work ‘conceived from outside the self,’ capable of speaking for what lacks language—animals, plants, stones, manufactured matter—reviving an ancient ambition (Ovid’s continuity of forms; Lucretius’s identification with nature) in modern terms."
+    }
+  ],
+  "rhetorical_moves": [
+    {
+      "move": "LOGOS+ETHOS: After presenting an extended quotation from Gadda as a concrete “case study,” Calvino explicitly justifies beginning with it as an “excellent introduction” and uses it to state the lecture’s thesis about the contemporary novel as an encyclopedic network of connections.",
+      "contribution": "The long Gadda excerpt supplies a worked example (logos) of causal multiplicity and narrative “tangling,” while Calvino’s immediate rationale for choosing Gadda (shared language, U.S. unfamiliarity, stylistic/philosophical fit) establishes authority and curatorial credibility (ethos) as he launches the lecture’s central claim: the contemporary novel as encyclopedia/method of knowledge/network of relations.",
+      "text_reference": "Multiplicity, opening pages immediately after the extended excerpt from Gadda’s Quer pasticciaccio brutto de via Merulana (around pp. 105–106 in the provided text).",
+      "full_text_snippet": "I wished to begin with this passage from Gadda because it seems to me an excellent introduction to the subject of my lecture—which is the contemporary novel as an encyclopedia, as a method of knowledge, and above all as a network of connections between the events, the people, and the things of the world. I could have chosen other novelists to exemplify this “calling” so typical of the present century. I chose Gadda because he wrote in my own language and is relatively little known in the United States (partly because of the particular complexity of his style, difficult even in Italian); also because his philosophy fits in very well with my theme, in that he views the world as a “system of systems,” where each system conditions the others and is conditioned by them.",
+      "textual_tools": [
+        "citation",
+        "exemplum"
+      ],
+      "supports_arguments": [
+        "A1",
+        "A4"
+      ]
+    },
+    {
+      "move": "LOGOS: Extract a general principle from the example—events arise from converging causes, not a single motive.",
+      "contribution": "Calvino foregrounds (via the Ingravallo passage he quotes) a general causal model: catastrophes/crimes are produced by many converging causes rather than one ‘principal’ motive. He then uses this as the emblematic logic of a networked, interconnected reality—the very premise for his lecture on the novel as an encyclopedia and a web of relations.",
+      "text_reference": "“Multiplicity,” pp. 103–105 (Gadda/Ingravallo excerpt: the whirlpool of converging causes; ‘reform … the category of cause … replace cause with causes’).",
+      "full_text_snippet": "“In his wisdom and in his Molisan poverty, Officer Ingravallo, who seemed to live on silence and sleep under the black jungle of that mop, shiny as pitch and curly as astrakhan lamb, in his wisdom, he sometimes interrupted this silence and this sleep to enunciate some theoretical idea (a general idea, that is) on the affairs of men, and of women. At first sight, or rather, on first hearing, these seemed banalities. They weren't banalities. And so, those rapid declarations, which crackled on his lips like the sudden illumination of a sulphur match, were revived in the ears of people at a distance of hours, or of months, from their enunciation: as if after a mysterious period of incubation. “That’s right!” the person in question admitted, “That’s exactly what Ingravallo said to me’ He sustained, among other things, that unforeseen catastrophes are never the consequence or the effect, if you prefer, of a single motive, of a cause singular; but they are rather like a whirlpool, a cyclonic point of depression in the consciousness of the world, towards which a whole multitude of converging causes have contributed. He also used words like knot or tangle, or muddle, or gnommero, which in Roman dialect means skein. But the legal term, ‘the motive, the motives, escaped his lips by preference, though as if against his will. The opinion that we must “reform within ourselves the meaning of the category of cause,” as handed down by the philosophers from Aristotle to Immanuel Kant, and replace cause with causes was for him a central, persistent opinion, almost a fixation, which melted from his fleshy, but rather white lips, where the stub of a spent cigarette seemed, dangling from one corner, to accompany the somnolence of his gaze and the quasi-grin, half-bitter, half-skeptical, in which through ‘old’ habit he would fix the lower half of his face beneath that sleep of his forehead and eyelids and that pitchy black of his mop. This was how, exactly how he defined ‘his’ crimes. ‘When they call me . .. Sure. If they call me, you can be sure that there’s trouble: some mess, some gliuommero to untangle; he would say, garbling his Italian with the dialects of Naples and the Molise. “The apparent motive, the principal motive was, of course, single. But the crime was the effect of a whole list of motives which had blown on it in a whirlwind (like the sixteen winds in the list of winds when they twist together in a tornado, in a cyclonic depression) and had ended by pressing into the vortex of the crime the enfeebled ‘reason of the world’ Like wringing the neck of a chicken. And then he used to say, but this a bit wearily, ‘you’re sure to find skirts where you don’t want to find them’ A belated Italian revision of the trite ‘cherchez la_femme.” And then he seemed to repent, as if he had slandered the ladies, and wanted to change his mind. But that would have got him into difficulties. So he would remain silent and pensive, afraid he had said too much. What he meant was that a certain affective motive, a certain amount or, as you might say today, a quantum of affection, of ‘eros; was also involved even in ‘matters of interest; in crimes which were apparently far removed from the tem pests of love. Some colleagues, a tiny bit envious of his intuitions, a few priests, more acquainted with the many evils of our times, some subalterns, clerks, and his superiors too, insisted he read strange books: from which he drew all those words that mean nothing, or almost nothing, but which serve better than others to dazzle the naive, the ignorant. His terminology was for doctors in looneybins. But practical action takes something else! Notions and philosophizing are to be left to scribblers: the practical experience of the police stations and the homicide squad is quite another thing: it takes plenty of patience, and charity, and a strong stomach; and when the whole shooting match of the Italians isn’t tottering, a sense of responsibility, prompt decision, civil moderation: yes, yes, and a firm hand. On him, on Don Ciccio, these objections, just as they were, had no effect; he continued to sleep on his feet, philosophize on an empty stomach, and pretend to smoke his half-cigarette which had, always, gone out*”",
+      "textual_tools": [
+        "metaphor",
+        "exemplum"
+      ],
+      "supports_arguments": [
+        "A1",
+        "A2"
+      ]
+    },
+    {
+      "move": "LOGOS: Metaphorize multiplicity as knot/skein/web/whirlpool to make “networked reality” graspable",
+      "contribution": "From Ingravallo’s “gnommero” (skein) and the cyclone/whirlpool comparison, Calvino generalizes that Gadda’s whole representational project is to render reality as an inextricable knot/tangled skein—preserving, not simplifying, its complexity and the convergence of disparate causes.",
+      "text_reference": "Calvino, “Multiplicity,” immediately after the Ingravallo excerpt; MULTIPLICITY, p. 106 (paragraph beginning “Carlo Emilio Gadda tried all his life…”)",
+      "full_text_snippet": "Carlo Emilio Gadda tried all his life to represent the world as a knot, a tangled skein of yarn; to represent it without in the least diminishing the inextricable complexity or, to put it better, the simultaneous presence of the most disparate elements that converge to determine every event. He was led to this vision of things by his intellectual training, his temperament as a writer, and his neuroses.",
+      "textual_tools": [
+        "metaphor",
+        "definition"
+      ],
+      "supports_arguments": [
+        "A1",
+        "A2",
+        "A4"
+      ]
+    },
+    {
+      "move": "ETHOS: Justify author choice pragmatically (language, U.S. readership, difficulty)",
+      "contribution": "Calvino establishes credibility and situational appropriateness for his example by explaining why he selected Gadda for this lecture: shared language (authorial competence), relative obscurity for a U.S. audience (added value), and acknowledged stylistic difficulty (preempting objections while signaling expertise).",
+      "text_reference": "Multiplicity, immediately after the Gadda excerpt (around pp. 105–106 in the provided text): paragraph beginning “I wished to begin with this passage from Gadda…”",
+      "full_text_snippet": "I wished to begin with this passage from Gadda because it seems to me an excellent introduction to the subject of my lecture—which is the contemporary novel as an encyclopedia, as a method of knowledge, and above all as a network of connections between the events, the people, and the things of the world. I could have chosen other novelists to exemplify this “calling” 5o typical of the present century. I chose Gadda because he wrote in my own language and is relatively little known in the United States (partly because of the particular complexity of his style, difficult even in Italian); also because his philosophy fits in very well with my theme, in that he views the world as a “system of",
+      "textual_tools": [
+        "concession"
+      ],
+      "supports_arguments": [
+        "A1"
+      ]
+    },
+    {
+      "move": "LOGOS: Define the novel’s “calling” explicitly as encyclopedia + method of knowledge + network of connections.",
+      "contribution": "Calvino states, in direct propositional terms, the explicit subject and scope of the lecture—framing the contemporary novel’s vocation as an encyclopedic form, an epistemological method, and (especially) a connective network linking events/people/things—then justifies Gadda as an exemplary case because his worldview is itself systemic and interdependent.",
+      "text_reference": "Multiplicity, immediately after the Gadda passage (“the contemporary novel as an encyclopedia… and above all as a network of connections”), pp. 105–106.",
+      "full_text_snippet": "I wished to begin with this passage from Gadda because it seems to me an excellent introduction to the subject of my lecture—which is the contemporary novel as an encyclopedia, as a method of knowledge, and above all as a network of connections between the events, the people, and the things of the world. I could have chosen other novelists to exemplify this “calling” so typical of the present century. I chose Gadda because he wrote in my own language and is relatively little known in the United States (partly because of the particular complexity of his style, difficult even in Italian); also because his philosophy fits in very well with my theme, in that he views the world as a “system of systems,” where each system conditions the others and is conditioned by them.",
+      "textual_tools": [
+        "definition"
+      ],
+      "supports_arguments": [
+        "A1"
+      ]
+    },
+    {
+      "move": "LOGOS: Model the world as a “system of systems” to rationalize the encyclopedic form",
+      "contribution": "Calvino explicitly frames Gadda’s worldview as an interdependent “system of systems,” using that rational, systemic model to justify the lecture’s larger claim that the contemporary novel can function as an encyclopedia/network of connections—i.e., an ordered method of knowledge rather than mere accumulation.",
+      "text_reference": "MULTIPLICITY, pp. 105–106 (paragraph beginning “I wished to begin with this passage from Gadda…”)",
+      "full_text_snippet": "I wished to begin with this passage from Gadda because it seems to me an excellent introduction to the subject of my lecture—which is the contemporary novel as an encyclopedia, as a method of knowledge, and above all as a network of connections between the events, the people, and the things of the world. I could have chosen other novelists to exemplify this “calling” so typical of the present century. I chose Gadda because he wrote in my own language and is relatively little known in the United States (partly because of the particular complexity of his style, difficult even in Italian); also because his philosophy fits in very well with my theme, in that he views the world as a “system of systems,” where each system conditions the others and is conditioned by them.",
+      "textual_tools": [
+        "scientific_reference",
+        "definition"
+      ],
+      "supports_arguments": [
+        "A1",
+        "A3"
+      ]
+    },
+    {
+      "move": "ETHOS+LOGOS: Attribute Gadda’s encyclopedism to training/temperament/neuroses (triangulated causality)",
+      "contribution": "Calvino grounds Gadda’s encyclopedic vision in a three-part causal explanation—(1) intellectual/technical formation (engineer, scientific culture), (2) writerly temperament and stylistic practice (Joycean linguistic superimposition), and (3) psychological disposition (neurosis, self-projection)—thereby legitimizing the vision via concrete biography and professional formation (ethos) while also offering a structured causal account (logos).",
+      "text_reference": "Multiplicity, p. 106 (the paragraph beginning “Carlo Emilio Gadda tried all his life…” and including “He was led to this vision… by his intellectual training, his temperament as a writer, and his neuroses.”)",
+      "full_text_snippet": "Carlo Emilio Gadda tried all his life to represent the world as a knot, a tangled skein of yarn; to represent it without in the least diminishing the inextricable complexity or, to put it better, the simultaneous presence of the most disparate elements that converge to determine every event. He was led to this vision of things by his intellectual training, his temperament as a writer, and his neuroses. As an engineer, Gadda was brought up on the culture of science, equipped with technical know-how and a positive fervor for philosophy. The last of these, incidentally—his passion for philosophy—he kept a secret: it was only among the papers discovered after his death in 1973 that we learned of his rough draft for a philosophical system based on Spinoza and Leibniz. As a writer—thought of as the Italian equivalent to James Joyce—Gadda developed a style to match his complicated epistemology, in that it superimposes various levels of language, high and low, and uses the most varied vocabulary. As a neurotic, Gadda throws the whole of himself onto the page he is writing, with all his anxieties and obsessions, so that often the outline is lost while the details proliferate and fill up the whole picture. What is supposed to be a detective novel is left without a solution. In a sense, all his novels are unfinished or left as fragments, like the ruins of ambitious projects that nevertheless retain traces of the splendor and meticulous care with which they were conceived.",
+      "textual_tools": [
+        "catalog",
+        "analysis"
+      ],
+      "supports_arguments": [
+        "A1",
+        "A6"
+      ]
+    },
+    {
+      "move": "LOGOS: Link encyclopedic multiplicity to stylistic stratification (superimposed registers, varied vocabulary) when calling Gadda an Italian equivalent of Joyce.",
+      "contribution": "Calvino argues that Gadda’s encyclopedic/complex epistemology logically necessitates (and is enacted by) a style that stratifies language—superimposing high and low registers and deploying an unusually varied lexicon—so that stylistic plurality becomes a method of knowledge.",
+      "text_reference": "Multiplicity (Lezioni americane), around pp. 106–107 in the provided excerpt (paragraph beginning “Carlo Emilio Gadda tried all his life…”).",
+      "full_text_snippet": "Carlo Emilio Gadda tried all his life to represent the world as a knot, a tangled skein of yarn; to represent it without in the least diminishing the inextricable complexity or, to put it better, the simultaneous presence of the most disparate elements that converge to determine every event. He was led to this vision of things by his intellectual training, his temperament as a writer, and his neuroses. As an engineer, Gadda was brought up on the culture of science, equipped with technical know-how and a positive fervor for philosophy. The last of these, incidentally—his passion for philosophy—he kept a secret: it was only among the papers discovered after his death in 1973 that we learned of his rough draft for a philosophical system based on Spinoza and Leibniz. As a writer—thought of as the Italian equivalent to James Joyce—Gadda developed a style to match his complicated epistemology, in that it superimposes various levels of language, high and low, and uses the most varied vocabulary. As a neurotic, Gadda throws the whole of himself onto the page he is writing, with all his anxieties and obsessions, so that often the outline is lost while the details proliferate and fill up the whole picture. What is supposed to be a detective novel is left without a solution. In a sense, all his novels are unfinished or left as fragments, like the ruins of ambitious projects that nevertheless retain traces of the splendor and meticulous care with which they were conceived.",
+      "textual_tools": [
+        "definition",
+        "contrast"
+      ],
+      "supports_arguments": [
+        "A1",
+        "A5"
+      ]
+    },
+    {
+      "move": "LOGOS: Use the detective-genre expectation to demonstrate how multiplicity breaks closure (no solution).",
+      "contribution": "Calvino reasons from a familiar genre contract (detective novel → solution/closure) to show how Gadda’s encyclopedic proliferation of details and causal networks overwhelms plot outline and prevents resolution—thereby exemplifying multiplicity as anti-closure.",
+      "text_reference": "Calvino, \"Multiplicity\" (Six Memos for the Next Millennium), around pp. 106 (discussion of Gadda’s novels).",
+      "full_text_snippet": "As a neurotic, Gadda throws the whole of himself onto the page he is writing, with all his anxieties and obsessions, so that often the outline is lost while the details proliferate and fill up the whole picture. What is supposed to be a detective novel is left without a solution. In a sense, all his novels are unfinished or left as fragments, like the ruins of ambitious projects that nevertheless retain traces of the splendor and meticulous care with which they were conceived.",
+      "textual_tools": [
+        "contrast",
+        "exemplum"
+      ],
+      "supports_arguments": [
+        "A4",
+        "A2"
+      ]
+    },
+    {
+      "move": "PATHOS+LOGOS: Calvino frames Gadda’s novels as unfinished fragments—“ruins of ambitious projects”—that nonetheless preserve “splendor” and “meticulous care.”",
+      "contribution": "By combining a concrete, emotionally charged image (ruins still bearing splendor) with a rational-critical claim about Gadda’s narrative method (detail proliferates, outlines dissolve, detective plots remain unsolved), Calvino justifies the novels’ incompleteness as an inevitable outcome of Gadda’s encyclopedic, obsessive way of knowing and representing reality.",
+      "text_reference": "Calvino, “Multiplicity” (Six Memos for the Next Millennium), in the discussion of Carlo Emilio Gadda; the paragraph ending on p. 106 in the provided excerpt (the sentence beginning “In a sense, all his novels are unfinished…”).",
+      "full_text_snippet": "Carlo Emilio Gadda tried all his life to represent the world as a knot, a tangled skein of yarn; to represent it without in the least diminishing the inextricable complexity or, to put it better, the simultaneous presence of the most disparate elements that converge to determine every event. He was led to this vision of things by his intellectual training, his temperament as a writer, and his neuroses. As an engineer, Gadda was brought up on the culture of science, equipped with technical know-how and a positive fervor for philosophy. The last of these, incidentally—his passion for philosophy—he kept a secret: it was only among the papers discovered after his death in 1973 that we learned of his rough draft for a philosophical system based on Spinoza and Leibniz. As a writer—thought of as the Italian equivalent to James Joyce—Gadda developed a style to match his complicated epistemology, in that it superimposes various levels of language, high and low, and uses the most varied vocabulary. As a neurotic, Gadda throws the whole of himself onto the page he is writing, with all his anxieties and obsessions, so that often the outline is lost while the details proliferate and fill up the whole picture. What is supposed to be a detective novel is left without a solution. In a sense, all his novels are unfinished or left as fragments, like the ruins of ambitious projects that nevertheless retain traces of the splendor and meticulous care with which they were conceived.",
+      "textual_tools": [
+        "metaphor"
+      ],
+      "supports_arguments": [
+        "A3",
+        "A4"
+      ]
+    },
+    {
+      "move": "LOGOS: Shift to shorter texts (risotto recipe; building techniques/noise obsession) to argue that encyclopedism can appear in a “finished” structure",
+      "contribution": "After claiming Gadda’s novels tend to remain unfinished/fragments, Calvino offers concrete counter-evidence: looking at Gadda’s shorter, self-contained prose pieces shows how his encyclopedic method can be realized within a completed textual form, thereby supporting Calvino’s broader claim about the novel (and narrative) as a network of connections.",
+      "text_reference": "Multiplicity, in the Gadda section immediately after: “In a sense, all his novels are unfinished or left as fragments…” (pp. 106–107 in the excerpt provided)",
+      "full_text_snippet": "To get an idea of how Gadda’s “encyclopedism” works in terms of a finished structure, we should turn to shorter texts, as for example his recipe for “Risotto alla Milanese,” which is a masterpiece of Italian prose and practical advice in its descriptions of the grains of rice still partly in their husks (“pericarps,” as he calls them), the most appropriate casseroles to use, the saffron, and the successive phases of cooking. Another text is devoted to building techniques where the use of prestressed concrete and hollow bricks no longer isolates houses either from heat or from noise. There follows a grotesque description both of his life in a modern building and of his obsession with all the noises that assault his ears.",
+      "textual_tools": [
+        "exemplum",
+        "contrast"
+      ],
+      "supports_arguments": [
+        "A1",
+        "A5"
+      ]
+    },
+    {
+      "move": "LOGOS: Generalize a rule—each “least thing” becomes the center of an infinite relational network.",
+      "contribution": "Calvino formulates a general principle of Gadda’s encyclopedism: any minimal object/episode becomes a hub of relations the writer compulsively follows, causing proliferating detail and potentially infinite digression that could expand to encompass the whole universe.",
+      "text_reference": "Multiplicity, p. 107 (paragraph beginning “In these brief pieces, as in each episode in one of Gadda’s novels…”)",
+      "full_text_snippet": "In these brief pieces, as in each episode in one of Gadda’s novels, the least thing is seen as the center of a network of relationships that the writer cannot restrain himself from following, multiplying the details so that his descriptions and digressions become infinite. Whatever the starting point, the matter in hand spreads out and out, encompassing ever vaster horizons, and if it were permitted to go on further and further in every direction, it would end by embracing the entire universe.",
+      "textual_tools": [
+        "definition",
+        "metaphor"
+      ],
+      "supports_arguments": [
+        "A1",
+        "A2"
+      ]
+    },
+    {
+      "move": "LOGOS: Micro-analytic example (stolen jewels/gems pages) used to demonstrate encyclopedic expansion across disciplines",
+      "contribution": "Calvino substantiates (logically demonstrates) his claim that Gadda’s “encyclopedism” makes any object the center of an infinitely expanding network of relations by pointing to a concrete, bounded instance: the five-page catalog of stolen jewels in chapter nine, which expands into geology, chemistry, history, art, uses, and image-associations—showing how description proliferates into cross-disciplinary knowledge.",
+      "text_reference": "Multiplicity, around pp. 107–108 (discussion of Gadda; “episode of finding the stolen jewels in chapter nine”)",
+      "full_text_snippet": "In these brief pieces, as in each episode in one of Gadda’s novels, the least thing is seen as the center of a network of relationships that the writer cannot restrain himself from following, multiplying the details so that his descriptions and digressions become infinite. Whatever the starting point, the matter in hand spreads out and out, encompassing ever vaster horizons, and if it were permitted to go on further and further in every direction, it would end by embracing the entire universe. The best example of this web radiating out from every object is the episode of finding the stolen jewels in chapter nine of That Awful Mess. We are told about every single precious stone, its geological history, its chemical composition, with historical and artistic references and all the possible uses to which it might be put, together with the associations of images that these evoke.",
+      "textual_tools": [
+        "exemplum",
+        "catalog",
+        "scientific_reference"
+      ],
+      "supports_arguments": [
+        "A1",
+        "A3"
+      ]
+    },
+    {
+      "move": "ETHOS+LOGOS: Cite a major critic (Gian Carlo Roscioni) to corroborate epistemological claims about Gadda’s mode of knowledge (the demand for precise naming/description/location).",
+      "contribution": "Calvino invokes Roscioni’s authoritative essay on Gadda’s epistemology—explicitly grounding Calvino’s own claim that Gadda’s encyclopedic knowledge of things (as an infinite convergence of relations) entails an imperative of exact denomination and spatio-temporal placement, exemplified by the five-page catalogue of gems.",
+      "text_reference": "Calvino, “Multiplicity,” paragraph beginning “The best example of this web radiating out from every object…,” immediately followed by the citation of Gian Carlo Roscioni’s “La disarmonia prestabilita” (around pp. 107–108 in many editions).",
+      "full_text_snippet": "The best example of this web radiating out from every object is the episode of finding the stolen jewels in chapter nine of That Awful Mess. We are told about every single precious stone, its geological history, its chemical composition, with historical and artistic references and all the possible uses to which it might be put, together with the associations of images that these evoke. The most important critical essay on the epistemology implicit in Gadda’s writing, Gian Carlo Roscionis “La disarmonia prestabilita” (Deliberate Disharmony), begins with an analysis of those five pages on gems. Starting from there, Roscioni explains how for Gadda this knowledge of things—seen as the convergence of infinite relationships, past and future, real or possible— demands that everything should be precisely named, described, and located in space and time. He does this by exploiting the semantic potential of words, of all the varieties of verbal and syntactical forms with their connotations and tones, together with the often comic effects created by their juxtaposition. A grotesque drollery with moments of frenzied desperation is characteristic of Gadda’s vision.",
+      "textual_tools": [
+        "citation",
+        "philosophical_reference"
+      ],
+      "supports_arguments": [
+        "A1",
+        "A5"
+      ]
+    },
+    {
+      "move": "LOGOS: Define exactitude as a cognitive necessity within multiplicity (via Roscioni on Gadda)",
+      "contribution": "Calvino (citing Roscionis critical account) argues that because things are constituted by an infinity of relations (past/future, real/possible), knowledge *requires* exactitude: everything must be precisely named, described, and located in space and time, achieved through exploiting semantics, syntax, and connotative tonal range.",
+      "text_reference": "Calvino, \"Multiplicity\" (Six Memos for the Next Millennium), MULTIPLICITY pp. 107–108; paragraph beginning \"The best example of this web radiating out from every object...\"",
+      "full_text_snippet": "The best example of this web radiating out from every object is the episode of finding the stolen jewels in chapter nine of That Awful Mess. We are told about every single precious stone, its geological history, its chemical composition, with historical and artistic references and all the possible uses to which it might be put, together with the associations of images that these evoke. The most important critical essay on the epistemology implicit in Gadda’s writing, Gian Carlo Roscionis “La disarmonia prestabilita” (Deliberate Disharmony), begins with an analysis of those five pages on gems. Starting from there, Roscioni explains how for Gadda this knowledge of things—seen as the convergence of infinite relationships, past and future, real or possible— demands that everything should be precisely named, described, and located in space and time. He does this by exploiting the semantic potential of words, of all the varieties of verbal and syntactical forms with their connotations and tones, together with the often comic effects created by their juxtaposition. A grotesque drollery with moments of frenzied desperation is characteristic of Gadda’s vision.",
+      "textual_tools": [
+        "definition",
+        "analysis"
+      ],
+      "supports_arguments": [
+        "A5",
+        "A1"
+      ]
+    },
+    {
+      "move": "LOGOS + PATHOS: Present knowledge as distortion—knowing inserts something into reality and deforms it (Calvino paraphrases/quotes Gadda), generating a distorting representation and a tense relation between observer and object.",
+      "contribution": "Calvino uses Gadda’s epistemological claim to argue that encyclopedic “knowledge” in the modern novel is not neutral capture of reality but an intervention that warps both the represented world and the representing self—so cognition becomes at once a rational method (logos) and a painful, self-involving ordeal (pathos).",
+      "text_reference": "“Multiplicity,” in Six Memos for the Next Millennium, pp. 108–109 (paragraph beginning “A grotesque drollery…”).",
+      "full_text_snippet": "A grotesque drollery with moments of frenzied desperation is characteristic of Gadda’s vision. Even before science had officially recognized that observation intervenes in some way to modify the phenomenon being observed, Gadda knew that “conoscere è inserire alcunché nel reale; e, quindi, deformare il reale” (to know is to insert something into what is real, and hence to distort reality). From this arises his invariably distorting way of representing things, and the tension he always establishes between himself and the thing represented, so that the more the world becomes distorted before his eyes, the more the author’s self becomes involved in this process and is itself distorted and confused. The passion for knowledge therefore carries Gadda from the objectivity of the world to his own irritated subjectivity, and this—for a man who does not like himself, and indeed detests himself—is a fearful torture, as is abundantly demonstrated in his novel La cognizione del dolore (Acquainted with Grief).",
+      "textual_tools": [
+        "citation",
+        "reversal"
+      ],
+      "supports_arguments": [
+        "A2",
+        "A6"
+      ]
+    },
+    {
+      "move": "PATHOS: stage the cost of encyclopedic knowledge as “fearful torture,” shifting from analytic objectivity to irritated subjectivity, by tying Gadda’s epistemological drive to self-loathing and citing La cognizione del dolore.",
+      "contribution": "Calvino pivots from a largely objective account of Gadda’s distorting epistemology to an affectively charged, moral-psychological cost: knowledge forces the author into an “irritated subjectivity” that becomes “fearful torture” for someone who “detests himself.” He then heightens the pathos by invoking Gadda’s most autobiographical novel and quoting the explosive, self-lacerating invective against the pronoun “I.”",
+      "text_reference": "Calvino, \"Multiplicity\" (Six Memos for the Next Millennium), around MULTIPLICITY pp. 108–109.",
+      "full_text_snippet": "The passion for knowledge therefore carries Gadda from the objectivity of the world to his own irritated subjectivity, and this—for a man who does not like himself, and indeed detests himself—is a fearful torture, as is abundantly demonstrated in his novel La cognizione del dolore (Acquainted with Grief). In this most autobiographical of his books, Gadda explodes into a furious invective against the pronoun “I” and indeed against all pronouns, those parasites of thought: “I'io, io\\! . . . il pitt lurido di tutti i pronomi\\! ... I pronomi\\! Sono i pidocchi del pensiero. Quando il pensiero ha i pidocchi, si gratta come tutti quelli che hanno i pidocchi . . . e nelle unghie, allora . . . ci ritrova i pronomi: i pronomi di persona” (I, I\\! ... the filthiest of all the pronouns\\! . . . The pronouns\\! They are the lice of thought. When a thought has lice, it scratches, like everyone with lice . . . and in your fingernails, then . .. you find pronouns: the personal pronouns).",
+      "textual_tools": [
+        "metaphor",
+        "exemplum"
+      ],
+      "supports_arguments": [
+        "A3",
+        "A6"
+      ]
+    },
+    {
+      "move": "PATHOS+LOGOS: Shock-quote against the pronoun “I” (“lice of thought”) to attack ego-centered narration",
+      "contribution": "Calvino heightens his analysis of Gadda’s epistemology by pivoting from a logical claim about how knowing distorts reality to an emotionally charged (pathos) invective that dramatizes the writer’s tortured self-involvement. The quoted tirade against “I” functions as a shocking emblem of anti-ego narration while also reinforcing (logos) Calvino’s argument that observation/knowledge implicates and deforms the observing subject.",
+      "text_reference": "MULTIPLICITY, pp. 108–109 (section on Gadda’s distorting representation and subjectivity; quote from La cognizione del dolore)",
+      "full_text_snippet": "A grotesque drollery with moments of frenzied desperation is characteristic of Gadda’s vision. Even before science had officially recognized that observation intervenes in some way to modify the phenomenon being observed, Gadda knew that “conoscere è inserire alcunché nel reale; e, quindi, deformare il reale” (to know is to insert something into what is real, and hence to distort reality). From this arises his invariably distorting way of representing things, and the tension he always establishes between himself and the thing represented, so that the more the world becomes distorted before his eyes, the more the author’s self becomes involved in this process and is itself distorted and confused. The passion for knowledge therefore carries Gadda from the objectivity of the world to his own irritated subjectivity, and this—for a man who does not like himself, and indeed detests himself—is a fearful torture, as is abundantly demonstrated in his novel La cognizione del dolore (Acquainted with Grief). In this most autobiographical of his books, Gadda explodes into a furious invective against the pronoun “I” and indeed against all pronouns, those parasites of thought: “I’io, io! . . . il più lurido di tutti i pronomi! . . . I pronomi! Sono i pidocchi del pensiero. Quando il pensiero ha i pidocchi, si gratta come tutti quelli che hanno i pidocchi . . . e nelle unghie, allora . . . ci ritrova i pronomi: i pronomi di persona” (I, I! ... the filthiest of all the pronouns! . . . The pronouns! They are the lice of thought. When a thought has lice, it scratches, like everyone with lice . . . and in your fingernails, then . .. you find pronouns: the personal pronouns).",
+      "textual_tools": [
+        "citation",
+        "metaphor"
+      ],
+      "supports_arguments": [
+        "A6",
+        "A2"
+      ]
+    },
+    {
+      "move": "LOGOS: Introduce a contrasting engineer-writer (Musil) to show multiplicity has divergent stylistic solutions",
+      "contribution": "Calvino pivots from Gadda’s engineerly, neurotic, distortion-driven encyclopedism to a second “engineer-writer,” Musil, to argue (logically, by comparison) that the same tension—exactitude vs. human chaos—can generate radically different stylistic resolutions (Gadda’s proliferating, tangled language vs. Musil’s fluent, controlled irony).",
+      "text_reference": "Multiplicity, immediately after the Gadda discussion (end of p. 108) and at the start of the Musil transition (p. 109), beginning “If Gadda’s writing is determined…” and ending “In the tram going home he remembered this.”",
+      "full_text_snippet": "If Gadda’s writing is determined by this tension between rational exactitude and frenetic distortion as basic components of every cognitive process, during the same period another writer with a technical-scientific training, Robert Musil, also an engineer, expressed the tension between mathematical exactitude and the imprecision of human affairs, employing a completely different kind of writing: fluent, ironic, and controlled. Musil’s dream was of a mathematics of single solutions: Aber er hatte noch etwas auf der Zunge gehabt; etwas von mathematischen Aufgaben, die keine allgemeine L5- sung zulassen, wohl aber Einzellssungen, durch deren Kombination man sich der allgemeinen Lésung nihert. Er hitte hinzufiigen kénnen, dass er die Aufgabe des menschlichen Lebens fiir eine solche ansah. Was man ein Zeitalter nennt—ohne zu wissen, ob man Jahrhunderte, Jahrtausende oder die Spanne zwischen Schule und Enkelkind darunter verstehen soll—dieser breite, ungeregelte Fluss von Zustinden wiirde dann ungefihr ebensoviel bedeuten wie ein planloses Nacheinander von ungeniigenden und einzeln genommen falschen Lésungsversuchen, aus denen, erst wenn die Menschheit sie zusammenzufassen verstiinde, die richtige und totale Lésung hervorgehen kénnte. In der Strassenbahn erinnerte er sich auf dem Heimweg daran. (Der Mann ohne Eigenschafien, 1.358) But there was something else he also had had on the tip of his tongue, something about mathematical problems that did not admit of any general solution, though they did admit of particular solutions, the combination of which could bring one closer to the general solution. He might have added that he regarded the problem set by every human life as one of these. What someone calls an age— without knowing whether he should by that understand centuries, millennia, or the span of time between schooldays and grandparenthood—this broad, unregulated flux of 140 conditions would then amount to much the same thing as a chaotic succession of unsatisfactory and, when taken singly, false attempts at a solution, attempts that might produce the correct and total solution, but only after men had learned to combine them. In the tram going home he remembered this.",
+      "textual_tools": [
+        "contrast",
+        "exemplum"
+      ],
+      "supports_arguments": [
+        "A5",
+        "A4"
+      ]
+    },
+    {
+      "move": "LOGOS: Uses Musil’s idea of “problems with only particular solutions” as an analogy for human life (and an open, non-closed totality), by quoting Musil’s formulation (German + translation) and presenting it as a conceptual model for the imprecision/chaos of human affairs.",
+      "contribution": "Calvino supplies a rational, technical analogy (from mathematics) to argue that total understanding is only approached through the combination of many partial, local solutions—mirroring how an ‘age’ or a human life consists of many incomplete attempts whose synthesis (if ever possible) would approximate a ‘total’ solution. This supports his broader claim that modern knowledge/literature tends toward multiplicity rather than single, final explanations.",
+      "text_reference": "MULTIPLICITY, paragraph introducing Robert Musil (around pp. 109–110 in the excerpt), quoting Der Mann ohne Eigenschaften (1.358).",
+      "full_text_snippet": "If Gadda’s writing is determined by this tension between rational exactitude and frenetic distortion as basic components of every cognitive process, during the same period another writer with a technical-scientific training, Robert Musil, also an engineer, expressed the tension between mathematical exactitude and the imprecision of human affairs, employing a completely different kind of writing: fluent, ironic, and controlled. Musil’s dream was of a mathematics of single solutions: Aber er hatte noch etwas auf der Zunge gehabt; etwas von mathematischen Aufgaben, die keine allgemeine L5- sung zulassen, wohl aber Einzellssungen, durch deren Kombination man sich der allgemeinen Lésung nihert. Er hitte hinzufiigen kénnen, dass er die Aufgabe des menschlichen Lebens fiir eine solche ansah. Was man ein Zeitalter nennt—ohne zu wissen, ob man Jahrhunderte, Jahrtausende oder die Spanne zwischen Schule und Enkelkind darunter verstehen soll—dieser breite, ungeregelte Fluss von Zustinden wiirde dann ungefihr ebensoviel bedeuten wie ein planloses Nacheinander von ungeniigenden und einzeln genommen falschen Lésungsversuchen, aus denen, erst wenn die Menschheit sie zusammenzufassen verstiinde, die richtige und totale Lésung hervorgehen kénnte. In der Strassenbahn erinnerte er sich auf dem Heimweg daran. (Der Mann ohne Eigenschafien, 1.358) But there was something else he also had had on the tip of his tongue, something about mathematical problems that did not admit of any general solution, though they did admit of particular solutions, the combination of which could bring one closer to the general solution. He might have added that he regarded the problem set by every human life as one of these. What someone calls an age— without knowing whether he should by that understand centuries, millennia, or the span of time between schooldays and grandparenthood—this broad, unregulated flux of 140 - MULTIPLICITY conditions would then amount to much the same thing as a chaotic succession of unsatisfactory and, when taken singly, false attempts at a solution, attempts that might produce the correct and total solution, but only after men had learned to combine them. In the tram going home he remembered this.",
+      "textual_tools": [
+        "citation",
+        "analogy",
+        "scientific_reference"
+      ],
+      "supports_arguments": [
+        "A2",
+        "A3",
+        "A5"
+      ]
+    },
+    {
+      "move": "LOGOS: Diagnose encyclopedic novel’s structural instability—book changes structure, comes to pieces; outlines undecidable.",
+      "contribution": "Calvino offers a causal, analytical explanation of why Musil’s encyclopedic-novel project cannot stabilize into a completed novel: the attempt to hold total knowledge inside novel-form makes the structure shift, fragment, and prevents settling the work’s overall outline and limits.",
+      "text_reference": "Multiplicity (Six Memos for the Next Millennium), immediately after the Musil quotation from Der Mann ohne Eigenschaften (excerpt pagination around pp. 140–141).",
+      "full_text_snippet": "For Musil, knowledge is the awareness of the incompatibility of two opposite polarities. One of these he calls exactitude—or at other times mathematics, pure spirit, or even the military mentality—while the other he calls soul, or irrationality, humanity, chaos. Everything he knows or thinks he deposits in an encyclopedic book that he tries to keep in the form of a novel, but its structure continually changes; it comes to pieces in his hands. The result is that not only does he never manage to finish the novel, but he never succeeds in deciding on its general outlines or how to contain the enormous mass of material within set limits.",
+      "textual_tools": [
+        "analysis",
+        "contrast"
+      ],
+      "supports_arguments": [
+        "A4",
+        "A2"
+      ]
+    },
+    {
+      "move": "LOGOS: Comparative synthesis—Gadda entangles himself; Musil stays un-involved; both cannot find an ending",
+      "contribution": "Calvino explicitly juxtaposes the two “engineer-writers,” synthesizing their opposed cognitive/authorial stances (Gadda’s self-entanglement vs. Musil’s controlled detachment) and draws a shared conclusion: despite different methods, both encyclopedic projects fail at closure—an inability to “find an ending.”",
+      "text_reference": "Multiplicity (Lezione 5), approx. p. 110, paragraph beginning “If we compare these two engineer-writers…”",
+      "full_text_snippet": "If we compare these two engineer-writers, Gadda, for whom understanding meant allowing himself to become tangled in a network of relationships, and Musil, who gives the impression of always understanding everything in the multiplicity of codes and levels of things without ever allowing himself to become involved, we have to record this one fact common to both: their inability to find an ending.",
+      "textual_tools": [
+        "contrast",
+        "definition"
+      ],
+      "supports_arguments": [
+        "A4"
+      ]
+    },
+    {
+      "move": "LOGOS: Add Proust as a third corroborating example (even with design, encyclopedic work resists ending).",
+      "contribution": "After showing that both Gadda and Musil—two “engineer-writers” of encyclopedic ambition—cannot reach an ending, Calvino extends the pattern by invoking Proust: even with a complete, pre-conceived outline, Proust’s encyclopedic novel still resisted closure because it thickened organically from within.",
+      "text_reference": "Calvino, “Multiplicity,” paragraph beginning “If we compare these two engineer-writers…” (around MULTIPLICITY pp. 110–111 in the provided excerpt).",
+      "full_text_snippet": "If we compare these two engineer-writers, Gadda, for whom understanding meant allowing himself to become tangled in a network of relationships, and Musil, who gives the impression of always understanding everything in the multiplicity of codes and levels of things without ever allowing himself to become involved, we have to record this one fact common to both: their inability to find an ending. Not even Marcel Proust managed to put an end to his encyclopedic novel, though not for lack of design, since the idea for the book came to him all at once, the beginning and end and the general outline. The reason was that the work grew denser and denser from the inside through its own organic vitality.",
+      "textual_tools": [
+        "concession",
+        "exemplum"
+      ],
+      "supports_arguments": [
+        "A4",
+        "A2"
+      ]
+    },
+    {
+      "move": "LOGOS: Re-describe the network as space-time positions multiplying dimensions (Proust’s net)",
+      "contribution": "Calvino shifts the notion of a “network of connections” from a general web of relations to a specifically space-time lattice in Proust, where successive occupancy of the same points by different people multiplies the dimensions of space and time.",
+      "text_reference": "Multiplicity, paragraph beginning “Not even Marcel Proust managed to put an end to his encyclopedic novel…,” around pp. 110–111 (right before the quoted jealousy passage from The Captive).",
+      "full_text_snippet": "Not even Marcel Proust managed to put an end to his encyclopedic novel, though not for lack of design, since the idea for the book came to him all at once, the beginning and end and the general outline. The reason was that the work grew denser and denser from the inside through its own organic vitality. The network that links all things is also Proust’s theme, but in him this net is composed of points in space-time occupied in succession by everyone, which brings about an infinite multiplication of the dimensions of space and time. The world expands until it can no longer be grasped, and knowledge, for Proust, is attained by suffering this intangibility.",
+      "textual_tools": [
+        "metaphor",
+        "definition"
+      ],
+      "supports_arguments": [
+        "A1",
+        "A2"
+      ]
+    },
+    {
+      "move": "PATHOS+LOGOS: Use jealousy/love as epistemology—knowledge attained by suffering intangibility",
+      "contribution": "Humanizes multiplicity: it is lived as pain and uncertainty, not only as intellectual mapping.",
+      "text_reference": "Calvino quotes Proust (French + translation) on love’s impossibility: the beloved extends across all times/places; we grope, become jealous, waste time on false clues.",
+      "full_text_snippet": "Calvino quotes Proust (French + translation) on love’s impossibility: the beloved extends across all times/places; we grope, become jealous, waste time on false clues.",
+      "textual_tools": [
+        "citation",
+        "exemplum"
+      ],
+      "supports_arguments": [
+        "A2",
+        "A6"
+      ]
+    },
+    {
+      "move": "LOGOS: Tie modern technology to form, not mere “period color,” to justify encyclopedic modernity",
+      "contribution": "Calvino uses concrete examples from Proust (telephone ‘deities,’ airplanes, cars) to argue that technology in the Recherche is structurally formative—altering the novel’s inner logic (space–time relations) and motivating Proust’s encyclopedic drive to exhaust the writable multiplicity within the limits of a human life.",
+      "text_reference": "Multiplicity, around pp. 112 (paragraph beginning “This passage is on the same page in The Captive…”)",
+      "full_text_snippet": "This passage is on the same page in The Captive that deals with the irascible deities who control the telephone. A few pages later we are present at one of the first displays of airplanes, as in the volume before (Cities of the Plain) we saw cars replacing carriages, changing the ratio of space to time to such an extent that “Fart en est aussi modifi¢” (art is also changed by it). I say all this to show that, in his awareness of technology, Proust does not fall short of the two engineer-writers mentioned earlier. The advent of modern technology that we see emerging little by little in the Remembrance is not just part of the “color of the times,” but part of the work’s very form, of its inner logic, of the author’s anxiety to plumb the multiplicity of the writable within the briefness of life that consumes it.",
+      "textual_tools": [
+        "exemplum",
+        "contrast"
+      ],
+      "supports_arguments": [
+        "A1",
+        "A3"
+      ]
+    },
+    {
+      "move": "ETHOS+LOGOS: He invokes the authority/continuity of his earlier lectures (Lucretius and Ovid) as shared background, then logically narrows the scope by announcing he will minimize references to past literature, keeping only a few to demonstrate continuity into the present.",
+      "contribution": "Establishes credibility and coherence across the lecture series (ethos) while setting a clear methodological constraint for the current talk (logos): fewer backward-looking references, focused on showing how contemporary literature pursues an ancient aim (representing multiplicity of relationships).",
+      "text_reference": "Multiplicity (Calvino), around pp. 112–113: paragraph beginning “In my first lecture I started with the epic poems of Lucretius and Ovid...”",
+      "full_text_snippet": "In my first lecture I started with the epic poems of Lucretius and Ovid, and with the idea of a system of infinite relationships between everything and everything else that is to be found in two such different books. In this lecture I think that references to literature of the past may be reduced to a minimum, with just a few to show that in our own times literature is attempting to realize this ancient desire to represent the multiplicity of relationships, both in effect and in potentiality.",
+      "textual_tools": [
+        "anecdote",
+        "concession"
+      ],
+      "supports_arguments": [
+        "A3",
+        "A6"
+      ]
+    },
+    {
+      "move": "PATHOS + LOGOS: manifesto-style claim that overambitious projects are objectionable elsewhere but not in literature",
+      "contribution": "Calvino pivots from historical/critical examples to a normative defense of literature’s special mandate: unlike other fields constrained by feasibility, literature must pursue “immeasurable goals.” He justifies this (logos) by arguing that, as science becomes increasingly specialized and distrustful of general explanations, literature’s grand task is to weave disparate knowledges (“codes”) into a multifaceted vision of the world—an emotionally charged rallying call (pathos) for literary ambition.",
+      "text_reference": "Multiplicity, mid-chapter, around pp. 112–113 (immediately after: “...represent the multiplicity of relationships, both in effect and in potentiality.”)",
+      "full_text_snippet": "Overambitious projects may be objectionable in many fields, but not in literature. Literature remains alive only if we set ourselves immeasurable goals, far beyond all hope of achievement. Only if poets and writers set themselves tasks that no one else dares imagine will literature continue to have a function. Since science has begun to distrust general explanations and solutions that are not sectorial and specialized, the grand challenge for literature is to be capable of weaving together the various branches of knowledge, the various “codes,” into a manifold and multifaceted vision of the world.",
+      "textual_tools": [
+        "contrast",
+        "definition"
+      ],
+      "supports_arguments": [
+        "A3"
+      ]
+    },
+    {
+      "move": "LOGOS: Present literature’s “grand challenge” as weaving specialized codes rejected by science’s sectoriality",
+      "contribution": "Calvino reasons that because modern science distrusts non-sectorial, non-specialized general explanations, literature’s distinctive intellectual task is to integrate (weave) disparate branches of knowledge and multiple interpretive “codes” into a single, manifold vision—positioning literature as the field capable of synthetic, multi-code understanding.",
+      "text_reference": "Calvino, \"Multiplicity\" (Lezioni americane / Six Memos for the Next Millennium), paragraph ending on p. 112–113 (\"Since science has begun to distrust...\")",
+      "full_text_snippet": "Overambitious projects may be objectionable in many fields, but not in literature. Literature remains alive only if we set ourselves immeasurable goals, far beyond all hope of achievement. Only if poets and writers set themselves tasks that no one else dares imagine will literature continue to have a function. Since science has begun to distrust general explanations and solutions that are not sectorial and specialized, the grand challenge for literature is to be capable of weaving together the various branches of knowledge, the various “codes,” into a manifold and multifaceted vision of the world.",
+      "textual_tools": [
+        "scientific_reference",
+        "contrast",
+        "definition"
+      ],
+      "supports_arguments": [
+        "A3",
+        "A1"
+      ]
+    },
+    {
+      "move": "ETHOS+LOGOS: Use Goethe’s “novel about the universe” as a historical precedent legitimizing the form’s scope",
+      "contribution": "Calvino invokes Goethe’s cultural authority (ethos) and a concrete historical example (logos) to argue that the novel’s encyclopedic ambition—its capacity to “contain the whole universe”—has a serious pedigree. By emphasizing that Goethe specifically chose the novel form for this totalizing project, Calvino legitimizes his claim that the modern novel can function as an “open encyclopedia” and a method for weaving together multiple codes of knowledge.",
+      "text_reference": "MULTIPLICITY, p. 113 (paragraph beginning “One writer who most certainly placed no limitations…”)",
+      "full_text_snippet": "One writer who most certainly placed no limitations on the ambitiousness of his projects was Goethe, who in 1780 confided to Charlotte von Stein that he was planning a “novel about the universe” We know next to nothing about how he intended to lend substance to this notion, but the very fact that he chose the novel as the literary form that might contain the whole universe is itself a fact laden with significance for the future. At more or less the same time, Georg Christoph Lichtenberg wrote: “I think that a poem about empty space would be sublime.” The universe and the void: I shall return to these two terms, which often tend to become one and the same thing, but between which the target of literature swings back and forth. I found these quotations from Goethe and Lichtenberg in a marvelous book by Hans Blumenberg, Die Lesbarkeit der Welt (The Legibility of the World, 1981).",
+      "textual_tools": [
+        "citation",
+        "exemplum"
+      ],
+      "supports_arguments": [
+        "A1",
+        "A3"
+      ]
+    },
+    {
+      "move": "LOGOS+PATHOS: Juxtaposes “universe” (Goethe’s totalizing ambition) with “void/empty space” (Lichtenberg’s sublime nothingness) and explicitly frames them as two poles that ‘tend to become one and the same,’ establishing literature’s oscillation between them.",
+      "contribution": "By pairing maximal fullness (a novel that contains the whole universe) with maximal absence (a poem about empty space), Calvino creates a charged conceptual swing—both a rational framework for his argument about encyclopedic literature (logos) and an affective, vertiginous sense of sublimity/abyss (pathos)—that he will return to as a guiding opposition.",
+      "text_reference": "Multiplicity (Lezioni americane), p. 113",
+      "full_text_snippet": "One writer who most certainly placed no limitations on the ambitiousness of his projects was Goethe, who in 1780 confided to Charlotte von Stein that he was planning a “novel about the universe” We know next to nothing about how he intended to lend substance to this notion, but the very fact that he chose the novel as the literary form that might contain the whole universe is itself a fact laden with significance for the future. At more or less the same time, Georg Christoph Lichtenberg wrote: “I think that a poem about empty space would be sublime.” The universe and the void: I shall return to these two terms, which often tend to become one and the same thing, but between which the target of literature swings back and forth. I found these quotations from Goethe and Lichtenberg in a marvelous book by Hans Blumenberg, Die Lesbarkeit der Welt (The Legibility of the World, 1981). In the last few chapters the author follows the history of this literary ambition from Novalis, who sets out to write the “ultimate book,” which at one moment is a sort of encyclopedia and at others a Bible, to Humboldt, who with his Kosmos actually achieved his aim of writing a “description of the physical universe” The chapter in Blumenberg that concerns my subject most directly is the one called “The Empty Book of the World,” which deals with Mallarmé and Flaubert.",
+      "textual_tools": [
+        "citation",
+        "contrast",
+        "metaphor"
+      ],
+      "supports_arguments": [
+        "A2",
+        "A3"
+      ]
+    },
+    {
+      "move": "ETHOS: Invoke Blumenberg as a “marvelous book” source to situate Calvino within intellectual history",
+      "contribution": "Calvino bolsters his authority and situates his argument within a lineage of modern intellectual inquiry by citing Hans Blumenberg’s Die Lesbarkeit der Welt as a “marvelous book,” then summarizing Blumenberg’s chapter-sequence tracing the tradition of the ‘ultimate/absolute book’ ambition (Novalis → Humboldt → Mallarmé/Flaubert).",
+      "text_reference": "Calvino, “Multiplicity,” MULTIPLICITY – 113 (paragraph beginning “The universe and the void…” and containing “a marvelous book by Hans Blumenberg, Die Lesbarkeit der Welt”).",
+      "full_text_snippet": "The universe and the void: I shall return to these two terms, which often tend to become one and the same thing, but between which the target of literature swings back and forth. I found these quotations from Goethe and Lichtenberg in a marvelous book by Hans Blumenberg, Die Lesbarkeit der Welt (The Legibility of the World, 1981). In the last few chapters the author follows the history of this literary ambition from Novalis, who sets out to write the “ultimate book,” which at one moment is a sort of encyclopedia and at others a Bible, to Humboldt, who with his Kosmos actually achieved his aim of writing a “description of the physical universe” The chapter in Blumenberg that concerns my subject most directly is the one called “The Empty Book of the World,” which deals with Mallarmé and Flaubert. I have always been fascinated by the fact that Mallarmé, who in his poems succeeded in giving a uniquely crystalline form to nothingness, devoted the last years of his life to the project of writing the Absolute Book, as the ultimate goal of the universe: a mysterious work of which he destroyed every trace. In the same way, it is fascinating to think about Flaubert, who on 16 January 1852 wrote to Louise Colet, “ce que je voudrais faire, c’est un livre sur rien” (what 'd like to do is a book about nothing), and then went on to devote the last ten years of his life to the most encyclopedic novel ever written, Bouvard and Pécuchet.",
+      "textual_tools": [
+        "citation",
+        "philosophical_reference"
+      ],
+      "supports_arguments": [
+        "A3",
+        "A2"
+      ]
+    },
+    {
+      "move": "LOGOS: Use Mallarmé’s Absolute Book (destroyed traces) as emblem of totality collapsing into absence",
+      "contribution": "Calvino advances a logical example to support his argument about literature’s drive toward totality (the ‘ultimate book’/encyclopedia) tipping into its opposite—void or nothingness—by citing Mallarmé’s late project of the Absolute Book and stressing that Mallarmé destroyed every trace of it, making the aspiration to totality legible as self-erasure/absence.",
+      "text_reference": "Italo Calvino, “Multiplicity” (Six Memos for the Next Millennium), paragraph beginning “I have always been fascinated by the fact that Mallarmé…” (around pp. 113–114 in many editions).",
+      "full_text_snippet": "I have always been fascinated by the fact that Mallarmé, who in his poems succeeded in giving a uniquely crystalline form to nothingness, devoted the last years of his life to the project of writing the Absolute Book, as the ultimate goal of the universe: a mysterious work of which he destroyed every trace. In the same way, it is fascinating to think about Flaubert, who on 16 January 1852 wrote to Louise Colet, “ce que je voudrais faire, c’est un livre sur rien” (what 'd like to do is a book about nothing), and then went on to devote the last ten years of his life to the most encyclopedic novel ever written, Bouvard and Pécuchet.",
+      "textual_tools": [
+        "exemplum",
+        "myth/symbol"
+      ],
+      "supports_arguments": [
+        "A2",
+        "A3"
+      ]
+    },
+    {
+      "move": "LOGOS: Use Flaubert’s “book about nothing” reversal into the most encyclopedic novel",
+      "contribution": "Calvino argues logically (by paradoxical evidence) that modern literary ambition can unite “nothingness” with totalizing knowledge: he cites Flaubert’s stated desire to write “a book about nothing,” then points out that Flaubert in fact spent his final decade producing the maximally encyclopedic Bouvard et Pécuchet.",
+      "text_reference": "Multiplicity, around p. 113 (paragraph beginning “I have always been fascinated by the fact that Mallarmé…”)",
+      "full_text_snippet": "I have always been fascinated by the fact that Mallarmé, who in his poems succeeded in giving a uniquely crystalline form to nothingness, devoted the last years of his life to the project of writing the Absolute Book, as the ultimate goal of the universe: a mysterious work of which he destroyed every trace. In the same way, it is fascinating to think about Flaubert, who on 16 January 1852 wrote to Louise Colet, “ce que je voudrais faire, c’est un livre sur rien” (what 'd like to do is a book about nothing), and then went on to devote the last ten years of his life to the most encyclopedic novel ever written, Bouvard and Pécuchet.",
+      "textual_tools": [
+        "citation",
+        "reversal",
+        "exemplum"
+      ],
+      "supports_arguments": [
+        "A2",
+        "A3",
+        "A1"
+      ]
+    },
+    {
+      "move": "PATHOS + LOGOS: Calvino casts Bouvard and Pécuchet as “pathetic and exhilarating” Don Quixotes whose encyclopedic quest becomes a rationally demonstrable sequence of epistemic “shipwrecks,” as each contradictory book opens (and collapses) a new world.",
+      "contribution": "This move fuses emotional framing (the comic-tragic heroism of two naive “Don Quixotes”) with a logical account of why encyclopedic knowledge fails them (mutually exclusive/contradictory systems), establishing the novel-as-encyclopedia as both moving and structurally destined to implode into uncertainty.",
+      "text_reference": "Multiplicity, paragraph beginning “Bouvard and Pécuchet is truly the ancestor…”, p. 114 (in the provided excerpt).",
+      "full_text_snippet": "Bouvard and Pécuchet is truly the ancestor of the novels I shall mention this evening, even if the pathetic and exhilarating voyage through the seas of universal knowledge taken by these two Don Quixotes of nineteenth-century scientism turns out to be a series of shipwrecks. For these two self-taught innocents, each book throws open a new world, but the worlds are mutually exclusive or at least are so contradictory as to destroy any hope of certainty. However much effort they put into it, the two scriveners are lacking in the kind of subjective gift that enables one to adapt ideas to the use one wishes to put them to, or to the gratuitous pleasure that one wishes to derive from them, a gift that cannot be learned from books.",
+      "textual_tools": [
+        "metaphor",
+        "exemplum"
+      ],
+      "supports_arguments": [
+        "A2",
+        "A3"
+      ]
+    },
+    {
+      "move": "LOGOS: Pose an interpretive question about the unfinished ending (whether “encyclopedia” and “nothingness” fuse).",
+      "contribution": "Calvino explicitly frames the novel’s ending as a problem of interpretation, inviting the reader to reason about what the final gesture (copying books in the universal library) implies conceptually—does encyclopedic totalization collapse into nothingness?",
+      "text_reference": "Multiplicity (Lezioni americane), around pp. 114–115 (section on Flaubert’s *Bouvard et Pécuchet*).",
+      "full_text_snippet": "There is a question as to how we should interpret the end of this unfinished novel, with Bouvard and Pécuchet giving up the idea of understanding the world, resignation to their fate as scriveners, and the decision to devote themselves to the task of copying the books in the universal library. Should we conclude that in the experience of Bouvard and Pécuchet “encyclopedia” and “nothingness” fuse together? But behind the two characters there is Flaubert himself, who in order to nourish their adventures chapter by chapter is forced to acquire a knowledge of everything that can be known and to build up an edifice of science for his two heroes to knock down.",
+      "textual_tools": [
+        "question",
+        "concession"
+      ],
+      "supports_arguments": [
+        "A2"
+      ]
+    },
+    {
+      "move": "ETHOS+LOGOS: Parallel the heroes’ failed encyclopedism with Flaubert’s “titanic” real labor (reading thousands of books).",
+      "contribution": "Calvino bolsters credibility (ethos) and argument (logos) by documenting, via Flaubert’s own letters and escalating numerical tallies of readings/volumes, that the novel’s fictional encyclopedic “epic” is mirrored—and surpassed—by Flaubert’s real, methodical research labor, thus doubling the encyclopedic enterprise in reality.",
+      "text_reference": "MULTIPLICITY, Flaubert/Bouvard and Pécuchet section (around pp. 114–115 in the excerpt provided).",
+      "full_text_snippet": "But behind the two characters there is Flaubert himself, who in order to nourish their adventures chapter by chapter is forced to acquire a knowledge of everything that can be known and to build up an edifice of science for his two heroes to knock down. To this end he reads manuals of agriculture and horticulture, chemistry, anatomy, medicine, geology. In a letter dated August 1873 he said that with this aim, and taking notes all the while, he had read 194 books; in June 1874 the figure had risen to 294; and five years later he was able to announce to Zola: “Mes lectures sont finies et je n’ouvre plus aucun bouquin jusqu’a la termination de mon roman” (My readings are finished and [ won't open another old book until my novel is done). But in his letters shortly afterwards we find him coming to grips with ecclesiastical texts and then turning to pedagogy, a discipline that forces him to start out on the most diverse branches of knowledge. In January 1880 he wrote: “Savez-vous & combien se montent les volumes qu'il m’a fallu absorber pour mes deux bonhommes? A plus de 1500!” (Do you know how many volumes I've had to absorb on behalf of my two worthy friends? More than 1500!). The encyclopedic epic of the two self-educated scriveners is therefore doublée by a parallel and absolutely titanic effort achieved in the realm of reality.",
+      "textual_tools": [
+        "citation",
+        "catalog",
+        "exemplum"
+      ],
+      "supports_arguments": [
+        "A3",
+        "A1"
+      ]
+    },
+    {
+      "move": "LOGOS: Offer alternative motives for Flaubert’s labor (vanity of method/vanity of knowledge) to keep conclusions non-dogmatic.",
+      "contribution": "Calvino frames Flaubert’s encyclopedic effort as interpretable in two logically distinct ways—either as a critique of the scriveners’ misuse/lack of method in applying knowledge, or as a broader critique of knowledge itself—thereby withholding a single definitive verdict and keeping the interpretation open.",
+      "text_reference": "Italo Calvino, \"Multiplicity\" (Six Memos for the Next Millennium), paragraph beginning \"But behind the two characters there is Flaubert himself...\" (around p. 115 in the provided excerpt).",
+      "full_text_snippet": "But behind the two characters there is Flaubert himself, who in order to nourish their adventures chapter by chapter is forced to acquire a knowledge of everything that can be known and to build up an edifice of science for his two heroes to knock down. To this end he reads manuals of agriculture and horticulture, chemistry, anatomy, medicine, geology. In a letter dated August 1873 he said that with this aim, and taking notes all the while, he had read 194 books; in June 1874 the figure had risen to 294; and five years later he was able to announce to Zola: “Mes lectures sont finies et je n’ouvre plus aucun bouquin jusqu’a la termination de mon roman” (My readings are finished and [I won't open another old book until my novel is done). But in his letters shortly afterwards we find him coming to grips with ecclesiastical texts and then turning to pedagogy, a discipline that forces him to start out on the most diverse branches of knowledge. In January 1880 he wrote: “Savez-vous & combien se montent les volumes qu'il m’a fallu absorber pour mes deux bonhommes? A plus de 1500!” (Do you know how many volumes I've had to absorb on behalf of my two worthy friends? More than 1500!). The encyclopedic epic of the two self-educated scriveners is therefore doublée by a parallel and absolutely titanic effort achieved in the realm of reality. It is Flaubert in person who is transforming himself into an encyclopedia of the universe, assimilating with a passion in no way inferior to that of his heroes every scrap of the knowledge that they sought to make their own, and all that they are destined to be excluded from. Did he toil so long to demonstrate the vanity of knowledge as exploited by his two self-educated heroes? (“Du défaut de méthode dans les sciences” [On Lack of Method in the Sciences] is the subtitle Flaubert wanted to give his novel, as we see from a letter of 16 December 1879.) Or was it to demonstrate the vanity of knowledge pure and simple?",
+      "textual_tools": [
+        "question",
+        "concession"
+      ],
+      "supports_arguments": [
+        "A2",
+        "A3"
+      ]
+    },
+    {
+      "move": "ETHOS+LOGOS: Cites Raymond Queneau’s essay as an authoritative defense to rebut the simplistic charge that Flaubert is anti-science, reframing Flaubert as pro-science insofar as science is skeptical, methodical, prudent, and anti-dogmatic.",
+      "contribution": "By importing Queneau’s critical authority (ethos) and a reasoned distinction between true science (skeptical/methodical) and dogmatism (logos), Calvino repositions both Bouvard and Pécuchet’s “fault” (their absolutism) and Flaubert’s stance (not anti-science, but anti-dogmatics/metaphysics), aligning Flaubert with a modern, critical epistemology.",
+      "text_reference": "Calvino, “Multiplicity,” pp. 115–116 (paragraph beginning “Did he toil so long…” and containing the Queneau quotation).",
+      "full_text_snippet": "Did he toil so long to demonstrate the vanity of knowledge as exploited by his two self-educated heroes? (“Du défaut de méthode dans les sciences” [On Lack of Method in the Sciences] is the subtitle Flaubert wanted to give his novel, as we see from a letter of 16 December 1879.) Or was it to demonstrate the vanity of knowledge pure and simple? An encyclopedic novelist of a century later, Raymond Queneau, wrote an essay to defend the two heroes from the accusation of bêtise (their crime was being “épris d’absolu,” in love with the absolute, allowing no contradictions or doubts), and also to defend Flaubert of the oversimplified accusation that he was an enemy of science. “Flaubert est pour la science,” says Queneau, “dans la mesure justement où celle-ci est sceptique, réservée, méthodique, prudente, humaine. Il a horreur des dogmatiques, des métaphysiciens, des philosophes” (Flaubert is for science in exactly the extent to which it is skeptical, reserved, methodical, prudent, human. He has a horror of dogmaticians, metaphysicians, and philosophers).",
+      "textual_tools": [
+        "citation",
+        "contrast"
+      ],
+      "supports_arguments": [
+        "A3",
+        "A2"
+      ]
+    },
+    {
+      "move": "LOGOS: Coin and define “active skepticism” as the characteristic stance of major twentieth-century writers—an ongoing, quasi-scientific “gambling/betting” on forging relations among discourses, methods, and levels of meaning.",
+      "contribution": "Calvino generalizes from Queneau’s defense of Flaubert’s methodological skepticism to a broader epistemological claim about modern/postmodern literature: the century’s major works pursue knowledge not through dogma or totalizing systems, but through an energetic, relational practice of connecting heterogeneous codes and interpretive levels—thereby grounding “multiplicity” as a cognitive-literary program.",
+      "text_reference": "Multiplicity, paragraph beginning “Flaubert’s skepticism and his endless curiosity…,” around pp. 116–117 (immediately after the Queneau quotation on Flaubert).",
+      "full_text_snippet": "Flaubert’s skepticism and his endless curiosity about the hu- 116 \n+ MULTIPLICITY \nman knowledge accumulated over the centuries are the very qualities that were destined to be claimed for their own by the greatest writers of the twentieth century. But theirs I would tend to call an active skepticism, a kind of gambling and betting in a tireless effort to establish relationships between discourse, methods, and levels of meaning. Knowledge as multiplicity is the thread that binds together the major works both of what is called modernism and of what goes by the name of the postmodern, a thread—over and above all the labels attached to it—that I hope will continue into the next millennium.",
+      "textual_tools": [
+        "definition",
+        "metaphor"
+      ],
+      "supports_arguments": [
+        "A1",
+        "A2",
+        "A5"
+      ]
+    },
+    {
+      "move": "LOGOS+ETHOS: Bridge modernism and postmodernism with a “thread” of multiplicity, dismissing labels",
+      "contribution": "Calvino argues (logos) that “knowledge as multiplicity” unites the major achievements of both modernism and postmodernism beyond mere period labels, while also positioning his own critical hope/commitment (ethos) that this thread should persist “into the next millennium.”",
+      "text_reference": "Multiplicity (Six Memos for the Next Millennium), paragraph beginning “Flaubert’s skepticism…,” around p. 116 in the provided excerpt (marked “116 + MULTIPLICITY”).",
+      "full_text_snippet": "Flaubert’s skepticism and his endless curiosity about the hu-\nman knowledge accumulated over the centuries are the very qualities that were destined to be claimed for their own by the greatest writers of the twentieth century. But theirs I would tend to call an active skepticism, a kind of gambling and betting in a tireless effort to establish relationships between discourse, methods, and levels of meaning. Knowledge as multiplicity is the thread that binds together the major works both of what is called modernism and of what goes by the name of the postmodern, a thread—over and above all the labels attached to it—that I hope will continue into the next millennium.",
+      "textual_tools": [
+        "metaphor",
+        "contrast"
+      ],
+      "supports_arguments": [
+        "A3",
+        "A1"
+      ]
+    },
+    {
+      "move": "LOGOS: Uses Thomas Mann’s *The Magic Mountain* as an emblematic proof that a novel can serve as the best introduction to twentieth-century culture.",
+      "contribution": "Supports Calvino’s argument that the modern novel functions as an encyclopedic method of knowledge: *The Magic Mountain* is cited as a concrete, widely recognized case where a single fictional microcosm (the alpine sanatorium) generates and gathers the major intellectual ‘threads’ of the century.",
+      "text_reference": "Multiplicity, p. 116 (paragraph beginning “Let us remember that the book many call the most complete introduction…”)",
+      "full_text_snippet": "Let us remember that the book many call the most complete introduction to the culture of our century is itself a novel: Thomas Mann’s Magic Mountain. It is not too much to say that the small, enclosed world of an alpine sanatorium is the starting point for all the threads that were destined to be followed by the maftres a penser of the century: all the subjects under discussion today were heralded and reviewed there.",
+      "textual_tools": [
+        "exemplum"
+      ],
+      "supports_arguments": [
+        "A1"
+      ]
+    },
+    {
+      "move": "LOGOS: Define “open encyclopedia” and argue totality must be potential, conjectural, manifold.",
+      "contribution": "Calvino reasons from (1) what “encyclopedia” etymologically implies (a closed, circular totalization of knowledge) to (2) what the modern novel instead yields (an “open encyclopedia”), concluding that in contemporary conditions any “totality” can only be conceived as potential, conjectural, and manifold rather than closed and exhaustive.",
+      "text_reference": "Multiplicity, paragraph immediately following the mention of Thomas Mann’s *Magic Mountain* (the paragraph beginning “What tends to emerge from the great novels of the twentieth century…”).",
+      "full_text_snippet": "What tends to emerge from the great novels of the twentieth century is the idea of an open encyclopedia, an adjective that certainly contradicts the noun encyclopedia, which etymologically implies an attempt to exhaust knowledge of the world by enclosing it in a circle. But today we can no longer think in terms of a totality that is not potential, conjectural, and manifold.",
+      "textual_tools": [
+        "definition",
+        "contrast"
+      ],
+      "supports_arguments": [
+        "A2",
+        "A1"
+      ]
+    },
+    {
+      "move": "LOGOS: Historical contrast—medieval compact totality (Commedia) vs modern centrifugal confluence/clash",
+      "contribution": "Calvino argues logically by contrasting two historical models of “encyclopedia”: (1) the medieval ideal of a stable, compact totality (exemplified by Dante’s Commedia) and (2) the modern beloved book as an open, centrifugal field produced by the confluence and clash of multiple interpretive methods, modes of thought, and styles—where truth is plural rather than closed and exhaustive.",
+      "text_reference": "\"Multiplicity\" (Lezioni americane / Six Memos for the Next Millennium), paragraph beginning “What tends to emerge from the great novels of the twentieth century…”, spanning the excerpt’s pp. 116–117.",
+      "full_text_snippet": "What tends to emerge from the great novels of the twentieth century is the idea of an open encyclopedia, an adjective that certainly contradicts the noun encyclopedia, which etymologically implies an attempt to exhaust knowledge of the world by enclosing it in a circle. But today we can no longer think in terms of a totality that is not potential, conjectural, and manifold. Medieval literature tended to produce works expressing the sum of human knowledge in an order and form of stable compactness, as in the Commedia, where a multiform richness of language converges with the application of a systematic and unitary mode of thought. In contrast, the modern books that we love most are the outcome of a confluence and a clash of a multiplicity of interpretative methods, modes of thought, and styles of expression. Even if the overall design has been minutely planned, what matters is not the enclosure of the work within a harmo\nnious figure, but the centrifugal force produced by it—a plurality of languages as a guarantee of a truth that is not merely partial.",
+      "textual_tools": [
+        "contrast",
+        "exemplum"
+      ],
+      "supports_arguments": [
+        "A2",
+        "A1"
+      ]
+    },
+    {
+      "move": "LOGOS: Revalue design—what matters is centrifugal force, not harmonious enclosure; plurality as guarantee of non-partial truth.",
+      "contribution": "Calvino argues that even a minutely planned overall design should not be judged by how it encloses total knowledge into a closed, harmonious form; rather, its value lies in the outward-driving (centrifugal) expansion it generates—an “open encyclopedia” whose plurality of languages and methods is what can approach a truth beyond partiality.",
+      "text_reference": "Multiplicity (Lezioni americane), around MULTIPLICITY pp. 116–117; paragraph beginning “What tends to emerge from the great novels of the twentieth century…”",
+      "full_text_snippet": "What tends to emerge from the great novels of the twentieth century is the idea of an open encyclopedia, an adjective that certainly contradicts the noun encyclopedia, which etymologically implies an attempt to exhaust knowledge of the world by enclosing it in a circle. But today we can no longer think in terms of a totality that is not potential, conjectural, and manifold. Medieval literature tended to produce works expressing the sum of human knowledge in an order and form of stable compactness, as in the Commedia, where a multiform richness of language converges with the application of a systematic and unitary mode of thought. In contrast, the modern books that we love most are the outcome of a confluence and a clash of a multiplicity of interpretative methods, modes of thought, and styles of expression. Even if the overall design has been minutely planned, what matters is not the enclosure of the work within a harmo\nnious figure, but the centrifugal force produced by it—a plurality of languages as a guarantee of a truth that is not merely partial.",
+      "textual_tools": [
+        "reversal",
+        "definition"
+      ],
+      "supports_arguments": [
+        "A2",
+        "A1"
+      ]
+    },
+    {
+      "move": "LOGOS+ETHOS: Dual exemplum (Eliot/Joyce) as modern heirs to medieval exegetics—dissolve vs. systematize",
+      "contribution": "Calvino bolsters his claim (logos) that modern “open encyclopedia” novels arise from a clash of methods/styles rather than medieval totalizing order, by invoking two high-authority modernists (ethos)—Eliot and Joyce—as Dante-trained, theologically conscious writers who each rework medieval exegetical/systematic ambitions in divergent ways: Eliot dissolves theology into irony/verbal magic; Joyce attempts systematic medieval correspondences for Ulysses but culminates in stylistic encyclopedism and polyphonic multiplicity (Finnegans Wake).",
+      "text_reference": "Calvino, “Multiplicity,” paragraph beginning “What tends to emerge from the great novels of the twentieth century…” (around pp. 116–117 in the excerpt)",
+      "full_text_snippet": "What tends to emerge from the great novels of the twentieth century is the idea of an open encyclopedia, an adjective that certainly contradicts the noun encyclopedia, which etymologically implies an attempt to exhaust knowledge of the world by enclosing it in a circle. But today we can no longer think in terms of a totality that is not potential, conjectural, and manifold. Medieval literature tended to produce works expressing the sum of human knowledge in an order and form of stable compactness, as in the Commedia, where a multiform richness of language converges with the application of a systematic and unitary mode of thought. In contrast, the modern books that we love most are the outcome of a confluence and a clash of a multiplicity of interpretative methods, modes of thought, and styles of expression. Even if the overall design has been minutely planned, what matters is not the enclosure of the work within a harmonious figure, but the centrifugal force produced by it—a plurality of languages as a guarantee of a truth that is not merely partial. This is proved by the two great writers of our century who really paid attention to the Middle Ages, T. S. Eliot and James Joyce, both of them students of Dante and both equipped with a profound consciousness of theology (though with quite different intentions). Eliot dissolves the theological pattern into the lightness of irony and in dizzying verbal magic. Joyce sets out with every intention of constructing a systematic and encyclopedic work that can be interpreted on various levels according to medieval exegetics (drawing up tables of the correspondences of the various chapters of Ulysses with the parts of the human body, the arts, colors, and symbols), though what he achieves above all, chapter by chapter in Ulysses, is an encyclopedia of styles, weaving polyphonic multiplicity into the verbal texture of Finnegans Wake.",
+      "textual_tools": [
+        "exemplum",
+        "contrast",
+        "myth/symbol"
+      ],
+      "supports_arguments": [
+        "A1",
+        "A5",
+        "A2"
+      ]
+    },
+    {
+      "move": "ETHOS: Metadiscursive pivot—Calvino asserts authorial control by announcing a shift from illustrative discussion to systematic organization (“It is time to put a little order...”).",
+      "contribution": "After presenting Eliot and Joyce as key modern encyclopedic/multiplicitous writers, Calvino signals that he will now sort and classify the various examples/suggestions of “multiplicity” he has been offering, thereby marking a transition from exposition to organized typology.",
+      "text_reference": "Multiplicity, immediately after the discussion of T. S. Eliot and James Joyce (around pp. 117–118 in the excerpt provided).",
+      "full_text_snippet": "This is proved by the two great writers of our century who really paid attention to the Middle Ages, T. S. Eliot and James Joyce, both of them students of Dante and both equipped with a profound consciousness of theology (though with quite different intentions). Eliot dissolves the theological pattern into the lightness of irony and in dizzying verbal magic. Joyce sets out with every intention of constructing a systematic and encyclopedic work that can be interpreted on various levels according to medieval exegetics (drawing up tables of the correspondences of the various chapters of Ulysses with the parts of the human body, the arts, colors, and symbols), though what he achieves above all, chapter by chapter in Ulysses, is an encyclopedia of styles, weaving polyphonic multiplicity into the verbal texture of Finnegans Wake. It is time to put a little order into the suggestions I have put forward as examples of multiplicity.",
+      "textual_tools": [
+        "confession",
+        "definition"
+      ],
+      "supports_arguments": [
+        "A5"
+      ]
+    },
+    {
+      "move": "LOGOS: Taxonomy/classification of “multiplicity” in literature (four types) to impose conceptual order on prior examples.",
+      "contribution": "Calvino explicitly “puts order” into his argument by enumerating four distinct textual forms of multiplicity: (1) a unified single-voice text open to multiple interpretive levels; (2) a polyphonic/dialogic manifold text with multiple subjects/voices (Bakhtin); (3) an inherently outline-resistant, structurally unfinished/incomplete work (e.g., Gadda, Musil); (4) a literary analogue to nonsystematic philosophical thought proceeding by aphorisms/notes (Valéry).",
+      "text_reference": "Italo Calvino, “Multiplicity” (Six Memos for the Next Millennium), section beginning “It is time to put a little order…,” around pp. 117–118 in the provided excerpt.",
+      "full_text_snippet": "It is time to put a little order into the suggestions I have put forward as examples of multiplicity. There is such a thing as the unified text that is written as the expression of a single voice, but that reveals itself as open to interpretation on several levels. Here the prize for an inventive tour-de-force goes to Alfred Jarry for L'amour absolu (1899), a fifty-page novel that can be read as three completely different stories: (1) the vigil of a condemned man in his cell the night before his execution; (2) the monologue of a man suffering from insomnia, who when half asleep dreams that he has been condemned to death; (3) the story of Christ. Then there is the manifold text, which replaces the oneness of a thinking “I” with a multiplicity of subjects, voices, and views of the world, on the model of what Mikhail Bakhtin has called “dialogic” or “polyphonic” or “carnivalesque,” tracing its antecedents from Plato through Rabelais to Dostoevsky.\n\nThere is the type of work that, in the attempt to contain everything possible, does not manage to take on a form, to create outlines for itself, and so remains incomplete by its very nature, as we saw in the cases of Gadda and Musil.\n\nThere is the type of work that in literature corresponds to what in philosophy is nonsystematic thought, which proceeds by aphorisms, by sudden, discontinuous flashes of light; and at this point the time has come to mention an author I never tire of reading, Paul Valéry.",
+      "textual_tools": [
+        "catalog",
+        "definition",
+        "contrast"
+      ],
+      "supports_arguments": [
+        "A1",
+        "A2",
+        "A4",
+        "A6"
+      ]
+    },
+    {
+      "move": "LOGOS: Extreme exemplum of multi-level unity—Jarry’s L’amour absolu readable as three different narratives",
+      "contribution": "Calvino grounds his taxonomy of “multiplicity” by offering a concrete, logically structured extreme case: a single, unified short text that nonetheless yields three distinct narrative readings (vigil / insomniac dream / Christ story), demonstrating multi-level interpretability without abandoning textual unity.",
+      "text_reference": "MULTIPLICITY, pp. 117–118 (paragraph beginning “It is time to put a little order into the suggestions…”)",
+      "full_text_snippet": "It is time to put a little order into the suggestions I have put forward as examples of multiplicity. There is such a thing as the unified text that is written as the expression of a single voice, but that reveals itself as open to interpretation on several levels. Here the prize for an inventive tour-de-force goes to Alfred Jarry for L'amour absolu (1899), a fifty-page novel that can be read as three completely different stories: (1) the vigil of a condemned man in his cell the night before his execution; (2) the monologue of a man suffering from insomnia, who when half asleep dreams that he has been condemned to death; (3) the story of Christ. Then there is the manifold text, which replaces the oneness of a thinking “I” with a multiplicity of subjects, voices, and views of the world, on the model of what Mikhail Bakhtin has called “dialogic” or “polyphonic” or “carnivalesque,” tracing its antecedents from Plato through Rabelais to Dostoevsky.",
+      "textual_tools": [
+        "exemplum",
+        "catalog"
+      ],
+      "supports_arguments": [
+        "A2",
+        "A5"
+      ]
+    },
+    {
+      "move": "ETHOS+LOGOS: Theoretical citation—invokes Bakhtin’s dialogic/polyphonic/carnivalesque model and supplies a historical lineage (Plato → Rabelais → Dostoevsky) to authorize and define the “manifold text.”",
+      "contribution": "Calvino lends conceptual authority (ethos) and analytical clarity (logos) to his category of the “manifold text” by grounding it in Bakhtin’s established theoretical vocabulary, then legitimizes the model historically by tracing its antecedents through key precursors (Plato, Rabelais) to Dostoevsky.",
+      "text_reference": "Multiplicity (Six Memos for the Next Millennium), paragraph spanning the transition from p. 117 to p. 118 (the sentence beginning “Then there is the manifold text…”).",
+      "full_text_snippet": "It is time to put a little order into the suggestions I have put forward as examples of multiplicity. There is such a thing as the unified text that is written as the expression of a single voice, but that reveals itself as open to interpretation on several levels. Here the prize for an inventive tour-de-force goes to Alfred Jarry for L'amour absolu (1899), a fifty-page novel that can be read as three completely different stories: (1) the vigil of a condemned man in his cell the night before his execution; (2) the monologue of a man suffering from insomnia, who when half asleep dreams that he has been condemned to death; (3) the story of Christ. Then there is the manifold text, which replaces the oneness of a thinking “I” with a multiplicity of subjects, voices, and views of the world, on the model of what Mikhail Bakhtin has called “dialogic” or “polyphonic” or “carnivalesque,” tracing its antecedents from Plato through Rabelais to Dostoevsky. There is the type of work that, in the attempt to contain everything possible, does not manage to take on a form, to create outlines for itself, and so remains incomplete by its very nature, as we saw in the cases of Gadda and Musil. There is the type of work that in literature corresponds to what in philosophy is nonsystematic thought, which proceeds by aphorisms, by sudden, discontinuous flashes of light; and at this point the time has come to mention an author I never tire of reading, Paul Valéry.",
+      "textual_tools": [
+        "citation",
+        "philosophical_reference",
+        "catalog"
+      ],
+      "supports_arguments": [
+        "A6",
+        "A1"
+      ]
+    },
+    {
+      "move": "ETHOS+PATHOS: Personal testimony (authorial preference/affective endorsement)",
+      "contribution": "Calvino pivots to aphoristic/nonsystematic thought by inserting a first-person avowal—“an author I never tire of reading”—which simultaneously builds ethos (his authority as a discerning reader/critic) and pathos (warm, personal attachment), and it introduces Paul Valéry as the exemplary figure for this mode.",
+      "text_reference": "Multiplicity (in the provided excerpt), around the paragraph beginning “There is the type of work that, in literature corresponds to what in philosophy is nonsystematic thought…” (approx. p. 118).",
+      "full_text_snippet": "There is the type of work that in literature corresponds to what in philosophy is nonsystematic thought, which proceeds by aphorisms, by sudden, discontinuous flashes of light; and at this point the time has come to mention an author I never tire of reading, Paul Valéry.",
+      "textual_tools": [
+        "confession"
+      ],
+      "supports_arguments": [
+        "A5",
+        "A3"
+      ]
+    },
+    {
+      "move": "LOGOS: Uses Valéry aphorisms (“A philosophy should be portable” vs. the search for the “Total Phenomenon”) to stage the paradox of aiming at totality through fragmentary forms (aphorisms, notebook entries).",
+      "contribution": "Calvino logically grounds his argument about modern multiplicity by invoking Valéry’s own self-contradictory-sounding program: a minimalist, portable philosophy that nonetheless pursues an all-encompassing totality—thereby exemplifying ‘totality-in-fragments’ as a credible intellectual method for literature.",
+      "text_reference": "Multiplicity, paragraph beginning “There is the type of work that in literature corresponds to what in philosophy is nonsystematic thought…”, around pp. 118–119 in the provided excerpt.",
+      "full_text_snippet": "There is the type of work that in literature corresponds to what in philosophy is nonsystematic thought, which proceeds by aphorisms, by sudden, discontinuous flashes of light; and at this point the time has come to mention an author I never tire of reading, Paul Valéry. I am speaking of his prose work composed of essays of only a few pages and notes a few lines long, found in his notebooks. “Une philosophie doit étre portative” (A philosophy should be portable), he wrote (Cahiers, XXIV.713), but also: “Jai cherché, je cherche et chercherai pour ce que je nomme le Phénomene Total, c’est-a-dire le Tout de la conscience, des relations, des conditions, des possibilités, des impossibilités” (I have sought, [ am searching, and I will search for what I call the Total Phenomenon, that is, the Totality of conscience, relations, conditions, possibilities, and impossibilities; X11.722). Among the values I would like passed on to the next millennium, there is this above all: a literature that has absorbed the taste for mental orderliness and exactitude, the intelligence of poetry, but at the same time that of science and of philosophy: an intelligence such as that of Valéry as an essayist and prose writer. (And if I mention Valéry in a context in which the names of novelists prevail, it is partly because, though he was not a novelist and indeed—thanks to a famous quip of his—was thought of as the official liquidator of traditional fiction, he was a critic who understood novels as no one else could, defining their specificity simply as novels.)",
+      "textual_tools": [
+        "citation",
+        "contrast"
+      ],
+      "supports_arguments": [
+        "A2",
+        "A5",
+        "A3"
+      ]
+    },
+    {
+      "move": "LOGOS+ETHOS: Prescriptive value-statement for the next millennium—literature combining mental orderliness/exactitude with poetry + science + philosophy (exemplified by Valéry).",
+      "contribution": "Calvino explicitly prescribes a core value to “pass on to the next millennium,” grounding it in a reasoned ideal of intellectual exactitude (logos) while invoking Valéry’s authority and exemplary intelligence as warrant (ethos).",
+      "text_reference": "MULTIPLICITY, in the section introducing Paul Valéry (immediately after: “There is the type of work… Paul Valéry.”), paragraph beginning “Among the values I would like passed on to the next millennium…” (around pp. 118–119 in the provided excerpt).",
+      "full_text_snippet": "Among the values I would like passed on to the next millennium, there is this above all: a literature that has absorbed the taste for mental orderliness and exactitude, the intelligence of poetry, but at the same time that of science and of philosophy: an intelligence such as that of Valéry as an essayist and prose writer. (And if I mention Valéry in a context in which the names of novelists prevail, it is partly because, though he was not a novelist and indeed—thanks to a famous quip of his—was thought of as the official liquidator of traditional fiction, he was a critic who understood novels as no one else could, defining their specificity simply as novels.)",
+      "textual_tools": [
+        "definition",
+        "contrast"
+      ],
+      "supports_arguments": [
+        "A5",
+        "A3"
+      ]
+    },
+    {
+      "move": "ETHOS+LOGOS: Canonical endorsement—Borges as perfect realization of exactitude in imagination and language (Valéry’s ideal: crystal geometry, deductive abstraction).",
+      "contribution": "Calvino bolsters his argument about “exactitude” by invoking a widely authoritative modern writer (Borges) as definitive proof that Valéry’s rigorous aesthetic can be achieved in fiction, thereby lending both credibility (ethos) and a concrete exemplum (logos) to his claim.",
+      "text_reference": "MULTIPLICITY, p. 118–119 (paragraph beginning “If I had to say which fiction writer…”).",
+      "full_text_snippet": "If I had to say which fiction writer has perfectly achieved Valéry’s aesthetic ideal of exactitude in imagination and in language, creating works that match the rigorous geometry of the crystal and the abstraction of deductive reasoning, I would without hesitation say Jorge Luis Borges.",
+      "textual_tools": [
+        "exemplum",
+        "metaphor"
+      ],
+      "supports_arguments": [
+        "A5"
+      ]
+    },
+    {
+      "move": "LOGOS: Enumerate why Borges matters (model-universe, economy, popular genres as mythic structures)",
+      "contribution": "Calvino argues rationally for Borges as the exemplary modern writer of exactitude and multiplicity by listing three concrete, verifiable qualities of Borges’s work (cosmological modeling, extreme concision, and the myth-making power of popular-genre forms).",
+      "text_reference": "Multiplicty (Lezioni americane), around “MULTIPLICITY - 119” (paragraph beginning “If I had to say which fiction writer…”)",
+      "full_text_snippet": "If I had to say which fiction writer has perfectly achieved Valéry’s aesthetic ideal of exactitude in imagination and in language, creating works that match the rigorous geometry of the crystal and the abstraction of deductive reasoning, I would without hesitation say Jorge Luis Borges. The reasons for my fondness for Borges do not end here, but I will mention only the main ones. I love his work because every one of his pieces contains a model of the universe or of an attribute of the universe (infinity, the innumerable, time eternal or present or cyclic); because they are texts contained in only a few pages, with an exemplary economy of expression; because his stories often take the outer form of some genre from popular literature, a form proved by long usage, which creates almost mythical structures.",
+      "textual_tools": [
+        "catalog",
+        "myth/symbol",
+        "definition"
+      ],
+      "supports_arguments": [
+        "A5",
+        "A1"
+      ]
+    },
+    {
+      "move": "LOGOS: Close-reading Borges by anatomizing the nested genre-structure of “The Garden of Forking Paths” (spy story → logicometaphysical story → description of an endless Chinese novel) to demonstrate how multiplicity can be compressed into a very short text.",
+      "contribution": "Calvino uses Borges as a proof-case that “multiplicity” is not only a theme (infinity, branching time) but also a formal principle: layered narrative containers and conceptual models can be densely staged within a few pages, supporting his broader claim that modern literature weaves networks of knowledge and possibilities.",
+      "text_reference": "Italo Calvino, “Multiplicity,” in *Six Memos for the Next Millennium*, pp. 119–120 (paragraph beginning “As an example let us take his most vertiginous ‘essay’ on time…”).",
+      "full_text_snippet": "As an example let us take his most vertiginous “essay” on time, “El jardin de senderos que se bifurcan” (The Garden of Forking Paths), which is presented as a spy story and includes a totally logicometaphysical story, which in turn contains the description of an endless Chinese novel—and all this concentrated into a dozen pages. The hypotheses on the subject of time enunciated by Borges in this story, each one contained (and virtually hidden) in a handful of lines, are as follows. First there is an idea of precise time, almost an absolute, subjective present: “reflexioné que todas las cosas le suceden a uno precisamente, precisamente ahora. Siglos de siglos y sélo en el presente ocurren los hechos; innumerables hombres en el aire, en la tierra y el mar, y todo lo que realmente pasa me pasa a mi” (I reflected that everything, to everyone, happens precisely, precisely now. Century after century, and only in the present, do things happen. There are innumerable men in the air, on land and on sea, and everything that really happens, happens to me). Then there is a notion of time as determined by the will, in which the future appears to be as irrevocable as the past; and finally the central idea of the whole story—a manifold and ramified time in which every present forks out into two futures, so as to form “una red creciente y vertiginosa de tiempos divergentes, convergentes y paralelos” (a growing and bewildering network of divergent, convergent, and parallel forms of time).",
+      "textual_tools": [
+        "exemplum",
+        "catalog"
+      ],
+      "supports_arguments": [
+        "A5",
+        "A1",
+        "A2"
+      ]
+    },
+    {
+      "move": "LOGOS: Formalize Borges’s time-hypotheses and culminate in the “network of divergent, convergent, parallel times.”",
+      "contribution": "Calvino enumerates, in a logically staged sequence, Borges’s successive hypotheses about time (absolute present; will-determined/irrevocable future; ramified manifold time), then crystallizes them in the formula of a branching network and explicitly links that model to the idea of infinite contemporaneous universes realizing all possibilities, which in turn functions as the protagonist’s rational warrant for his action.",
+      "text_reference": "Multiplicity (Calvino), pp. 119–120; paragraph beginning “As an example let us take his most vertiginous ‘essay’ on time, ‘El jardin de senderos que se bifurcan’ …”",
+      "full_text_snippet": "As an example let us take his most vertiginous “essay” on time, “El jardin de senderos que se bifurcan” (The Garden of Forking Paths), which is presented as a spy story and includes a totally logicometaphysical story, which in turn contains the description of an endless Chinese novel—and all this concentrated into a dozen es. The hypotheses on the subject of time enunciated by Borges in this story, each one contained (and virtually hidden) in a handful of lines, are as follows. First there is an idea of precise time, almost an absolute, subjective present: “reflexioné que todas las cosas le suceden a uno precisamente, precisamente ahora. Siglos de siglos y sélo en el presente ocurren los hechos; innumerables hombres en el aire, en la tierra y el mar, y todo lo que realmente pasa me pasa a mi” (I reflected that everything, to everyone, happens precisely, precisely now. Century after century, and only in the present, do things happen. There are innumerable men in the air, on land and on sea, and everything that really happens, happens to me). Then there is a notion of time as determined by the will, in which the future appears to be as irrevocable as the past; and finally the central idea of the whole story—a manifold and ramified time in which every present forks out into two futures, so as to form “una red creciente y vertiginosa de tiempos divergentes, convergentes y paralelos” (a growing and bewildering network of divergent, convergent, and parallel forms of time). This idea of infinite contemporary universes in which all possibilities are realized in all possible combinations is by no means a digression in the story, but rather the very reason why the protagonist feels authorized to carry out the absurd and abominable crime imposed on him by his spy mission, perfectly sure that this happens only in one of the universes but not in the others; and indeed that, if he commits this crime here and now, in other universes he and his victim will be able to hail each other as friends and brothers.",
+      "textual_tools": [
+        "catalog",
+        "definition",
+        "metaphor"
+      ],
+      "supports_arguments": [
+        "A1",
+        "A2",
+        "A5"
+      ]
+    },
+    {
+      "move": "LOGOS: Show narrative ethics/plot motivation derived from multiplicity (crime authorized because it occurs in only one universe)",
+      "contribution": "Calvino argues that Borges’s many-worlds model is not a decorative metaphysical aside but the logical engine of the plot: it supplies the protagonist with a rationale for committing an “absurd and abominable” act because, in other parallel universes, the crime is not committed and the murderer and victim can still be friends.",
+      "text_reference": "Multiplicity, pp. 119–120 (paragraph beginning “As an example let us take his most vertiginous ‘essay’ on time…”)",
+      "full_text_snippet": "As an example let us take his most vertiginous “essay” on time, “El jardin de senderos que se bifurcan” (The Garden of Forking Paths), which is presented as a spy story and includes a totally logicometaphysical story, which in turn contains the description of an endless Chinese novel—and all this concentrated into a dozen es. The hypotheses on the subject of time enunciated by Borges in this story, each one contained (and virtually hidden) in a handful of lines, are as follows. First there is an idea of precise time, almost an absolute, subjective present: “reflexioné que todas las cosas le suceden a uno precisamente, precisamente ahora. Siglos de siglos y sélo en el presente ocurren los hechos; innumerables hombres en el aire, en la tierra y el mar, y todo lo que realmente pasa me pasa a mi” (I reflected that everything, to everyone, happens precisely, precisely now. Century after century, and only in the present, do things happen. There are innumerable men in the air, on land and on sea, and everything that really happens, happens to me). Then there is a notion of time as determined by the will, in which the future appears to be as irrevocable as the past; and finally the central idea of the whole story—a manifold and ramified time in which every present forks out into two futures, so as to form “una red creciente y vertiginosa de tiempos divergentes, convergentes y paralelos” (a growing and bewildering network of divergent, convergent, and parallel forms of time). This idea of infinite contemporary universes in which all possibilities are realized in all possible combinations is by no means a digression in the story, but rather the very reason why the protagonist feels authorized to carry out the absurd and abominable crime imposed on him by his spy mission, perfectly sure that this happens only in one of the universes but not in the others; and indeed that, if he commits this crime here and now, in other universes he and his victim will be able to hail each other as friends and brothers.",
+      "textual_tools": [
+        "exemplum",
+        "analysis"
+      ],
+      "supports_arguments": [
+        "A1",
+        "A2"
+      ]
+    },
+    {
+      "move": "LOGOS + ETHOS: Proposes a rule for long works—“Keep It Short”—by arguing that even long novels can obey it through accumulative/modular/combinatory structure (density in parts).",
+      "contribution": "Calvino makes a reasoned general claim about contemporary long-form narrative (logos) while aligning it with his own artistic temperament and practice (“My temperament prompts me…,” “These considerations are at the basis of what I call the ‘hypernovel’…”) (ethos), framing ‘shortness’ as a structural principle rather than mere length.",
+      "text_reference": "Multiplicity, near the end of the Borges discussion (transition from “The Garden of Forking Paths” to Calvino’s “hypernovel”); pp. ~120–121 in the provided excerpt.",
+      "full_text_snippet": "The scheme of the network of possibilities may be condensed into the few pages of a story by Borges, or it may be made the supporting structure of immensely long novels, in which density and concentration are present in the individual parts. But I would say that today the rule of “Keep It Short” is confirmed even by long novels, the structure of which is accumulative, modular, and combinatory. These considerations are at the basis of what I call the “hypernovel,” which I tried to exemplify in If on a winter’s night a traveler (Se una notte d’inverno un viaggiatore). My aim was to give the essence of what a novel is by providing it in concentrated form, in ten beginnings; each beginning develops in very different ways from a common nucleus, and each acts within a framework that both determines and is determined. The same principle, to sample the potential multiplicity of what may be narrated, forms the basis of another of my books, The Castle of Crossed Destinies, which is intended to be a kind of machine for multiplying narratives that start from visual elements with many possible meanings, such as a tarot pack. My temperament prompts me to “keep it short?” and such structures as these enable me to unite density of invention and expression with a sense of infinite possibilities.",
+      "textual_tools": [
+        "definition",
+        "contrast"
+      ],
+      "supports_arguments": [
+        "A5",
+        "A4"
+      ]
+    },
+    {
+      "move": "ETHOS+LOGOS: Self-exemplification—Calvino illustrates his “hypernovel” theory by citing his own novel If on a winter’s night a traveler (ten beginnings from a common nucleus within a determining/determined framework).",
+      "contribution": "By using his own practice as the central example, Calvino bolsters his authorial credibility (ethos) while providing a concrete demonstration of the hypernovel’s combinatory, modular logic (logos): the theory is not merely abstract but realized in a specific narrative architecture (ten divergent beginnings generated from a shared nucleus and structured by reciprocal constraints).",
+      "text_reference": "Multiplicity (Lezioni americane), in the passage beginning “These considerations are at the basis of what I call the ‘hypernovel,’” around pp. 120–121 in the provided excerpt (between the Borges discussion and the Perec discussion).",
+      "full_text_snippet": "The scheme of the network of possibilities may be condensed into the few pages of a story by Borges, or it may be made the supporting structure of immensely long novels, in which density and concentration are present in the individual parts. But I would say that today the rule of “Keep It Short” is confirmed even by long novels, the structure of which is accumulative, modular, and combinatory. These considerations are at the basis of what I call the “hypernovel,” which I tried to exemplify in If on a winter’s night a traveler (Se una notte d’inverno un viaggiatore). My aim was to give the essence of what a novel is by providing it in concentrated form, in ten beginnings; each beginning develops in very different ways from a common nucleus, and each acts within a framework that both determines and is determined. The same principle, to sample the potential multiplicity of what may be narrated, forms the basis of another of my books, The Castle of Crossed Destinies, which is intended to be a kind of machine for multiplying narratives that start from visual elements with many possible meanings, such as a tarot pack. My temperament prompts me to “keep it short?” and such structures as these enable me to unite density of invention and expression with a sense of infinite possibilities.",
+      "textual_tools": [
+        "exemplum",
+        "definition"
+      ],
+      "supports_arguments": [
+        "A5",
+        "A1",
+        "A4"
+      ]
+    },
+    {
+      "move": "ETHOS+LOGOS: Second self-exemplification—The Castle of Crossed Destinies as a narrative-multiplying machine from tarot visuals",
+      "contribution": "Calvino bolsters credibility (ethos) by citing his own formal experiments and justifies them logically (logos) as implementations of multiplicity/combinatorics: he presents The Castle of Crossed Destinies as an explicit “machine” that generates many narratives from polyvalent visual prompts (tarot), aligning his practice with the lecture’s thesis about the novel as a network of possibilities.",
+      "text_reference": "Multiplicity, paragraph beginning “The scheme of the network of possibilities may be condensed…” (pp. 120–121 in the provided excerpt)",
+      "full_text_snippet": "The scheme of the network of possibilities may be condensed into the few pages of a story by Borges, or it may be made the supporting structure of immensely long novels, in which density and concentration are present in the individual parts. But I would say that today the rule of “Keep It Short” is confirmed even by long novels, the structure of which is accumulative, modular, and combinatory. These considerations are at the basis of what I call the “hypernovel,” which I tried to exemplify in If on a winter’s night a traveler (Se una notte d’inverno un viaggiatore). My aim was to give the essence of what a novel is by providing it in concentrated form, in ten beginnings; each beginning develops in very different ways from a common nucleus, and each acts within a framework that both determines and is determined. The same principle, to sample the potential multiplicity of what may be narrated, forms the basis of another of my books, The Castle of Crossed Destinies, which is intended to be a kind of machine for multiplying narratives that start from visual elements with many possible meanings, such as a tarot pack. My temperament prompts me to “keep it short?” and such structures as these enable me to unite density of invention and expression with a sense of infinite possibilities.",
+      "textual_tools": [
+        "exemplum",
+        "analogy",
+        "myth/symbol"
+      ],
+      "supports_arguments": [
+        "A5",
+        "A1"
+      ]
+    },
+    {
+      "move": "ETHOS: Personal temperament confession—Calvino says his temperament prompts him to “keep it short,” and he presents modular/accumulative/combinatory structures as a way to unite density of invention/expression with a sense of infinite possibilities.",
+      "contribution": "By confessing a personal stylistic temperament (“keep it short”), Calvino builds authorial credibility and motivates his advocacy of modular, combinatory narrative forms (the “hypernovel”) as an aesthetic solution that reconciles brevity/density with the expansive aim of representing multiplicity.",
+      "text_reference": "Multiplicity, pp. 120–121 (paragraph beginning “The scheme of the network of possibilities…” and ending “infinite possibilities.”)",
+      "full_text_snippet": "The scheme of the network of possibilities may be condensed into the few pages of a story by Borges, or it may be made the supporting structure of immensely long novels, in which density and concentration are present in the individual parts. But I would say that today the rule of “Keep It Short” is confirmed even by long novels, the structure of which is accumulative, modular, and combinatory. These considerations are at the basis of what I call the “hypernovel,” which I tried to exemplify in If on a winter’s night a traveler (Se una notte d’inverno un viaggiatore). My aim was to give the essence of what a novel is by providing it in concentrated form, in ten beginnings; each beginning develops in very different ways from a common nucleus, and each acts within a framework that both determines and is determined. The same principle, to sample the potential multiplicity of what may be narrated, forms the basis of another of my books, The Castle of Crossed Destinies, which is intended to be a kind of machine for multiplying narratives that start from visual elements with many possible meanings, such as a tarot pack. My temperament prompts me to “keep it short,” and such structures as these enable me to unite density of invention and expression with a sense of infinite possibilities.",
+      "textual_tools": [
+        "confession"
+      ],
+      "supports_arguments": [
+        "A5"
+      ]
+    },
+    {
+      "move": "LOGOS+PATHOS: Elevate Perec’s *Life, Directions for Use* as the last true “event” in the novel—arguing (logos) from its completed, encyclopedic structural design while evoking (pathos) today’s void-vertigo and the fusion of anguish with irony.",
+      "contribution": "Calvino crowns Perec’s 1978 novel as the culminating, historically decisive achievement of the encyclopedic/hyper-novel: a rigorously finished plan that compiles narrative tradition into an encyclopedic summa, yet also expresses contemporary feeling as vertigo before emptiness—where structural constraint and poetry coincide.",
+      "text_reference": "Multiplicity, paragraph beginning “Another example of the hyper-novel is *La vie mode d’emploi* (Life, Directions for Use)…” (around p. 121 in the provided excerpt).",
+      "full_text_snippet": "Another example of the hyper-novel is La vie mode d’emploi (Life, Directions for Use) by Georges Perec. It is a very long novel, made up of many intersecting stories (it is no accident that its subtitle is Romans, in the plural), and it reawakens the pleasure of reading the great novelistic cycles of the sort Balzac wrote. In my view, this book, published in Paris in 1978, four years before the author died at the early age of forty-six, is the last real “event” in the history of the novel so far. There are many reasons for this: the plan of the book, of incredible scope but at the same time solidly finished; the novelty of its rendering; the compendium of a narrative tradition and the encyclopedic summa of things known that lend substance to a particular image of the world; the feeling of “today” that is made from accumulations of the past and the vertigo of the void; the continual presence of anguish and irony together—in a word, the manner in which the pursuit of a definite structural project and the imponderable element of poetry become one and the same thing.",
+      "textual_tools": [
+        "exemplum",
+        "catalog",
+        "metaphor"
+      ],
+      "supports_arguments": [
+        "A1",
+        "A2",
+        "A5",
+        "A3"
+      ]
+    },
+    {
+      "move": "LOGOS: Explain Perec’s container-structure (apartment-house cross-section; one chapter per room; bi-square chessboard; knight’s tour; 99 not 100)",
+      "contribution": "Calvino gives a precise, step-by-step description of the novel’s organizing “container”: the Paris apartment-house cross-section mapped onto a 10×10 grid, traversed via a knight’s tour, yielding 99 (not 100) chapters as an intentional gap that preserves incompleteness.",
+      "text_reference": "“Multiplicity,” in Six Memos for the Next Millennium, pp. 121–122 (paragraph beginning “Another scheme is the cross-section view of a typical Parisian apartment house…”)",
+      "full_text_snippet": "Another scheme is the cross-section view of a typical Parisian apartment house, in which the entire action takes place, one chapter to each room. There are five storeys of apartments for each of which we are told about the furnishings and fittings, the changes of ownership and the lives of the inhabitants, together with their ancestors and descendants. The plan of the building is like a bi-square of ten squares by ten, a chessboard on which Perec passes from one pigeonhole (room, chapter) to another as the knight moves in chess, but according to a scheme that enables him to land on each of the squares in turn. (So are there a hundred chapters? No, only ninety-nine. This ultracompleted book has an intentional loophole left for incompleteness.)",
+      "textual_tools": [
+        "exemplum",
+        "scientific_reference",
+        "contrast"
+      ],
+      "supports_arguments": [
+        "A5",
+        "A2"
+      ]
+    },
+    {
+      "move": "LOGOS: Describe Perec’s content-constraints (42 categories; one theme from each; mathematical variation)",
+      "contribution": "Calvino explains the explicit compositional rules governing Perec’s *Life A User’s Manual*: Perec designs theme-lists grouped into 42 categories and requires each chapter to include (at least) one theme from every category, with the category-themes combined in systematically (mathematically) varied permutations.",
+      "text_reference": "In “Multiplicity,” in the section on Georges Perec’s *La vie mode d’emploi (Life, Directions for Use)*, immediately after Calvino describes the novel’s ‘container’ (the apartment-house/chessboard structure and knight’s-tour movement) and before he comments on the arbitrariness/freedom paradox of constraints (around MULTIPLICITY pp. 121–122 in the provided excerpt).",
+      "full_text_snippet": "So much for the container of things. As for the content, Perec drew up lists of themes, divided into categories, and decided that, even if barely hinted at, one theme from each category ought to appear in each chapter, in such a way as constantly to vary the combinations according to mathematical procedures that I am not able to define, though I have no doubts as to their exactitude. (I used to visit Perec during the nine years in which he worked on the novel, but I know only a few of his secret rules.) These categories number no fewer than forty-two and include literary quotations, geographical locations, historical facts, furniture, objects, styles, colors, foodstuffs, animals, plants, minerals, and who knows what else—and I have no idea how he managed to respect all these rules, which he did even in the shortest and most compressed chapters.",
+      "textual_tools": [
+        "catalog",
+        "exemplum",
+        "scientific_reference"
+      ],
+      "supports_arguments": [
+        "A5",
+        "A1"
+      ]
+    },
+    {
+      "move": "ETHOS: Firsthand witness (Calvino presents himself as a direct observer of Perec’s compositional process while acknowledging limited access to Perec’s “secret rules,” yet affirming trust in their exactitude).",
+      "contribution": "By noting that he personally visited Perec throughout the nine-year composition period but still knew only a few of the hidden constraints, Calvino strengthens his credibility: he is close enough to attest from experience, and his partial ignorance underscores that the system’s rigor is real (and verifiable) rather than a fully disclosed or easily grasped gimmick.",
+      "text_reference": "\"Multiplicity\" (Six Memos for the Next Millennium), in the Perec section, around MULTIPLICITY pp. 121–122 (the paragraph containing: “I used to visit Perec during the nine years…”).",
+      "full_text_snippet": "So much for the container of things. As for the content, Perec drew up lists of themes, divided into categories, and decided that, even if barely hinted at, one theme from each category ought to appear in each chapter, in such a way as constantly to vary the combinations according to mathematical procedures that I am not able to define, though I have no doubts as to their exactitude. (I used to visit Perec during the nine years in which he worked on the novel, but I know only a few of his secret rules.) These categories number no fewer than forty-two and include literary quotations, geographical locations, historical facts, furniture, objects, styles, colors, foodstuffs, animals, plants, minerals, and who knows what else—and I have no idea how he managed to respect all these rules, which he did even in the shortest and most compressed chapters.",
+      "textual_tools": [
+        "anecdote",
+        "confession"
+      ],
+      "supports_arguments": [
+        "A5"
+      ]
+    },
+    {
+      "move": "LOGOS — Paradox claim: arbitrary constraints as a rational strategy to escape arbitrariness; a mechanical/artificial system generates freedom and invention.",
+      "contribution": "Calvino argues (paradoxically but logically) that Perec’s self-imposed, explicitly arbitrary constraints are not a limitation but a method: by building a rigorous, rule-governed machine, Perec converts the arbitrariness of existence into an engine of combinatory possibility, yielding “inexhaustible freedom and wealth of invention.”",
+      "text_reference": "Multiplicity (Calvino), discussion of Georges Perec’s *La vie mode d’emploi* (Life, Directions for Use), immediately after the description of Perec’s 42 thematic categories and rule system (around MULTIPLICITY pp. 122–123 in the provided excerpt).",
+      "full_text_snippet": "In order to escape the arbitrary nature of existence, Perec, like his protagonist, is forced to impose rigorous rules and regulations on himself, even if these rules are in turn arbitrary. But the miracle is that this system of poetics, which might seem artificial and mechanical, produces inexhaustible freedom and wealth of invention. This is because it coincides with something that had been Perec’s passion ever since his first novel (Les choses, 1965): a passion for catalogues, for the enumeration of objects, each defined both in itself and by its belonging to an epoch, a style, a society; a passion extending to menus, concert programs, diet charts, bibliographies real or imaginary.",
+      "textual_tools": [
+        "reversal",
+        "definition",
+        "contrast"
+      ],
+      "supports_arguments": [
+        "A5"
+      ]
+    },
+    {
+      "move": "LOGOS: Characterize Perec’s encyclopedic drive as a “passion for catalogues” (enumeration) and present terminological exactitude as a means of possessing things; emphasize his immunity to vagueness.",
+      "contribution": "Calvino argues logically that Perec’s apparently mechanical, rule-governed novel-making generates richness because it aligns with Perec’s underlying encyclopedic impulse: systematic enumeration and exact naming function as cognitive/possessive tools (a way to grasp and “own” reality), opposed to modern stylistic vagueness.",
+      "text_reference": "MULTIPLICITY, pp. 122–123 (paragraph beginning “In order to escape the arbitrary nature of existence…”)",
+      "full_text_snippet": "In order to escape the arbitrary nature of existence, Perec, like his protagonist, is forced to impose rigorous rules and regulations on himself, even if these rules are in turn arbitrary. But the miracle is that this system of poetics, which might seem artificial and mechanical, produces inexhaustible freedom and wealth of invention. This is because it coincides with something that had been Perec’s passion ever since his first novel (Les choses, 1965): a passion for catalogues, for the enumeration of objects, each defined both in itself and by its belonging to an epoch, a style, a society; a passion extending to menus, concert programs, diet charts, bibliographies real or imaginary. The demon of “collectionism” is always beating its wings over Perec’s pages, and of the many collections conjured up by this book the one that is most personal and “his,” I would say, is a passion for the unique, that is, the collection of objects of which only one specimen exists. Yet a collector he was not, in life, except of words, of the data of knowledge, of things remembered. Terminological exactitude was his way of possessing things. Perec collected and gave a name to whatever comprises the uniqueness of every event, person, or thing. No one was ever more immune than Perec to the worst blight in modern writing— which is vagueness.",
+      "textual_tools": [
+        "catalog",
+        "metaphor",
+        "definition"
+      ],
+      "supports_arguments": [
+        "A5",
+        "A1"
+      ]
+    },
+    {
+      "move": "ETHOS+LOGOS: Institutional exemplum—Oulipo as workshop of potential literature; Perec as most inventive member; Queneau as mentor/founder",
+      "contribution": "Calvino bolsters Perec’s authority and method by situating him within the Oulipo institution (ethos) and by invoking Queneau’s rationale for constraint-based writing as a logic of freedom (logos), explicitly naming Queneau as Perec’s mentor and Oulipo’s founder.",
+      "text_reference": "Multiplicity (Six Memos for the Next Millennium), paragraph beginning “I would like to stress the fact that for Perec…”, pp. 123–124 in the provided excerpt",
+      "full_text_snippet": "I would like to stress the fact that for Perec the construction of a novel according to fixed rules, to constraints, by no means limited his freedom as a storyteller, but stimulated it. It was no coincidence that Perec was the most inventive of the members of Oulipo (Workshop of Potential Literature), founded by his men- tor Raymond Queneau. Many years earlier, when he was quar- reling with the automatic writing of the surrealists, Queneau wrote: Une autre bien fausse idée qui a également cours actuellement, c’est Iéquivalence que Pon établit entre inspiration, exploration du subconscient et libération, entre hasard, automatisme et liberté. Or, cette inspiration qui consiste & obéir aveuglément 4 toute impulsion est en réalité un esclavage. Le classique qui écrit sa tragédie en observant un certain nombre de régles qu'il connait est plus libre que le potte qui écrit ce qui lui passe par la téte et qui est Pesclave dautres regles qu'il ignore.\n\nAnother very wrong idea that is also going the rounds at the moment is the equivalence that has been established between inspiration, exploration of the subconscious, and liberation, between chance, automatism, and freedom. Now this sort of inspiration, which consists in blindly obeying every impulse, is in fact slavery. The classical author who wrote his tragedy observing a certain number of known rules is freex than the poet who writes down whatever comes into his head and is slave to other rules of which he knows nothing.",
+      "textual_tools": [
+        "exemplum",
+        "citation"
+      ],
+      "supports_arguments": [
+        "A5"
+      ]
+    },
+    {
+      "move": "LOGOS: Quote Queneau’s polemic against equating inspiration/automatism with freedom; rules make the classical author freer.",
+      "contribution": "Calvino appeals to Queneau’s argument to rationally rebut the Surrealist idea that automatism equals freedom, asserting instead that known constraints increase creative freedom while blind impulse enslaves the writer to unrecognized rules.",
+      "text_reference": "Multiplicity, paragraph beginning “Many years earlier, when he was quar- reling with the automatic writing of the surrealists, Queneau wrote:” (pp. 123–124 in the provided excerpt).",
+      "full_text_snippet": "Many years earlier, when he was quar- reling with the automatic writing of the surrealists, Queneau wrote:\n\nUne autre bien fausse idée qui a également cours actuellement, c’est Iéquivalence que Pon établit entre inspiration, exploration du subconscient et libération, entre hasard, automatisme et liberté. Or, cette inspiration qui consiste & obéir aveuglément 4 toute impulsion est en réalité un esclavage. Le classique qui écrit sa tragédie en observant un certain nombre de régles qu'il connait est plus libre que le potte qui écrit ce qui lui passe par la téte et qui est Pesclave dautres regles qu'il ignore.\n\nAnother very wrong idea that is also going the rounds at the moment is the equivalence that has been established between inspiration, exploration of the subconscious, and liberation, between chance, automatism, and freedom. Now this sort of inspiration, which consists in blindly obeying every impulse, is in fact slavery. The classical author who wrote his tragedy observing a certain number of known rules is freex than the poet who writes down whatever comes into his head and is slave to other rules of which he knows nothing.",
+      "textual_tools": [
+        "citation",
+        "contrast",
+        "reversal"
+      ],
+      "supports_arguments": [
+        "A5"
+      ]
+    },
+    {
+      "move": "ETHOS: Declare the section an “apologia for the novel as a vast net.”",
+      "contribution": "Calvino explicitly frames the preceding argument as a self-conscious defense (“apologia”) of the novel’s encyclopedic, connective power—positioning himself as a reflective, accountable advocate for this conception of fiction.",
+      "text_reference": "Multiplicity, p. 124 (paragraph beginning “I have come to the end of this apologia for the novel as a vast net.”)",
+      "full_text_snippet": "I have come to the end of this apologia for the novel as a vast net. Someone might object that the more the work tends toward the multiplication of possibilities, the further it departs from that unicum which is the self of the writer, his inner sincerity and the discovery of his own truth. But 1 would answer: Who are we, who is each one of us, if not a combinatoria of experiences, information, books we have read, things imagined? Each life is an encyclopedia, a library, an inventory of objects, a series of styles, and everything can be constantly shuffled and reordered in every way conceivable.",
+      "textual_tools": [
+        "definition"
+      ],
+      "supports_arguments": [
+        "A1",
+        "A3"
+      ]
+    },
+    {
+      "move": "LOGOS: Anticipate objection—multiplying possibilities departs from the unicum of the self and inner sincerity",
+      "contribution": "Calvino explicitly stages the objection that a literature of multiplicity risks distancing a work from the writer’s singular self, sincerity, and truth, then immediately pivots to a rational rebuttal (the self is itself combinatory; multiplicity can expand perspective beyond the ego).",
+      "text_reference": "Final pages of “Multiplicity” (Six Memos for the Next Millennium), paragraph beginning “I have come to the end of this apologia for the novel as a vast net.” (p. 124 in the provided excerpt)",
+      "full_text_snippet": "I have come to the end of this apologia for the novel as a vast net. Someone might object that the more the work tends toward the multiplication of possibilities, the further it departs from that unicum which is the self of the writer, his inner sincerity and the discovery of his own truth. But 1 would answer: Who are we, who is each one of us, if not a combinatoria of experiences, information, books we have read, things imagined? Each life is an encyclopedia, a library, an inventory of objects, a series of styles, and everything can be constantly shuffled and reordered in every way conceivable. But perhaps the answer that stands closest to my heart is something else: Think what it would be to have a work conceived from outside the self, a work that would let us escape the limited perspective of the individual ego, not only to enter into selves like our own but to give speech to that which has no language, to the bird perching on the edge of the gutter, to the tree in spring and the tree in fall, to stone, to cement, to plastic. . . . . Was this not perhaps what Ovid was aiming at, when he wrote about the continuity of forms? And what Lucretius was aiming at when he identified himself with that nature common to each and every thing?",
+      "textual_tools": [
+        "concession"
+      ],
+      "supports_arguments": [
+        "A6"
+      ]
+    },
+    {
+      "move": "LOGOS+PATHOS: Rebuttal—self as combinatoria/encyclopedia constantly shuffled and reordered",
+      "contribution": "Calvino anticipates and rebuts the objection that multiplicity (multiplying possibilities) dilutes the author’s singular self/sincerity. He answers with a logical definition of personhood as an ever-recombinable archive (experiences, information, books, imaginings), and heightens it affectively through the inclusive, existential question “Who are we…?”—turning “multiplicity” from a threat to authenticity into the very basis of identity and creative truth.",
+      "text_reference": "Multiplicity (Six Memos for the Next Millennium), end of lecture; paragraph beginning “I have come to the end of this apologia for the novel as a vast net.” (around p. 124 in the provided text)",
+      "full_text_snippet": "I have come to the end of this apologia for the novel as a vast net. Someone might object that the more the work tends toward the multiplication of possibilities, the further it departs from that unicum which is the self of the writer, his inner sincerity and the discovery of his own truth. But 1 would answer: Who are we, who is each one of us, if not a combinatoria of experiences, information, books we have read, things imagined? Each life is an encyclopedia, a library, an inventory of objects, a series of styles, and everything can be constantly shuffled and reordered in every way conceivable. But perhaps the answer that stands closest to my heart is something else: Think what it would be to have a work conceived from outside the self, a work that would let us escape the limited perspective of the individual ego, not only to enter into selves like our own but to give speech to that which has no language, to the bird perching on the edge of the gutter, to the tree in spring and the tree in fall, to stone, to cement, to plastic. . . . . Was this not perhaps what Ovid was aiming at, when he wrote about the continuity of forms? And what Lucretius was aiming at when he identified himself with that nature common to each and every thing?",
+      "textual_tools": [
+        "definition",
+        "metaphor",
+        "catalog"
+      ],
+      "supports_arguments": [
+        "A6",
+        "A1"
+      ]
+    },
+    {
+      "move": "PATHOS+LOGOS: Second, “closest to my heart” answer—dream of a work conceived outside the self, giving voice to the nonhuman",
+      "contribution": "Calvino counters the objection that multiplicity sacrifices authorial “self” and sincerity by offering an emotionally marked (“closest to my heart”) and conceptually expansive alternative: literature that escapes the ego to speak for what has no language (bird, tree, stone, cement, plastic), grounding the desire in a broader philosophical-poetic tradition (Ovid’s continuity of forms; Lucretius’s identification with nature).",
+      "text_reference": "Multiplicity, near the conclusion (p. 124 in the excerpt)",
+      "full_text_snippet": "I have come to the end of this apologia for the novel as a vast net. Someone might object that the more the work tends toward the multiplication of possibilities, the further it departs from that unicum which is the self of the writer, his inner sincerity and the discovery of his own truth. But 1 would answer: Who are we, who is each one of us, if not a combinatoria of experiences, information, books we have read, things imagined? Each life is an encyclopedia, a library, an inventory of objects, a series of styles, and everything can be constantly shuffled and reordered in every way conceivable. But perhaps the answer that stands closest to my heart is something else: Think what it would be to have a work conceived from outside the self, a work that would let us escape the limited perspective of the individual ego, not only to enter into selves like our own but to give speech to that which has no language, to the bird perching on the edge of the gutter, to the tree in spring and the tree in fall, to stone, to cement, to plastic. . . . . Was this not perhaps what Ovid was aiming at, when he wrote about the continuity of forms? And what Lucretius was aiming at when he identified himself with that nature common to each and every thing?",
+      "textual_tools": [
+        "confession",
+        "catalog",
+        "metaphor"
+      ],
+      "supports_arguments": [
+        "A6",
+        "A3"
+      ]
+    },
+    {
+      "move": "LOGOS+MYTHIC: Close by returning to Ovid and Lucretius as ancestral models for continuity of forms and identification with nature",
+      "contribution": "Calvino closes his argument about the novel as an encyclopedic “vast net” (logos) by shifting to a mythic/ancestral validation: he imagines literature escaping the individual ego to give voice to nonhuman nature, then explicitly frames this aspiration as continuous with Ovid’s metamorphic continuity of forms and Lucretius’s identification with the common nature of all things (mythic classical models).",
+      "text_reference": "Final paragraph of “Multiplicity” (beginning “I have come to the end of this apologia for the novel as a vast net.”; ends with the rhetorical questions about Ovid and Lucretius).",
+      "full_text_snippet": "I have come to the end of this apologia for the novel as a vast net. Someone might object that the more the work tends toward the multiplication of possibilities, the further it departs from that unicum which is the self of the writer, his inner sincerity and the discovery of his own truth. But 1 would answer: Who are we, who is each one of us, if not a combinatoria of experiences, information, books we have read, things imagined? Each life is an encyclopedia, a library, an inventory of objects, a series of styles, and everything can be constantly shuffled and reordered in every way conceivable. But perhaps the answer that stands closest to my heart is something else: Think what it would be to have a work conceived from outside the self, a work that would let us escape the limited perspective of the individual ego, not only to enter into selves like our own but to give speech to that which has no language, to the bird perching on the edge of the gutter, to the tree in spring and the tree in fall, to stone, to cement, to plastic. . . . . Was this not perhaps what Ovid was aiming at, when he wrote about the continuity of forms? And what Lucretius was aiming at when he identified himself with that nature common to each and every thing?",
+      "textual_tools": [
+        "question",
+        "myth/symbol",
+        "philosophical_reference"
+      ],
+      "supports_arguments": [
+        "A6",
+        "A3"
+      ]
+    }
+  ]
+}

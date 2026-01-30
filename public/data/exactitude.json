@@ -1,0 +1,880 @@
+{
+  "memo_title": "EXACTITUDE",
+  "arguments": [
+    {
+      "id": "A1",
+      "claim": "Exactitude is a defining literary value: a clear design, vivid images, and maximally precise language.",
+      "summary": "Calvino opens by specifying what he means by “exactitude”: (1) an articulated plan or structural design for the work; (2) the evocation of clear, incisive, memorable images; and (3) linguistic precision in diction and in expressing subtle thought and imagination. Exactitude is thus not mere correctness but a compositional ideal joining form, vision, and verbal rigor."
+    },
+    {
+      "id": "A2",
+      "claim": "Because modern life is afflicted by a “plague” of generic, automated expression (and hollow imagery), literature’s exactitude functions as a unique antidote that restores form and meaning.",
+      "summary": "Calvino argues that contemporary language is increasingly random, approximate, and depersonalized, flattening experience into anonymous formulas; the same loss of “inner inevitability” infects mass-produced images and even the felt shape of history and personal life (“formless, random, confused”). Against this generalized loss of form, literature—perhaps uniquely—can cultivate “antibodies” by insisting on discriminations, distinctions, and shaped expression that recover cognition and immediacy."
+    },
+    {
+      "id": "A3",
+      "claim": "Poetic “vagueness” is not the opposite of exactitude; the indefinite becomes poetic only through meticulous exact composition.",
+      "summary": "Using Leopardi as an apparent counterexample (the claim that vaguer language is more poetic), Calvino shows that Leopardi’s own method requires scrupulous attention to detail—lighting, partial occlusion, minute circumstances—to produce the desired “vague” sensation. The indefinite is an achieved effect, constructed through precision; the poet of vagueness must be, in practice, a poet of exactitude."
+    },
+    {
+      "id": "A4",
+      "claim": "Exactitude has two irreducible directions in writing—abstract patterning and concrete description—and literature lives by moving between them.",
+      "summary": "Reflecting on his own practice (e.g., Invisible Cities; Palomar), Calvino claims exactitude bifurcates: one drive reduces phenomena to abstract schemes (geometry, combinatorics, demonstrable patterns), while the other strains to render the palpable density of the world in words. Each drive fails in its own way (natural language adds “noise,” yet it also inevitably says less than experience contains), so writing proceeds by alternating between these two kinds of exact knowledge rather than resolving them into one."
+    },
+    {
+      "id": "A5",
+      "claim": "Literary form (limits, measure, structure) is a way to confront the vertigo of the infinite and to carve out islands of order within entropy and chance.",
+      "summary": "Calvino links exactitude to the problem of the infinite: the writer is threatened both by the boundlessness of variants (“everything that can happen”) and by the infinite regress of detail (“the detail of the detail”). Limitation—partitioning, structuring, measuring—becomes the practical condition of writing. On a larger scale, he aligns geometrical composition with the modern scientific sense of order/disorder: though the universe tends toward entropy, a literary work can be a “minimal portion” where being crystallizes into living form and meaning, an enemy of chance even while acknowledging chance’s ultimate dominance."
+    },
+    {
+      "id": "A6",
+      "claim": "Exactitude is an epistemic and ethical discipline: words should approach things with attention and caution, functioning as a bridge from visible traces to what is absent or unsayable.",
+      "summary": "Against views that make the word either absolute substance (pure self-reference) or mere surface-tracking, Calvino proposes a more responsible exactitude: language connects what is seen to what is hidden, desired, or feared, while respecting what things communicate without words. He values writers who treat exactitude as a labor of approximation and inquiry—Ponge’s drafts that force language toward “the language of things,” and Leonardo’s iterative revisions that show both the necessity and the peril (potential infinity) of precise description."
+    }
+  ],
+  "rhetorical_moves": [
+    {
+      "move": "LOGOS: Define exactitude as a three-part literary standard (design, image, diction)",
+      "contribution": "Calvino specifies “exactitude” by breaking it into three concrete criteria—(1) a calculated design for the work, (2) vivid and memorable visual evocation (including the Italian term “icastico”), and (3) maximally precise diction capable of capturing subtle thought and imagination.",
+      "text_reference": "EXACTITUDE – 56",
+      "full_text_snippet": "lated plan for the work in question; ‘ ' (2) an evocation of clear, incisive, memorable visual images; in Italian we have an adjective that doesn’t exist in English, “icastico,” from the Greek elxaotinég; 56 \\- EXACTITUDE (3) a language as precise as possible both in choice of words and in expression of the subtleties of thought and imagination.",
+      "textual_tools": [
+        "definition",
+        "catalog"
+      ],
+      "supports_arguments": [
+        "A1"
+      ]
+    },
+    {
+      "move": "LOGOS+ETHOS: Rhetorical question about defending the “obvious” (pivot from defining exactitude’s components to justifying why they need defense).",
+      "contribution": "By asking why he must defend what seems self-evident, Calvino frames his argument as a reasoned justification (logos) grounded in personal credibility and self-scrutiny—his “hypersensitivity” to linguistic carelessness and his own discomfort with imprecision (ethos).",
+      "text_reference": "EXACTITUDE, immediately after the three-part definition of exactitude (p. 56 in the provided excerpt).",
+      "full_text_snippet": "Why do 1 feel the need to defend values that many people might take to be perfectly obvious? I think that my first impulse arises from a hypersensitivity or allergy. It seems to me that language is always used in a random, approximate, careless manner, and this distresses me unbearably. Please don’t think that my reaction is the result of intolerance toward my neighbor: the worst discomfort of all comes from hearing myself speak. That’s why I try to talk as little as possible. If I prefer writing, it is because I can revise each sentence until I reach the point where—if not exactly satisfied with my words—I am able at least to eliminate those reasons for dissatisfaction that I can put a finger on.",
+      "textual_tools": [
+        "question"
+      ],
+      "supports_arguments": [
+        "A1",
+        "A2"
+      ]
+    },
+    {
+      "move": "PATHOS+ETHOS: Confession of an “allergy” to approximation (including self-implication)",
+      "contribution": "Calvino establishes credibility and emotional urgency by admitting a personal hypersensitivity (“allergy”) to careless, approximate language, explicitly refusing moral superiority (“don’t think… intolerance”) and then implicating himself as the chief offender (“worst discomfort… hearing myself speak”), which justifies his preference for writing and revision as a disciplined remedy.",
+      "text_reference": "“EXACTITUDE,” pp. 56–57 (paragraph beginning “Why do I feel the need to defend values…”).",
+      "full_text_snippet": "Why do 1 feel the need to defend values that many people might take to be perfectly obvious? I think that my first impulse arises from a hypersensitivity or allergy. It seems to me that language is always used in a random, approximate, careless manner, and this distresses me unbearably. Please don’t think that my reaction is the result of intolerance toward my neighbor: the worst discomfort of all comes from hearing myself speak. That’s why I try to talk as little as possible. If I prefer writing, it is because I can revise each sentence until I reach the point where—if not exactly satisfied with my words—I am able at least to eliminate those reasons for dissatisfaction that I can put a finger on. Literature—and I mean the literature that matches up to these requirements—is the Promised Land in which language becomes what it really ought to be.",
+      "textual_tools": [
+        "confession",
+        "contrast",
+        "anecdote"
+      ],
+      "supports_arguments": [
+        "A1",
+        "A2",
+        "A6"
+      ]
+    },
+    {
+      "move": "PATHOS + MYTHIC ETHOS: Literature as “Promised Land” for language",
+      "contribution": "Immediately after describing his self-critical habit of revising sentences to eliminate what he can \"put a finger on,\" Calvino heightens the emotional stakes (distress, \"unbearably,\" self-discomfort) and sacralizes the ideal of exact language via a biblical/mythic metaphor, naming qualifying literature the “Promised Land” where language finally fulfills its true vocation (“becomes what it really ought to be”).",
+      "text_reference": "EXACTITUDE, p. 56 (end of the paragraph beginning “Why do 1 feel the need to defend values…”)",
+      "full_text_snippet": "Why do 1 feel the need to defend values that many people might take to be perfectly obvious? I think that my first impulse arises from a hypersensitivity or allergy. It seems to me that language is always used in a random, approximate, careless manner, and this distresses me unbearably. Please don’t think that my reaction is the result of intolerance toward my neighbor: the worst discomfort of all comes from hearing myself speak. That’s why I try to talk as little as possible. If I prefer writing, it is because I can revise each sentence until I reach the point where—if not exactly satisfied with my words—I am able at least to eliminate those reasons for dissatisfaction that I can put a finger on. Literature—and I mean the literature that matches up to these requirements—is the Promised Land in which language becomes what it really ought to be.",
+      "textual_tools": [
+        "metaphor",
+        "myth/symbol"
+      ],
+      "supports_arguments": [
+        "A2",
+        "A6"
+      ]
+    },
+    {
+      "move": "PATHOS + LOGOS: Diagnose modernity as a “plague/pestilence” of language (automatism, generic formulas) that destroys cognition, immediacy, and expressive “spark,” and argue that literature can function as the immune response (“antibodies”).",
+      "contribution": "Calvino fuses affective alarm (pathos: “pestilence,” “plague,” “distresses me unbearably,” “blunt the edge,” “extinguishing the spark”) with analytic diagnosis (logos: identifying mechanisms—automatism, generic/anonymous/abstract formulas, dilution of meaning—and proposing a remedy: literature as the maker of “antibodies”).",
+      "text_reference": "Calvino, “Exactitude,” in Six Memos for the Next Millennium (excerpt labeled EXACTITUDE), around pp. 56–57 in the provided text.",
+      "full_text_snippet": "It sometimes seems to me that a pestilence has struck the human race in its most distinctive faculty—that is, the use of words. It is a plague afflicting language, revealing itself as a loss of cognition and immediacy, an automatism that tends to level out all expression into the most generic, anonymous, and abstract formulas, to dilute meanings, to blunt the edge of expressiveness, extinguishing the spark that shoots out from the collision of words and new circumstances. At this point, I don’t wish to dwell on the possible sources of this epidemic, whether they are to be sought in politics, ideology, bureaucratic uniformity, the monotony of the mass media, or the way the schools dispense the culture of the mediocre. What interests me are the possibilities of health. Literature, and perhaps literature alone, can create the antibodies to fight this plague in language.",
+      "textual_tools": [
+        "metaphor",
+        "catalog",
+        "contrast"
+      ],
+      "supports_arguments": [
+        "A2"
+      ]
+    },
+    {
+      "move": "LOGOS: Concession—refuse causal speculation; focus on “possibilities of health”",
+      "contribution": "Calvino acknowledges that the “epidemic” in language likely has multiple identifiable sources, but explicitly declines to pursue causal attribution; he redirects the argument toward remedies—“possibilities of health”—and positions literature as the antidotal practice that can generate “antibodies” against the plague.",
+      "text_reference": "EXACTITUDE, pp. 56–57 (paragraph beginning “It sometimes seems to me that a pestilence has struck the human race…”)",
+      "full_text_snippet": "It sometimes seems to me that a pestilence has struck the human race in its most distinctive faculty—that is, the use of words. It is a plague afflicting language, revealing itself as a loss of cognition and immediacy, an automatism that tends to level out all expression into the most generic, anonymous, and abstract formulas, to dilute meanings, to blunt the edge of expressiveness, extinguishing the spark that shoots out from the collision of words and new circumstances. At this point, I don’t wish to dwell on the possible sources of this epidemic, whether they are to be sought in politics, ideology, bureaucratic uniformity, the monotony of the mass media, or the way the schools dispense the culture of the mediocre. What interests me are the possibilities of health. Literature, and perhaps literature alone, can create the antibodies to fight this plague in language.",
+      "textual_tools": [
+        "concession",
+        "catalog"
+      ],
+      "supports_arguments": [
+        "A2"
+      ]
+    },
+    {
+      "move": "LOGOS+PATHOS: frames a “plague” afflicting language (emotive crisis metaphor) and concludes—by a reasoned, prescriptive claim—that literature (perhaps uniquely) can generate “antibodies” against it.",
+      "contribution": "Escalates the stakes from personal “allergy” to a civilizational epidemic (pathos), then offers a targeted remedy with near-exclusive efficacy (logos): literature as the principal/possibly sole mechanism capable of restoring precision, cognition, and expressiveness in language.",
+      "text_reference": "EXACTITUDE, pp. 56–57 (plague/antibodies passage; concludes with “Literature, and perhaps literature alone…”)",
+      "full_text_snippet": "Literature—and I mean the literature that matches up to these requirements—is the Promised Land in which language becomes what it really ought to be. It sometimes seems to me that a pestilence has struck the human race in its most distinctive faculty—that is, the use of words. It is a plague afflicting language, revealing itself as a loss of cognition and immediacy, an automatism that tends to level out all expression into the most generic, anonymous, and abstract formulas, to dilute meanings, to blunt the edge of expressiveness, extinguishing the spark that shoots out from the collision of words and new circumstances. At this point, I don’t wish to dwell on the possible sources of this epidemic, whether they are to be sought in politics, ideology, bureaucratic uniformity, the monotony of the mass media, or the way the schools dispense the culture of the mediocre. What interests me are the possibilities of health. Literature, and perhaps literature alone, can create the antibodies to fight this plague in language.",
+      "textual_tools": [
+        "metaphor",
+        "contrast"
+      ],
+      "supports_arguments": [
+        "A2"
+      ]
+    },
+    {
+      "move": "PATHOS+LOGOS: Extends the “plague” beyond language to visual culture via a vivid, emotionally charged image (“unending rainfall”) plus causal/logical claims (media’s mirror-play multiplies images; images lack “inner inevitability”; they fade like dreams, producing alienation/discomfort).",
+      "contribution": "Broadens his diagnosis from linguistic imprecision to a larger cultural and epistemic condition: the same formlessness and loss of necessity afflicts the image-world, leaving viewers not enriched but estranged—thereby strengthening his argument for literature’s corrective power.",
+      "text_reference": "EXACTITUDE (Lecture 3), p. 57 — paragraph beginning “I would like to add that it is not just language…”",
+      "full_text_snippet": "I would like to add that it is not just language that seems to have been struck by this pestilence. Consider visual images, for example. We live in an unending rainfall of images. The most powerful media transform the world into images and multiply it by means of the phantasmagoric play of mirrors. These are images stripped of the inner inevitability that ought to mark every image as form and as meaning, as a claim on the attention and as a source of possible meanings. Much of this cloud of visual images fades at once, like the dreams that leave no trace in the memory, but what does not fade is a fecling of alienation and discomfort. But maybe this lack of substance is not to be found in images or in language alone, but in the world itself.",
+      "textual_tools": [
+        "metaphor",
+        "contrast",
+        "catalog"
+      ],
+      "supports_arguments": [
+        "A2"
+      ]
+    },
+    {
+      "move": "LOGOS+PATHOS: Escalation—formlessness infects the world, history, and lives",
+      "contribution": "Calvino escalates the “plague” from language to visual culture and then to reality itself (world, lives, national histories), using the fear/discomfort of formlessness (pathos) alongside a causal diagnosis of cultural-historical randomness (logos), culminating in his personal opposition via his “only weapon”: an idea of literature.",
+      "text_reference": "EXACTITUDE, around p. 57 (paragraph beginning “I would like to add that it is not just language…” and ending “— an idea of literature.”)",
+      "full_text_snippet": "I would like to add that it is not just language that seems to have been struck by this pestilence. Consider visual images, for example. We live in an unending rainfall of images. The most powerful media transform the world into images and multiply it by means of the phantasmagoric play of mirrors. These are images stripped of the inner inevitability that ought to mark every image as form and as meaning, as a claim on the attention and as a source of possible meanings. Much of this cloud of visual images fades at once, like the dreams that leave no trace in the memory, but what does not fade is a fecling of alienation and discomfort. But maybe this lack of substance is not to be found in images or in language alone, but in the world itself. This plague strikes also at the lives of people and the history of nations. It makes all histories formless, random, confused, with neither beginning nor end. My discomfort arises from the loss of form that I notice in life, which I try to oppose with the only weapon I can think of— an idea of literature.",
+      "textual_tools": [
+        "metaphor",
+        "contrast"
+      ],
+      "supports_arguments": [
+        "A2",
+        "A5"
+      ]
+    },
+    {
+      "move": "LOGOS: Define by negatives + open the possibility of the contrary thesis",
+      "contribution": "Calvino justifies framing his literary values in negative terms (as a reaction against a pervasive ‘loss of form’) while conceding that an opposite position might be defended; he then immediately supplies a concrete counter-claim via Leopardi that poetic language gains power from vagueness.",
+      "text_reference": "EXACTITUDE - 57",
+      "full_text_snippet": "My discomfort arises from the loss of form that I notice in life, which I try to oppose with the only weapon I can think of— an idea of literature. Therefore I can even use negative terms to define the values I am setting out to defend. It remains to be seen whether by using equally convincing arguments one cannot defend the contrary thesis. For example, Giacomo Leopardi maintained that the more vague and imprecise language is, the more poetic it becomes. 1 might mention in passing that as far as I know Italian is the only language in which the word vago (vague) also means “lovely, attractive” Starting out from the original meaning of “wandering,” the word vago still carries an idea of movement and mutability, which in Italian is associated both with uncertainty and indefiniteness and with gracefulness and pleasure.",
+      "textual_tools": [
+        "concession",
+        "contrast"
+      ],
+      "supports_arguments": [
+        "A3"
+      ]
+    },
+    {
+      "move": "LOGOS+ETHOS: Linguistic micro-lesson—Italian “vago” also means lovely; etymology as argument",
+      "contribution": "Calvino bolsters his credibility (ethos) as a careful, multilingual reader and makes a logical case (logos) by pointing to a specific lexical fact—Italian’s “vago” meaning both “vague” and “lovely”—then grounding that semantic doubleness in an etymology (“wandering”), arguing that indefiniteness can be intrinsically linked to grace/pleasure.",
+      "text_reference": "EXACTITUDE (around pp. 57–58): the Leopardi counter-argument passage beginning “For example, Giacomo Leopardi maintained…” and including “Italian is the only language in which the word vago (vague) also means ‘lovely, attractive’… Starting out from the original meaning of ‘wandering,’…”",
+      "full_text_snippet": "Therefore I can even use negative terms to define the values I am setting out to defend. It remains to be seen whether by using equally convincing arguments one cannot defend the contrary thesis. For example, Giacomo Leopardi maintained that the more vague and imprecise language is, the more poetic it becomes. 1 might mention in passing that as far as I know Italian is the only language in which the word vago (vague) also means “lovely, attractive” Starting out from the original meaning of “wandering,” the word vago still carries an idea of movement and mutability, which in Italian is associated both with uncertainty and indefiniteness and with gracefulness and pleasure. To put my cult of exactitude to the proof, I will look back at those pages of the Zibaldone where Leopardi praises il vago. He says: “Le parole lontano, antico e simili sono poeticissime e piacevoli, perché destano idee vaste, e indefinite ... (25 Settembre 1821)” (The words lontano, antico [faraway, ancient], and similar words are highly poetic and pleasurable because they evoke vast, indefinite ideas). “Le parole notte, notturno ec., le descrizioni della notte ec., sono poeticissime, perche la notte confondendo gli oggetti, Panimo non ne concepisce che un’immagine vaga, indistinta, incompleta, si di essa che quanto ella contiene. Cosi oscuritd, profondo ec. ec. (28 Settembre 1821)” (The words notte, notturno [night, nocturnal], etc., descriptions of the night, etc., are highly poetic because, as night makes objects blurred, the mind receives only a vague, indistinct, incomplete image, both of night itself and of what it contains. Thus also with oscurita [darkness], profondo [deep]).",
+      "textual_tools": [
+        "definition",
+        "analogy"
+      ],
+      "supports_arguments": [
+        "A3"
+      ]
+    },
+    {
+      "move": "ETHOS+LOGOS: Announce a self-test—prove his “cult of exactitude” by rereading Leopardi closely (returning to the Zibaldone pages praising il vago).",
+      "contribution": "Calvino explicitly frames his return to Leopardi’s Zibaldone as a test of his own position, combining personal credibility (ethos: putting his ‘cult’ on trial) with reasoning from textual evidence (logos: close rereading and quotation).",
+      "text_reference": "EXACTITUDE, pp. 57–58 (paragraph beginning “It remains to be seen…” and containing “To put my cult of exactitude to the proof…”).",
+      "full_text_snippet": "It remains to be seen whether by using equally convincing arguments one cannot defend the contrary thesis. For example, Giacomo Leopardi maintained that the more vague and imprecise language is, the more poetic it becomes. 1 might mention in passing that as far as I know Italian is the only language in which the word vago (vague) also means “lovely, attractive” Starting out from the original meaning of “wandering,” the word vago still carries an idea of movement and mutability, which in Italian is associated both with uncertainty and indefiniteness and with gracefulness and pleasure. To put my cult of exactitude to the proof, I will look back at those pages of the Zibaldone where Leopardi praises il vago. He says: “Le parole lontano, antico e simili sono poeticissime e piacevoli, perché destano idee vaste, e indefinite ... (25 Settembre 58 \\- EXACTITUDE 1821)” (The words lontano, antico [faraway, ancient], and similar words are highly poetic and pleasurable because they evoke vast, indefinite ideas). “Le parole notte, notturno ec., le descrizioni della notte ec., sono poeticissime, perche la notte confondendo gli oggetti, Panimo non ne concepisce che un’immagine vaga, indistinta, incompleta, si di essa che quanto ella contiene. Cosi oscuritd, profondo ec. ec. (28 Settembre 1821)” (The words notte, notturno [night, nocturnal], etc., descriptions of the night, etc., are highly poetic because, as night makes objects blurred, the mind receives only a vague, indistinct, incomplete image, both of night itself and of what it contains. Thus also with oscurita [darkness], profondo [deep]).",
+      "textual_tools": [
+        "exemplum",
+        "confession"
+      ],
+      "supports_arguments": [
+        "A3"
+      ]
+    },
+    {
+      "move": "LOGOS: Strategic citation of Leopardi on “lontano/antico” and “notte” (Zibaldone entries) to argue that vagueness depends on exact, deliberate compositional choices; then confirms the claim by appealing to Leopardi’s poems as factual exemplification.",
+      "contribution": "Bolsters Calvino’s argument for exactitude by using Leopardi’s own theoretical remarks (Zibaldone) and poetic practice as authoritative evidence: “faraway/ancient” evoke vast indefinite ideas; “night” blurs objects so the mind forms a vague, incomplete image—showing that poetic ‘vagueness’ is produced through precise technique.",
+      "text_reference": "EXACTITUDE, around pp. 57–58 in the provided excerpt: paragraph beginning “For example, Giacomo Leopardi maintained…” and containing the Zibaldone quotations dated “25 Settembre 1821” and “28 Settembre 1821,” followed by “Leopardi’s reasoning is perfectly exemplified by his poems…”.",
+      "full_text_snippet": "For example, Giacomo Leopardi maintained that the more vague and imprecise language is, the more poetic it becomes. 1 might mention in passing that as far as I know Italian is the only language in which the word vago (vague) also means “lovely, attractive” Starting out from the original meaning of “wandering,” the word vago still carries an idea of movement and mutability, which in Italian is associated both with uncertainty and indefiniteness and with gracefulness and pleasure. To put my cult of exactitude to the proof, I will look back at those pages of the Zibaldone where Leopardi praises il vago. He says: “Le parole lontano, antico e simili sono poeticissime e piacevoli, perché destano idee vaste, e indefinite ... (25 Settembre 58 \\- EXACTITUDE 1821)” (The words lontano, antico \\[faraway, ancient\\], and similar words are highly poetic and pleasurable because they evoke vast, indefinite ideas). “Le parole notte, notturno ec., le descrizioni della notte ec., sono poeticissime, perche la notte confondendo gli oggetti, Panimo non ne concepisce che un’immagine vaga, indistinta, incompleta, si di essa che quanto ella contiene. Cosi oscuritd, profondo ec. ec. (28 Settembre 1821)” (The words notte, notturno \\[night, nocturnal\\], etc., descriptions of the night, etc., are highly poetic because, as night makes objects blurred, the mind receives only a vague, indistinct, incomplete image, both of night itself and of what it contains. Thus also with oscurita \\[darkness\\], profondo \\[deep\\]). Leopardi’s reasoning is perfectly exemplified by his poems, which lend it the authority of what is proven by facts.",
+      "textual_tools": [
+        "citation",
+        "definition"
+      ],
+      "supports_arguments": [
+        "A3"
+      ]
+    },
+    {
+      "move": "ETHOS: Appeal to “authority of facts” (Leopardi’s poems as proof)",
+      "contribution": "Calvino asserts that Leopardi’s poetic practice functions as factual evidence (“proven by facts”) that confirms Leopardi’s theoretical claims, thereby granting Leopardi evidentiary authority beyond mere opinion.",
+      "text_reference": "EXACTITUDE, paragraph beginning “To put my cult of exactitude to the proof…”; immediately after the Zibaldone quotations dated 25 and 28 Settembre 1821 (around pp. 57–58 in the provided excerpt).",
+      "full_text_snippet": "To put my cult of exactitude to the proof, I will look back at those pages of the Zibaldone where Leopardi praises il vago. He says: “Le parole lontano, antico e simili sono poeticissime e piacevoli, perché destano idee vaste, e indefinite ... (25 Settembre 1821)” (The words lontano, antico [faraway, ancient], and similar words are highly poetic and pleasurable because they evoke vast, indefinite ideas). “Le parole notte, notturno ec., le descrizioni della notte ec., sono poeticissime, perche la notte confondendo gli oggetti, Panimo non ne concepisce che un’immagine vaga, indistinta, incompleta, si di essa che quanto ella contiene. Cosi oscuritd, profondo ec. ec. (28 Settembre 1821)” (The words notte, notturno [night, nocturnal], etc., descriptions of the night, etc., are highly poetic because, as night makes objects blurred, the mind receives only a vague, indistinct, incomplete image, both of night itself and of what it contains. Thus also with oscurita [darkness], profondo [deep]). Leopardi’s reasoning is perfectly exemplified by his poems, which lend it the authority of what is proven by facts.",
+      "textual_tools": [
+        "exemplum"
+      ],
+      "supports_arguments": [
+        "A3"
+      ]
+    },
+    {
+      "move": "LOGOS: Overwhelming catalog of “propitious” indefinite situations (light, shadows, partial views)",
+      "contribution": "Calvino reproduces Leopardi’s unusually long Zibaldone entry as evidentiary support: the sheer accumulation of cases (hidden sources, partial illumination, reflections, obstructions, mixed light/shadow, colored glass, minimal circumstances) logically demonstrates that achieving the poetic “vague/indefinite” depends on painstakingly specified visual conditions—i.e., exactitude.",
+      "text_reference": "EXACTITUDE (around pp. 58–59), paragraph beginning “Leafing again through the Zibaldone…” where Calvino quotes the long Zibaldone list of situations “propitious to the ‘indefinite’ state of mind.”",
+      "full_text_snippet": "Leafing again through the Zibaldone in search of other examples of this passion of his, I come across one entry longer than usual, a list of situations propitious to the “indefinite” state of mind: la luce del sole o della luna, veduta in luogo dov’essi non si vedano e non si scopra la sorgente della luce; un luogo solamente in parte illuminato da essa luce; il riflesso di detta luce, e i vari effetti materiali che ne derivano; il penetrare di detta luce in luoghi dov'ella divenga incerta e impedita, e non bene si distingua, come attraverso un canneto, in una selva, per li balconi socchiusi ec. ec.; la detta luce veduta in luogo, oggetto ec. dov’ella non entri e non percota dirittamente, ma vi sia ribattuta e diffusa da qualche altro luogo od oggetto ec. dov'ella venga a battere; in un andito veduto al di dentro o al di fuori, e in una loggia parimente ec. quei luoghi dove la luce si confonde ec. ec. colle ombre, come sotto un portico, in una loggia elevata e pensile, fra le rupi e i burroni, in una valle, sui colli veduti dalla parte del’ombra, in modo che ne sieno indorate le cime; il riflesso che produce, per esempio, un vetro colorato su quegli oggetti su cui si riflettono i raggi che passano per detto vetro; tutti quegli oggetti insomma che per diverse materiali e menome circostanze giungono alla nostra vista, udito ec. in modo incerto, mal distinto, imperfetto, incompleto, o fuor dell’ordinario ec. the light of the sun or the moon, seen in a place from which they are invisible and one cannot discern the source of the light; a place only partly illuminated by such light; the reflection of such light, and the various material effects derived from it; the penetration of such light into places where it becomes uncertain and obstructed, and is not easily made out, as through a cane brake, in a wood, through half-closed shutters, etc., etc.; the same light in a place, object, etc., where it does not enter and strike directly, reflected and diffused by some other place or object, etc., where it does strike; in a passageway seen from inside or outside, and similarly in a loggia, etc., places where the light mingles, etc., etc., with the shadows, as under a portico, in a high, overhanging loggia, among rocks and gullies, in a valley, on hills seen from the shady side so that their crests are gilded; the reflection produced, for example, by a colored pane of glass on those objects on which the rays passing through that glass are reflected; all those objects, in a word, that by means of various materials and minimal circumstances come to our sight, hearing, etc., in a way that is uncertain, indistinct, imperfect, incomplete, or out of the ordinary.",
+      "textual_tools": [
+        "citation",
+        "catalog"
+      ],
+      "supports_arguments": [
+        "A3"
+      ]
+    },
+    {
+      "move": "LOGOS+REVERSAL: Conclude that savoring the vague requires “highly exact and meticulous attention.”",
+      "contribution": "Immediately after quoting Leopardi’s long catalog of propitious “indefinite” situations, Calvino reverses the apparent opposition (vagueness vs. exactitude) by reasoning that Leopardi’s own method for achieving vagueness depends on painstaking compositional precision—turning Leopardi from “ideal opponent” into “decisive witness” for exactitude.",
+      "text_reference": "“EXACTITUDE” lecture, immediately after the long Zibaldone catalog; around pp. 59–60 (passage beginning “So this is what Leopardi asks of us…”).",
+      "full_text_snippet": "So this is what Leopardi asks of us, that we may savor the beauty of the vague and indefinite! What he requires is a highly exact and meticulous attention to the composition of each image, to the minute definition of details, to the choice of objects, to the lighting and the atmosphere, all in order to attain the desired degree of vagueness. Therefore Leopardi, whom I had chosen as the ideal opponent of my argument in favor of exactitude, turns out to be a decisive witness in its favor . . . .. The poet of vagueness can only be the poet of exactitude, who is able to grasp the subtlest sensations with eyes and ears and quick, unerring hands.",
+      "textual_tools": [
+        "reversal",
+        "contrast",
+        "definition"
+      ],
+      "supports_arguments": [
+        "A3"
+      ]
+    },
+    {
+      "move": "LOGOS: Paradox formulation—“The poet of vagueness can only be the poet of exactitude.”",
+      "contribution": "Calvino converts Leopardi (the supposed champion of vagueness) into evidence for exactitude by arguing that achieving the ‘vague’ effect requires meticulous precision of image-making; the paradox clinches the logical reversal: only an exact poet can render the subtlest, most indefinite sensations.",
+      "text_reference": "EXACTITUDE, around pp. 59–60 (immediately after the long Zibaldone list of ‘situations propitious to the indefinite’).",
+      "full_text_snippet": "So this is what Leopardi asks of us, that we may savor the beauty of the vague and indefinite! What he requires is a highly 60 \\- EXACTITUDE exact and meticulous attention to the composition of each image, to the minute definition of details, to the choice of objects, to the lighting and the atmosphere, all in order to attain the desired degree of vagueness. Therefore Leopardi, whom I had chosen as the ideal opponent of my argument in favor of exactitude, turns out to be a decisive witness in its favor . . . .. The poet of vagueness can only be the poet of exactitude, who is able to grasp the subtlest sensations with eyes and ears and quick, unerring hands.",
+      "textual_tools": [
+        "reversal",
+        "contrast"
+      ],
+      "supports_arguments": [
+        "A3",
+        "A6"
+      ]
+    },
+    {
+      "move": "LOGOS: Shift from “indefinite” to “multiple/teeming/particles”",
+      "contribution": "Connects vagueness to a compositional logic of multiplicity—preparing A4’s two directions (pattern vs dense surface).",
+      "text_reference": "He urges reading Leopardi’s note to the end, where the indefinite becomes observation of the multiple and countless particles (stars, crowds, ants, sea, mingled sounds).",
+      "full_text_snippet": "He urges reading Leopardi’s note to the end, where the indefinite becomes observation of the multiple and countless particles (stars, crowds, ants, sea, mingled sounds).",
+      "textual_tools": [
+        "citation",
+        "catalog",
+        "analogy"
+      ],
+      "supports_arguments": [
+        "A3",
+        "A4"
+      ]
+    },
+    {
+      "move": "PATHOS+LOGOS: Close reading of “L’infinito” as pleasure/fear at the edge of the infinite",
+      "contribution": "Links exactitude to the problem of infinity/vertigo (A5) while preserving the sensory mechanism (hedge blocks view → imagination).",
+      "text_reference": "He identifies “one nerve center” of Leopardi’s poetics in “L’infinito”: hedged view, imagined infinite space, simultaneous pleasure and fear; notes how word-music communicates gentleness even when expressing anguish, citing the “sweet foundering” line.",
+      "full_text_snippet": "He identifies “one nerve center” of Leopardi’s poetics in “L’infinito”: hedged view, imagined infinite space, simultaneous pleasure and fear; notes how word-music communicates gentleness even when expressing anguish, citing the “sweet foundering” line.",
+      "textual_tools": [
+        "exemplum",
+        "contrast",
+        "metaphor"
+      ],
+      "supports_arguments": [
+        "A5",
+        "A3"
+      ]
+    },
+    {
+      "move": "LOGOS+PHILOSOPHICAL ETHOS: Place Leopardi’s problem in the history of philosophy and mathematical abstraction",
+      "contribution": "Upgrades the discussion from taste to epistemology: exactitude/vagueness correspond to abstract infinity vs empirical sensation.",
+      "text_reference": "He says the issue is speculative/metaphysical (Parmenides → Descartes → Kant): relation between infinity as absolute space/time and empirical knowledge; notes Leopardi begins with rigorous mathematical abstraction then compares it to sensory flux.",
+      "full_text_snippet": "He says the issue is speculative/metaphysical (Parmenides → Descartes → Kant): relation between infinity as absolute space/time and empirical knowledge; notes Leopardi begins with rigorous mathematical abstraction then compares it to sensory flux.",
+      "textual_tools": [
+        "philosophical_reference",
+        "contrast",
+        "analogy"
+      ],
+      "supports_arguments": [
+        "A4",
+        "A5"
+      ]
+    },
+    {
+      "move": "LOGOS: Citation of Musil’s Ulrich—precision and indefiniteness as a “paradoxical combination”",
+      "contribution": "Supplies a modernist corroboration that exactitude can coexist with (and even generate) indeterminacy in life/character.",
+      "text_reference": "He quotes Der Mann ohne Eigenschaften: isolating exactitude as habit/life-attitude yields a person combining incorruptible cold-blooded precision with everything else indefinite.",
+      "full_text_snippet": "He quotes Der Mann ohne Eigenschaften: isolating exactitude as habit/life-attitude yields a person combining incorruptible cold-blooded precision with everything else indefinite.",
+      "textual_tools": [
+        "citation",
+        "contrast"
+      ],
+      "supports_arguments": [
+        "A3",
+        "A4",
+        "A6"
+      ]
+    },
+    {
+      "move": "LOGOS+ANALOGY: Musil’s methodological hint—particular solutions accumulating toward a general solution",
+      "contribution": "Translates exactitude into an epistemic practice: proceed by local, exact acts rather than totalizing systems.",
+      "text_reference": "He cites Musil’s point (chap. 83) that math problems lack a general solution, but particular solutions together can lead to one—suggesting application to human life.",
+      "full_text_snippet": "He cites Musil’s point (chap. 83) that math problems lack a general solution, but particular solutions together can lead to one—suggesting application to human life.",
+      "textual_tools": [
+        "analogy",
+        "philosophical_reference"
+      ],
+      "supports_arguments": [
+        "A6"
+      ]
+    },
+    {
+      "move": "LOGOS+ETHOS: Barthes’s “Mathesis singularis”—a science for the unique",
+      "contribution": "Supports A6 by imagining exactitude as rigor applied to the unrepeatable, not just to the generalizable.",
+      "text_reference": "He quotes Barthes (Camera Lucida) asking for a new science for every object: a mathesis singularis rather than universalis.",
+      "full_text_snippet": "He quotes Barthes (Camera Lucida) asking for a new science for every object: a mathesis singularis rather than universalis.",
+      "textual_tools": [
+        "citation",
+        "philosophical_reference"
+      ],
+      "supports_arguments": [
+        "A6"
+      ]
+    },
+    {
+      "move": "PATHOS+LOGOS: Valéry’s Monsieur Teste—geometry of pain as exactitude under suffering",
+      "contribution": "Demonstrates exactitude as ethical/mental discipline confronting pain; joins abstract rigor to visceral experience.",
+      "text_reference": "He presents Monsieur Teste facing physical suffering by abstract geometry; quotes the passage mapping pain into zones/rings/poles/plumes and shrinking the “terrible object” through mental fixation.",
+      "full_text_snippet": "He presents Monsieur Teste facing physical suffering by abstract geometry; quotes the passage mapping pain into zones/rings/poles/plumes and shrinking the “terrible object” through mental fixation.",
+      "textual_tools": [
+        "citation",
+        "exemplum",
+        "metaphor"
+      ],
+      "supports_arguments": [
+        "A1",
+        "A6"
+      ]
+    },
+    {
+      "move": "ETHOS+LOGOS: Valéry as the century’s key theorist of poetry as “straining toward exactitude” (genealogy)",
+      "contribution": "Establishes a critical lineage (Mallarmé → Baudelaire → Poe) that legitimizes exactitude as a modern poetic program.",
+      "text_reference": "He names Valéry as best definitional voice for poetry’s drive toward exactitude, locating the poetics through Mallarmé, Baudelaire, and Poe.",
+      "full_text_snippet": "He names Valéry as best definitional voice for poetry’s drive toward exactitude, locating the poetics through Mallarmé, Baudelaire, and Poe.",
+      "textual_tools": [
+        "exemplum",
+        "philosophical_reference"
+      ],
+      "supports_arguments": [
+        "A1"
+      ]
+    },
+    {
+      "move": "LOGOS: Valéry’s description of Poe as fusion of logic/imagination, mysticism/calculation",
+      "contribution": "Models A4’s dual-direction writing (analysis + image) as a productive alloy rather than a contradiction.",
+      "text_reference": "He quotes Valéry’s “Situation de Baudelaire” on Poe: lucidity, analysis, new combinations of logic with imagination, mysticism with calculation, “literary engineer.”",
+      "full_text_snippet": "He quotes Valéry’s “Situation de Baudelaire” on Poe: lucidity, analysis, new combinations of logic with imagination, mysticism with calculation, “literary engineer.”",
+      "textual_tools": [
+        "citation",
+        "contrast"
+      ],
+      "supports_arguments": [
+        "A1",
+        "A4"
+      ]
+    },
+    {
+      "move": "LOGOS+MYTHIC FRAME: Valéry on Eureka—cosmogony as literary genre + refutation of “universe” while preserving mythic force",
+      "contribution": "Shows how formal exactitude engages the infinite through genre and symbol, not by naïve total explanation (A5).",
+      "text_reference": "He summarizes Valéry’s essay on Poe’s Eureka: treats cosmogony as literature, refutes “universe” as concept, yet reaffirms the mythic force carried by images of universe; notes attraction/repulsion toward infinity.",
+      "full_text_snippet": "He summarizes Valéry’s essay on Poe’s Eureka: treats cosmogony as literature, refutes “universe” as concept, yet reaffirms the mythic force carried by images of universe; notes attraction/repulsion toward infinity.",
+      "textual_tools": [
+        "exemplum",
+        "myth/symbol",
+        "contrast"
+      ],
+      "supports_arguments": [
+        "A5",
+        "A1"
+      ]
+    },
+    {
+      "move": "PATHOS+EXEMPLUM: Leopardi’s apocryphal cosmic endings—silence, disappearance; terror at existence",
+      "contribution": "Intensifies A5: form confronts the vertigo not just of void but of existence itself.",
+      "text_reference": "He cites Leopardi’s apocryphal prose (Strato fragment; Talmudic rooster song) where the globe empties/disperses, the universe extinguishes into “naked silence,” concluding the terrifying inconceivable is not the infinite void but existence.",
+      "full_text_snippet": "He cites Leopardi’s apocryphal prose (Strato fragment; Talmudic rooster song) where the globe empties/disperses, the universe extinguishes into “naked silence,” concluding the terrifying inconceivable is not the infinite void but existence.",
+      "textual_tools": [
+        "citation",
+        "exemplum",
+        "myth/symbol"
+      ],
+      "supports_arguments": [
+        "A5"
+      ]
+    },
+    {
+      "move": "ETHOS+CONFESSION: Meta-discursive self-correction—admit the talk’s drift from exactitude to cosmos",
+      "contribution": "Performs intellectual honesty and reveals the hidden gravitational pull between exactitude and infinity (A5).",
+      "text_reference": "He says the talk refuses to be led where he intended: he began with exactitude, not the infinite/cosmos; admits he wanted to speak of geometric forms, symmetries, series, combinatorics, limits, measure.",
+      "full_text_snippet": "He says the talk refuses to be led where he intended: he began with exactitude, not the infinite/cosmos; admits he wanted to speak of geometric forms, symmetries, series, combinatorics, limits, measure.",
+      "textual_tools": [
+        "confession",
+        "contrast"
+      ],
+      "supports_arguments": [
+        "A5",
+        "A4"
+      ]
+    },
+    {
+      "move": "PATHOS+LOGOS: Writing anxiety as vertigo of total possibility (variants/alternatives)",
+      "contribution": "Explains why form and limits are necessary: without them, writing dissolves into destructive omnipotentiality.",
+      "text_reference": "He describes obsession with the relation between an argument and all its possible variants across time/space—“devouring and destructive,” enough to make writing impossible.",
+      "full_text_snippet": "He describes obsession with the relation between an argument and all its possible variants across time/space—“devouring and destructive,” enough to make writing impossible.",
+      "textual_tools": [
+        "confession",
+        "metaphor",
+        "catalog"
+      ],
+      "supports_arguments": [
+        "A5"
+      ]
+    },
+    {
+      "move": "LOGOS: Method against vertigo—impose limits; then confront the vertigo of the infinitesimal detail",
+      "contribution": "Articulates A5’s double abyss (too vast / too small) and positions form as an operational tool.",
+      "text_reference": "He explains his tactic: limit the field, subdivide repeatedly; then a new vertigo arrives—the detail of the detail—drawing him into the infinitely small as earlier he was lost in the infinitely vast.",
+      "full_text_snippet": "He explains his tactic: limit the field, subdivide repeatedly; then a new vertigo arrives—the detail of the detail—drawing him into the infinitely small as earlier he was lost in the infinitely vast.",
+      "textual_tools": [
+        "contrast",
+        "analogy",
+        "confession"
+      ],
+      "supports_arguments": [
+        "A5",
+        "A1"
+      ]
+    },
+    {
+      "move": "ETHOS+LOGOS: Flaubert’s “God is in the detail” reinterpreted via Giordano Bruno’s total infinity",
+      "contribution": "Turns a craft maxim into a metaphysical rationale: the infinite is encountered through finite particulars (detail as access-point).",
+      "text_reference": "He quotes Flaubert, then interprets it through Bruno: infinite universe of innumerable finite worlds; God as totally infinite, wholly present in whole and part—linking detail to totality.",
+      "full_text_snippet": "He quotes Flaubert, then interprets it through Bruno: infinite universe of innumerable finite worlds; God as totally infinite, wholly present in whole and part—linking detail to totality.",
+      "textual_tools": [
+        "citation",
+        "philosophical_reference",
+        "analogy"
+      ],
+      "supports_arguments": [
+        "A5",
+        "A6"
+      ]
+    },
+    {
+      "move": "LOGOS+EXEMPLUM: Zellini/Borges—invective against the infinite, then reversal into the infinitesimal",
+      "contribution": "Calvino supports his reasoning about exactitude and limits by citing Paolo Zellini’s (exemplum) philosophical survey framed by Borges’s logical claim that infinity corrupts concepts, then uses the cited book’s argumentative outcome (logos) to pivot from the infinitely vast to the infinitesimally dense.",
+      "text_reference": "EXACTITUDE (Six Memos for the Next Millennium), p. 69; paragraph beginning “Among the Italian books in the last few years…”",
+      "full_text_snippet": "Among the Italian books in the last few years which I have most often read, reread, and thought about is Paolo Zellini’s Breve storia dell” infinito (Short History of the Infinite, 1980). It opens with Borges’ famous invective against the infinite from “Avatares de la tortuga” (Avatars of the Tortoise)—it is the one concept that corrupts and confuses all others—and then goes on to review all arguments on the subject, with the result that it dissolves and reverses the extension of the infinite into the density of the infinitesimal.",
+      "textual_tools": [
+        "citation",
+        "exemplum",
+        "reversal"
+      ],
+      "supports_arguments": [
+        "A5"
+      ]
+    },
+    {
+      "move": "LOGOS: General thesis—literary formal choices imply a cosmological or mythological model (even when not declared)",
+      "contribution": "Calvino explicitly states the general principle that formal decisions in literary composition entail (and are motivated by) an underlying cosmological or mythological framework, then immediately grounds that claim in a scientific-philosophical account of order/disorder (entropy) to explain why geometric/formal tastes arise.",
+      "text_reference": "Calvino, \"Exactitude\" (Six Memos for the Next Millennium), paragraph beginning “I think that this bond between the formal choices of literary composition...”",
+      "full_text_snippet": "I think that this bond between the formal choices of literary composition and the need for a cosmological model (or else for a general mythological framework) is present even in those authors who do not explicitly declare it. This taste for geometrical composition, of which we could trace a history in world literature starting with Mallarmé, is based on the contrast of order and disorder fundamental to contemporary science. The universe disintegrates into a cloud of heat, it falls inevitably into a vortex of entropy, but within this irreversible process there may be areas of order, portions of the existent that tend toward a form, privileged points in which we seem to discern a design or perspective. A work of literature is one of these minimal portions in which the existent crystallizes into a form, acquires a meaning—not fixed, not definitive, not hardened into a mineral immobility, but alive as an organism.",
+      "textual_tools": [
+        "definition",
+        "philosophical_reference"
+      ],
+      "supports_arguments": [
+        "A5"
+      ]
+    },
+    {
+      "move": "LOGOS + SCIENTIFIC REFERENCE: Entropy/order—literature as a privileged “portion” where form crystallizes",
+      "contribution": "Calvino appeals to contemporary scientific discourse (entropy/heat-death) to argue logically that, even within a general drift toward disorder, localized “areas of order” can emerge; he positions the literary work as one such minimal, privileged portion where the existent crystallizes into form and meaning (alive, not mineral).",
+      "text_reference": "Calvino, “Exactitude,” paragraph spanning pp. 69–70 of the excerpt (begins “This taste for geometrical composition…” and ends “…alive as an organism.”)",
+      "full_text_snippet": "This taste for geometrical composition, of which we could trace a history in world literature starting with Mallarmé, is based on the contrast of order and disorder fundamental to contemporary science. The universe disintegrates into a cloud of heat, it falls inevitably into a vortex of entropy, but within this irreversible process there may be areas of order, portions of the existent that tend toward a form, privileged points in which we seem to discern a design or perspective. A work of literature is one of these minimal portions in which the existent crystallizes into a form, acquires a meaning—not fixed, not definitive, not hardened into a mineral immobility, but alive as an organism.",
+      "textual_tools": [
+        "scientific_reference",
+        "metaphor",
+        "contrast"
+      ],
+      "supports_arguments": [
+        "A5",
+        "A1"
+      ]
+    },
+    {
+      "move": "LOGOS + PARADOX: Poetry as enemy of chance yet daughter of chance; Mallarmé’s dice aphorism",
+      "contribution": "Calvino frames literary exactitude as an ordered crystallization within an entropic universe, then heightens the claim through paradox: poetry opposes chance while originating from it, and he clinches the tension by conceding chance’s ultimate victory via Mallarmé’s “dice throw” line.",
+      "text_reference": "EXACTITUDE, paragraph beginning “This taste for geometrical composition…” (pp. 70–71 in the excerpt)",
+      "full_text_snippet": "This taste for geometrical composition, of which we could trace a history in world literature starting with Mallarmé, is based on the contrast of order and disorder fundamental to contemporary science. The universe disintegrates into a cloud of heat, it falls inevitably into a vortex of entropy, but within this irreversible process there may be areas of order, portions of the existent that tend toward a form, privileged points in which we seem to discern a design or perspective. A work of literature is one of these minimal portions in which the existent crystallizes into a form, acquires a meaning—not fixed, not definitive, not hardened into a mineral immobility, but alive as an organism. Poetry is the great enemy of chance, in spite of also being a daughter of chance and knowing that, in the last resort, chance will win the battle. “Un coup de dés n'abolira jamais le hasard” (One throw of the dice will never annul chance). It is in this context that we should view the reevaluation of logical, geometrical, and metaphysical procedures that prevailed in the figurative arts during the first decades of this century and thereafter in literature.",
+      "textual_tools": [
+        "contrast",
+        "citation",
+        "myth/symbol"
+      ],
+      "supports_arguments": [
+        "A5"
+      ]
+    },
+    {
+      "move": "MYTH/SYMBOL + LOGOS: proposes the crystal as an emblem, then grounds it by naming a cross-linguistic “constellation” of writers associated with this crystalline tendency.",
+      "contribution": "Calvino converts an abstract symbolic claim (the “crystal” as emblem of exactitude) into an argued, comparative literary framework by offering a representative catalog across national traditions, thereby legitimizing the emblem as more than personal preference.",
+      "text_reference": "EXACTITUDE, around pp. 70–71 (in the provided excerpt, immediately after “Un coup de dés n'abolira jamais le hasard”).",
+      "full_text_snippet": "It is in this context that we should view the reevaluation of logical, geometrical, and metaphysical procedures that prevailed in the figurative arts during the first decades of this century and thereafter in literature. The emblem of the crystal might be used to distinguish a whole constellation of poets and writers, very different from one another, such as Paul Valéry in France, Wallace Stevens in the United States, Gottfried Benn in Germany, Fernando Pessoa in Portugal, Ramon Gémez de la Serna in Spain, Massimo Bontempelli in Italy, and Jorge Luis Borges in Argen-\n tina.",
+      "textual_tools": [
+        "myth/symbol",
+        "catalog",
+        "exemplum"
+      ],
+      "supports_arguments": [
+        "A1",
+        "A5"
+      ]
+    },
+    {
+      "move": "LOGOS + SCIENTIFIC REFERENCE: Crystal as bridge between mineral and living matter",
+      "contribution": "Calvino justifies the crystal’s renewed emblematic value by invoking a scientific claim: the processes of crystal “birth and growth” resemble rudimentary biological creatures, making the crystal a logical, quasi-scientific model that links mineral order to living organization.",
+      "text_reference": "EXACTITUDE lecture; paragraph immediately following the list of writers associated with “the emblem of the crystal,” just before the page marker “EXACTITUDE - 71.”",
+      "full_text_snippet": "The crystal, with its precise faceting and its ability to refract light, is the model of perfection that I have always cherished as an emblem, and this predilection has become even more mean- ingful since we have learned that certain properties of the birth and growth of crystals resemble those of the most rudimentary biological creatures, forming a kind of bridge between the mineral world and living matter.",
+      "textual_tools": [
+        "scientific_reference",
+        "analogy",
+        "myth/symbol"
+      ],
+      "supports_arguments": [
+        "A5",
+        "A6"
+      ]
+    },
+    {
+      "move": "LOGOS+MYTH/SYMBOL: Introduces the Piattelli-Palmarini quote framing crystal vs. flame as competing organizational models in the Piaget–Chomsky debate, then explicitly brackets the technical/philosophy-of-science implications to pivot to the symbolic force of the juxtaposition.",
+      "contribution": "Uses an authoritative scientific-logical source (logos) to set up a mythic/emblematic binary (crystal/flame), then redirects attention from disciplinary argument to rhetorical-symbolic meaning, treating the pair as emblematic categories for organizing thought and value.",
+      "text_reference": "EXACTITUDE, pp. 70–71 (paragraph beginning “Among the scientific books into which I poke my nose…” through “my last lecture.”)",
+      "full_text_snippet": "Among the scientific books into which I poke my nose in search of stimulus for the imagination, I recently happened to read that the models for the process of formation of living beings “are best visualized by the crystal on one side (invariance of spe- cific structures) and the flame on the other (constancy of external forms in spite of relentless internal agitation).” I am quoting from Massimo Piattelli-Palmarini’s introduction to the volume de- voted to the debate between Jean Piaget and Noam Chomsky in 1975 at the Centre Royaumont (Language and Learning, 1980, p. 6). The contrasting images of flame and crystal are used to make visible the alternatives offered to biology, and from this pass on to theories of language and the ability to learn. For the moment I will leave aside the implications for the philosophy of science embodied in the positions stated by Piaget, who is for the principle of “order out of noise”—the flame—and Chomsky, who is for the “self-organizing system,” the crystal. What interests me here is the juxtaposition of these two symbols, as in one of those sixteenth-century emblems I mentioned in my last lecture.",
+      "textual_tools": [
+        "scientific_reference",
+        "citation",
+        "myth/symbol",
+        "contrast"
+      ],
+      "supports_arguments": [
+        "A4",
+        "A5"
+      ]
+    },
+    {
+      "move": "PATHOS+ETHOS: Aesthetic-moral amplification—crystal and flame as two beauties and two “moral symbols”",
+      "contribution": "Calvino heightens the crystal/flame contrast into emotionally compelling, value-laden absolutes (“perfect beauty,” “moral symbols”), then grounds his authority by admitting his own bias toward crystal while ethically urging reciprocal respect between the two dispositions (“disciples” of each).",
+      "text_reference": "EXACTITUDE, pp. 71–72 (in the provided excerpt; paragraph beginning “For the moment I will leave aside…” and ending “…lesson of the crystal.”)",
+      "full_text_snippet": "For the moment I will leave aside the implications for the philosophy of science embodied in the positions stated by Piaget, who is for the principle of “order out of noise”—the flame—and Chomsky, who is for the “self-organizing system,” the crystal. What interests me here is the juxtaposition of these two symbols, as in one of those sixteenth-century emblems I mentioned in my last lecture. Crystal and flame: two forms of perfect beauty that we cannot tear our eyes away from, two modes of growth in time, of expenditure of the matter surrounding them, two moral symbols, two absolutes, two categories for classifying facts and ideas, styles and feelings. A short while ago I suggested a “Party of the Crystal” in twentieth-century literature, and 1 think one could draw up a similar list for a “Party of the Flame.” I have always considered myself a partisan of the crystal, but the passage just quoted teaches me not to forget the value of the flame as a way of being, as a mode of existence. In the same way, I would like those who think of themselves as disciples of the flame not to lose sight of the tranquil, arduous lesson of the crystal.",
+      "textual_tools": [
+        "myth/symbol",
+        "contrast",
+        "confession"
+      ],
+      "supports_arguments": [
+        "A5",
+        "A6",
+        "A4"
+      ]
+    },
+    {
+      "move": "ETHOS: Ecumenical exhortation—each party should learn from the other",
+      "contribution": "After aligning himself with the “Party of the Crystal,” Calvino establishes credibility through fair-mindedness and intellectual humility, urging mutual appreciation: crystal partisans must acknowledge flame’s value, while flame partisans should keep the crystal’s disciplined lesson in view.",
+      "text_reference": "EXACTITUDE, p. 71 (paragraph beginning “A short while ago I suggested a ‘Party of the Crystal’…”)",
+      "full_text_snippet": "A short while ago I suggested a “Party of the Crystal” in twentieth-century literature, and 1 think one could draw up a similar list for a “Party of the Flame.” I have always considered myself a partisan of the crystal, but the passage just quoted teaches me not to forget the value of the flame as a way of being, as a mode of existence. In the same way, I would like those who think of themselves as disciples of the flame not to lose sight of the tranquil, arduous lesson of the crystal.",
+      "textual_tools": [
+        "contrast",
+        "concession"
+      ],
+      "supports_arguments": [
+        "A4"
+      ]
+    },
+    {
+      "move": "MYTH/SYMBOL+LOGOS: The city as complex symbol mediating geometry and lived entanglement",
+      "contribution": "Calvino explicitly elevates “the city” to a more complex, capacious symbol that lets him articulate (logically and structurally) the tension between geometric rationality and the messy entanglements of human life, naming Invisible Cities as the work where he concentrates this symbolic method into a multi-routed, non-hierarchical network of texts.",
+      "text_reference": "EXACTITUDE – p. 71 (paragraph beginning “A more complex symbol…”)",
+      "full_text_snippet": "A more complex symbol, which has given me greater possibilities of expressing the tension between geometric rationality and the entanglements of human lives, is that of the city. The book in which I think I managed to say most remains Invisible Cities, because I was able to concentrate all my reflections, experiments, and conjectures on a single symbol; and also because 1 built up a many-faceted structure in which each brief text is close to the others in a series that does not imply logical sequence or a hierarchy, but a network in which one can follow multiple routes and draw multiple, ramified conclusions.",
+      "textual_tools": [
+        "myth/symbol",
+        "analogy"
+      ],
+      "supports_arguments": [
+        "A4",
+        "A5"
+      ]
+    },
+    {
+      "move": "ETHOS+LOGOS: Self-exemplum—Invisible Cities as networked, many-faceted structure",
+      "contribution": "Calvino cites his own book as proof of his compositional principle: he claims authorial success (“managed to say most”) by concentrating thought into a single symbol (the city) and by logically describing the book’s non-hierarchical, networked arrangement of adjacent brief texts that permits multiple reading routes and conclusions.",
+      "text_reference": "EXACTITUDE, near the end of the lecture (around pp. 71–72 in the provided excerpt), beginning “A more complex symbol…”",
+      "full_text_snippet": "A more complex symbol, which has given me greater possibilities of expressing the tension between geometric rationality and the entanglements of human lives, is that of the city. The book in which I think I managed to say most remains Invisible Cities, because I was able to concentrate all my reflections, experiments, and conjectures on a single symbol; and also because 1 built up a many-faceted structure in which each brief text is close to the others in a series that does not imply logical sequence or a hierarchy, but a network in which one can follow multiple routes and draw multiple, ramified conclusions.",
+      "textual_tools": [
+        "exemplum",
+        "definition",
+        "analogy"
+      ],
+      "supports_arguments": [
+        "A1",
+        "A4",
+        "A5"
+      ]
+    },
+    {
+      "move": "LOGOS+EXEMPLUM+REVERSAL: Chessboard episode—abstract reduction to nothingness overturned by material description",
+      "contribution": "Dramatizes A4’s two directions and shows how concrete exactitude can re-enchant an abstract “void,” converting nothingness into readable history.",
+      "text_reference": "He recounts Kublai Khan reducing the empire to chess combinatorics until only the wooden board remains as emblem of nothingness; then Marco Polo’s coup de scène: he describes the specific wood (ebony/maple), ring of drought-year growth, fibers, knot, bud checked by frost, larva pore, gouge marks—flooding the “empty” square with narrative worlds (forests, rafts, docks, women).",
+      "full_text_snippet": "He recounts Kublai Khan reducing the empire to chess combinatorics until only the wooden board remains as emblem of nothingness; then Marco Polo’s coup de scène: he describes the specific wood (ebony/maple), ring of drought-year growth, fibers, knot, bud checked by frost, larva pore, gouge marks—flooding the “empty” square with narrative worlds (forests, rafts, docks, women).",
+      "textual_tools": [
+        "exemplum",
+        "reversal",
+        "metaphor",
+        "catalog"
+      ],
+      "supports_arguments": [
+        "A4",
+        "A1",
+        "A5",
+        "A6"
+      ]
+    },
+    {
+      "move": "LOGOS: Explicit definition—two irreducible directions of exactitude (abstract patterns vs tangible description)",
+      "contribution": "Calvino explicitly defines his concept of exactitude as bifurcating into two distinct, irreducible modes: (1) abstract reduction to formal patterns that enable operations/theorems, and (2) maximally precise verbal rendering of the tangible world—thereby sharpening the logical framework for the rest of the lecture’s argument.",
+      "text_reference": "EXACTITUDE (Six Memos for the Next Millennium), immediately following the chessboard/chess-square episode from Invisible Cities (around pp. 74–75 in the excerpted pagination)",
+      "full_text_snippet": "From the moment I wrote that page it became clear to me that my search for exactitude was branching out in two directions: on the one side, the reduction of secondary events to abstract patterns according to which one can carry out operations and demonstrate theorems; and on the other, the effort made by words to present the tangible aspect of things as precisely as possible.",
+      "textual_tools": [
+        "definition",
+        "contrast"
+      ],
+      "supports_arguments": [
+        "A4",
+        "A1"
+      ]
+    },
+    {
+      "move": "LOGOS: Diagnose limits of both paths—noise of natural language vs fragmentariness against world-density",
+      "contribution": "Calvino explicitly argues that the two drives toward exactitude cannot be fully satisfied: natural language exceeds formal systems by introducing “noise,” while language also fails to match the world’s “density and continuity,” remaining “defective and fragmentary” and thus saying less than experience.",
+      "text_reference": "EXACTITUDE - 75 (immediately after the Invisible Cities chessboard passage; beginning “These are two different drives toward exactitude...”)",
+      "full_text_snippet": "These are two different drives toward exactitude that will never attain com- plete fulfillment, one because “natural” languages always say something more than formalized languages can—natural languages always involve a certain amount of noise that impinges upon the essentiality of the information—and the other because, in representing the density and continuity of the world around us, language is revealed as defective and fragmentary, always saying something less with respect to the sum of what can be experienced. I continually switch back and forth between these two paths, and when I feel I have fully explored the possibilities of one, I rush across to the other, and vice versa.",
+      "textual_tools": [
+        "contrast",
+        "definition",
+        "analogy"
+      ],
+      "supports_arguments": [
+        "A4",
+        "A6"
+      ]
+    },
+    {
+      "move": "ETHOS: Personal method—oscillation between structure and description as ongoing practice",
+      "contribution": "Calvino establishes his authorial credibility by describing his own disciplined, ongoing writing practice: he repeatedly shifts between two complementary methods (abstract structural work vs. concrete descriptive work), using each to counterbalance the limits/exhaustion of the other, and citing his recent descriptive “exercise book” (Mr. Palomar) as evidence of this method in action.",
+      "text_reference": "“EXACTITUDE” lecture, immediately after his explanation of the ‘two different drives toward exactitude’ (around “EXACTITUDE – 75”), beginning “I continually switch back and forth…”",
+      "full_text_snippet": "I continually switch back and forth between these two paths, and when I feel I have fully explored the possibilities of one, I rush across to the other, and vice versa. Thus in the last few years 1 have alternated my exercises in the structure of the story with other exercises in description, today a very neglected art. Like a schoolboy whose homework is to “Describe a giraffe” or “Describe the starry sky,” I applied myself to filling a notebook with such exercises and made a book out of the material. This is Ar. Palomar, which was recently published in English translation (1985). It is a kind of diary dealing with minimal problems of knowledge, ways of establishing relationships with the world, and gratifications and frustrations in the use of both silence and words.",
+      "textual_tools": [
+        "confession",
+        "contrast",
+        "anecdote"
+      ],
+      "supports_arguments": [
+        "A4",
+        "A1"
+      ]
+    },
+    {
+      "move": "LOGOS+ANALOGY: Schoolboy exercise trope—rehabilitate description as a neglected art",
+      "contribution": "He uses a concrete analogy (himself as a schoolboy doing assigned description homework) to give a logical, experiential justification for treating description as disciplined practice and for presenting Mr. Palomar as the product of such exercises—thereby arguing that description, though “very neglected,” is worth reviving through methodical work.",
+      "text_reference": "EXACTITUDE - 75 (paragraph beginning “Thus in the last few years I have alternated…”)",
+      "full_text_snippet": "Thus in the last few years 1 have alternated my exercises in the structure of the story with other exercises in description, today a very neglected art. Like a schoolboy whose homework is to “Describe a giraffe” or “Describe the starry sky,” I applied myself to filling a notebook with such exercises and made a book out of the material. This is Ar. Palomar, which was recently published in English translation (1985). It is a kind of diary dealing with minimal problems of knowledge, ways of establishing relationships with the world, and gratifications and frustrations in the use of both silence and words.",
+      "textual_tools": [
+        "analogy",
+        "exemplum",
+        "anecdote"
+      ],
+      "supports_arguments": [
+        "A1",
+        "A4"
+      ]
+    },
+    {
+      "move": "ETHOS+EXEMPLUM: Poet-models of descriptive exactitude (Williams, Moore, Montale)",
+      "contribution": "Calvino bolsters his authority on “description” and “exactitude” by invoking admired poet-practitioners as exemplary models: Williams for minute visual rendering, Moore for exact descriptive-cum-allegorical bestiary, and Montale for syntactic/formal exactitude (a single eel-shaped sentence) that becomes moral symbol.",
+      "text_reference": "EXACTITUDE, in the section on alternating “exercises in description” (after discussing Mr. Palomar), paragraph beginning “In my quests of this sort I have always borne in mind the practice of poets.”",
+      "full_text_snippet": "In my quests of this sort I have always borne in mind the practice of poets. I think of William Carlos Williams, who describes the leaves of the cyclamen so minutely that we can visualize the flower poised above the leaves he has drawn for us, thereby giving the poem the delicacy of the plant. I think of Marianne Moore who, in depicting her scaly anteater and her nautilus and all the other animals in her bestiary, blends information from zoology books with symbolic and allegorical meanings that make each of her poems a moral fable. And I think also of Eugenio Montale, who may be said to sum up the achievement of both in his poem, “Languilla” This is a poem consisting ofa single very long sentence in the shape of an eel, following the entire life of the eel, and making the eel into a moral symbol.",
+      "textual_tools": [
+        "exemplum",
+        "catalog"
+      ],
+      "supports_arguments": [
+        "A1",
+        "A4",
+        "A6"
+      ]
+    },
+    {
+      "move": "LOGOS+ETHOS: elevates Francis Ponge as an authoritative, exemplary model (“peerless master”) of exactitude by analogizing his project to Lucretius’ De Rerum Natura, thereby legitimizing Calvino’s argument about forcing language toward things.",
+      "contribution": "Uses Ponge’s practice (drafts/approximations as an ‘exercise book’) and the Lucretius comparison to supply a concrete, high-prestige precedent for exactitude as a rigorous struggle to make words match the physical world.",
+      "text_reference": "EXACTITUDE, paragraph beginning “But above all I think of Francis Ponge…,” around pp. 76–77 in the excerpt (immediately after the discussion of Montale’s “Languilla,” and before the comparison with Mallarmé).",
+      "full_text_snippet": "But above all I think of Francis Ponge because, with his little prose poems, he created a genre unique in contemporary literature: that schoolboy’s “exercise book” in which he has to start by practicing arranging his words as an extension of the appearances of the world, and going through a series of tryouts, brouillons, approximations. Ponge for me is a peerless master because the brief texts of Le parti pris des choses (The Purpose of Things) and his other books on similar lines, speaking of a shrimp or a pebble or a cake of soap, give us the best example of a battle to force language to become the language of things, starting from things and returning to us changed, with all the humanity that we have invested in things. Ponge’s declared intention was, by means of his brief texts and their elaborate variants, to compose a new De Rerum Natura. I believe that he may be the Lucretius of our time, reconstructing the physical nature of the world by means of the impalpable, powder-fine dust of words. It seems to me that Ponge’s achievement is on the same level as Mallarmé’s, though in a divergent and complementary direction.",
+      "textual_tools": [
+        "exemplum",
+        "analogy",
+        "metaphor"
+      ],
+      "supports_arguments": [
+        "A2",
+        "A6",
+        "A1"
+      ]
+    },
+    {
+      "move": "LOGOS+CONTRAST: Complementary extremes—Mallarmé’s abstraction/nothingness vs Ponge’s humble irregular forms",
+      "contribution": "Calvino uses a reasoned comparison to set up two divergent but complementary routes to “exactitude”: Mallarmé’s maximal abstraction culminating in nothingness as ultimate substance, versus Ponge’s minute attention to humble, asymmetrical objects whose surfaces reveal infinite variety.",
+      "text_reference": "EXACTITUDE lecture (Six Memos for the Next Millennium), in the passage following Calvino’s discussion of Francis Ponge as a master of descriptive exactitude; the paragraph beginning “It seems to me that Ponge’s achievement is on the same level as Mallarmé’s…” (around pp. 76–77 in many editions).",
+      "full_text_snippet": "It seems to me that Ponge’s achievement is on the same level as Mallarmé’s, though in a divergent and complementary direction. In Mallarmé the word attains the acme of exactitude by reaching the last degree of abstraction and by showing nothingness to be the ultimate substance of the world. In Ponge the world takes the form of the most humble, secondary, and asymmetrical things, and the word is what serves to make us aware of the infinite variety of these irregular, minutely complicated forms.",
+      "textual_tools": [
+        "contrast",
+        "exemplum"
+      ],
+      "supports_arguments": [
+        "A4",
+        "A1",
+        "A5"
+      ]
+    },
+    {
+      "move": "LOGOS+PHILOSOPHICAL REFERENCE: Surface vs depth debate (Hoffmannsthal/Wittgenstein) + Calvino’s moderated dissent",
+      "contribution": "Calvino sets up two opposing theories of the word (absolute substance vs pursuit of surface variety), invokes Hoffmannsthal and Wittgenstein as philosophical authorities for the surface/anti-hidden stance, then qualifies their radical conclusion by asserting a continued search for what is hidden/potential via traces on the surface.",
+      "text_reference": "EXACTITUDE (around pp. 76–77 in the provided excerpt)",
+      "full_text_snippet": "There are those who hold that the word is the way of attaining the substance of the world, the final, unique, and absolute substance. Rather than representing this substance, the word identifies itself with it (so that it is wrong to call the word merely a means to an end): there is the word that knows only itself, and no other knowledge of the world is possible. There are others who regard the use of the word as an unceasing pursuit of things, an approach not to their substance but to their infinite variety, touching on their inexhaustibly multiform surface. As Hoffmannsthal said: “Depth is hidden. Where? On the surface” And Wittgenstein went even further than this: “For what is hidden ... is of no interest to us.” I would not be so drastic. I think we are always searching for something hidden or merely potential or hypothetical, following its traces whenever they appear on the surface. I think our basic mental processes have come down to us through every period of history, ever since the times of our Paleolithic forefathers, who were hunters and gatherers. The word connects the visible trace with the invisible thing, the absent thing, the thing that is desired or feared, like a frail emergency bridge flung over an abyss.",
+      "textual_tools": [
+        "contrast",
+        "citation",
+        "philosophical_reference",
+        "concession"
+      ],
+      "supports_arguments": [
+        "A6"
+      ]
+    },
+    {
+      "move": "MYTH/SYMBOL+ANALOGY: Paleolithic hunter-gatherer model—reading traces toward the absent",
+      "contribution": "Calvino grounds language’s epistemic function in an originary, quasi-mythic anthropology: like Paleolithic hunters tracking signs, we use words to connect visible traces to what is not present (feared/desired). This analogy supports his claim that language, used properly, must approach things with “discretion, attention, and caution,” respecting what remains unsaid.",
+      "text_reference": "EXACTITUDE (paragraph beginning “There are those who hold that the word is the way of attaining the substance of the world...”; in the supplied excerpt this appears just before the Leonardo da Vinci example, around pp. 76–77).",
+      "full_text_snippet": "There are those who hold that the word is the way of attaining the substance of the world, the final, unique, and absolute substance. Rather than representing this substance, the word identifies itself with it (so that it is wrong to call the word merely a means to an end): there is the word that knows only itself, and no other knowledge of the world is possible. There are others who regard the use of the word as an unceasing pursuit of things, an approach not to their substance but to their infinite variety, touching on their inexhaustibly multiform surface. As Hoffmannsthal said: “Depth is hidden. Where? On the surface” And Wittgenstein went even further than this: “For what is hidden ... is of no interest to us.” I would not be so drastic. I think we are always searching for something hidden or merely potential or hypothetical, following its traces whenever they appear on the surface. I think our basic mental processes have come down to us through every period of history, ever since the times of our Paleolithic forefathers, who were hunters and gatherers. The word connects the visible trace with the invisible thing, the absent thing, the thing that is desired or feared, like a frail emergency bridge flung over an abyss. For this reason, the proper use of language, for me personally, is one that enables us to approach things (present or absent) with discretion, attention, and caution, with respect for what things (present or absent) communicate without words.",
+      "textual_tools": [
+        "analogy",
+        "myth/symbol"
+      ],
+      "supports_arguments": [
+        "A6"
+      ]
+    },
+    {
+      "move": "PATHOS + METAPHOR + DEFINITION",
+      "contribution": "Calvino defines the word as a tenuous, urgent link between a visible trace and an invisible/absent/desired/feared reality—“a frail emergency bridge flung over an abyss”—and immediately derives an ethical norm for language: discretion, attention, caution, and respect for what things communicate without words.",
+      "text_reference": "EXACTITUDE (near p. 77 in the provided excerpt), paragraph beginning “I would not be so drastic.”",
+      "full_text_snippet": "I would not be so drastic. I think we are always searching for something hidden or merely potential or hypothetical, following its traces whenever they appear on the surface. I think our basic mental processes have come down to us through every period of history, ever since the times of our Paleolithic forefathers, who were hunters and gatherers. The word connects the visible trace with the invisible thing, the absent thing, the thing that is desired or feared, like a frail emergency bridge flung over an abyss. For this reason, the proper use of language, for me personally, is one that enables us to approach things (present or absent) with discretion, attention, and caution, with respect for what things (present or absent) communicate without words.",
+      "textual_tools": [
+        "metaphor",
+        "definition"
+      ],
+      "supports_arguments": [
+        "A6"
+      ]
+    },
+    {
+      "move": "ETHOS+EXEMPLUM: Leonardo as emblem of the struggle for richer, subtler, more precise expression",
+      "contribution": "Calvino bolsters his authority (ethos) by invoking Leonardo as a paradigmatic, historically revered practitioner whose notebooks document an ongoing battle to make language match knowledge; he then uses Leonardo’s drafting/variants and object- and animal-focused fables as an exemplum that parallels Ponge’s method and supports Calvino’s argument that exactitude is achieved through iterative inquiry rather than a single finished, ‘definitive’ text.",
+      "text_reference": "EXACTITUDE lecture; paragraph beginning “Leonardo da Vinci offers a significant example…” (immediately after the Wittgenstein quote and immediately before “Let us take the fable about fire, for example.”)",
+      "full_text_snippet": "Leonardo da Vinci offers a significant example of the battle with language to capture something that evaded his powers of expression. Leonardo’s codices comprise an extraordinary documentation of struggle with language, a gnarled, spiky language, from which he seeks richer, more subtle, and more precise expression. The various phases in the treatment of an idea—like those of Francis Ponge, who ends by publishing them in sequence because the real work consists not in its definitive form, but in the series of approximations made to attain it—are, for Leonardo as writer, the proof of the effort he invested in writing as an instrument of knowledge; and also of the fact that, in the case of all the books he thought of writing, he was more interested in the process of inquiry than in the completion of a text for publication. From time to time, even the subjects are similar to Ponge’s as in the series of short fables that Leonardo wrote about objects or animals.",
+      "textual_tools": [
+        "exemplum",
+        "analogy",
+        "contrast"
+      ],
+      "supports_arguments": [
+        "A1",
+        "A6"
+      ]
+    },
+    {
+      "move": "LOGOS+EXEMPLUM: Leonardo’s fire fable drafts—detail’s potential infinity",
+      "contribution": "Calvino uses Leonardo as an illustrative case (exemplum) to support a logical claim about exactitude’s double edge: the drive toward ever-more precise description can proliferate without bound. By recounting the three parallel, unfinished drafts—each adding minute particulars—he reasons that even the simplest narrative admits potentially infinite expansion of detail, so exactitude tends toward the infinite (here, via the infinitesimal).",
+      "text_reference": "EXACTITUDE section, Leonardo da Vinci discussion—paragraph beginning “Let us take the fable about fire, for example.”",
+      "full_text_snippet": "Let us take the fable about fire, for example. Leonardo gives us a rapid summary: the fire, offended because the water in the pan is above him, although he is the “higher” element, shoots his flames up and up until the water boils, overflows, and puts him out. Leonardo then elaborates this in three successive drafts, all of them incomplete, written in three parallel columns. Each time he adds some details, describing how, from a little piece of charcoal, a flame bursts through the gaps in the wood, crackling and swelling. But he soon breaks off, as if becoming aware that there is no limit to the minuteness of detail with which one can tell even the simplest story. Even a tale of wood catching fire in the kitchen fireplace can grow from within until it becomes infinite.",
+      "textual_tools": [
+        "exemplum",
+        "catalog",
+        "contrast"
+      ],
+      "supports_arguments": [
+        "A1",
+        "A5",
+        "A6"
+      ]
+    },
+    {
+      "move": "ETHOS+CONTRAST: Leonardo’s ambivalence about words vs drawing; critique of bookish repetition",
+      "contribution": "Calvino grounds his argument about exactitude in an authoritative exemplar (Leonardo), while sharply contrasting (1) drawing’s communicative precision versus the limits of writing for an “omo sanza lettere,” and (2) true inquiry (“inventori e interpreti”) versus derivative, bookish repetition by “men of letters.”",
+      "text_reference": "EXACTITUDE (Six Memos for the Next Millennium), paragraph beginning “Leonardo, ‘omo sanza lettere’ (an unlettered man)…”",
+      "full_text_snippet": "Leonardo, “omo sanza lettere” (an unlettered man), as he described himself, had a difficult relationship with the written word. His knowledge was without equal in all the world, but his ignorance of Latin and grammar prevented him from communicating in writing with the learned men of his time. Certainly he thought he could set down much of his science more clearly in drawings than in words. “O scrittore, con quali lettere scriverai tu con tal perfezione la intera figurazione qual fa qui il disegno?” (O writer, with what letters can you convey the entire figuration with such perfection as drawing gives us here?), he wrote in his notebooks on anatomy. And not just in science but also in philosophy, he was confident he could communicate better by means of painting and drawing. Still he also felt an incessant need to write, to use writing to investigate the world in all its polymorphous manifestations and secrets, and also to give shape to his fantasies, emotions, and rancors—as when he inveighs against men of letters, who were able only to repeat what they had read in the books of others, unlike those who were among the “inventori e interpreti tra la natura e li omini” (inventors and interpreters between nature and men). He therefore wrote more and more. With the passing of the years, he gave up painting and expressed himself through writing and drawing, as if following the thread of a single discourse in drawings and in words, filling his notebooks with his left-handed mirror writing.",
+      "textual_tools": [
+        "citation",
+        "contrast",
+        "exemplum"
+      ],
+      "supports_arguments": [
+        "A6",
+        "A2"
+      ]
+    },
+    {
+      "move": "LOGOS+EXEMPLUM: Codex Atlanticus sea-monster revisions—micro-demonstration of exact word-choice",
+      "contribution": "Calvino uses a concrete textual example (Leonardo’s three successive sentence drafts) to logically demonstrate how exactitude emerges through revision: testing a verb (volteggiare) that weakens the intended effect, then selecting a more fitting verb (solcare) and tightening syntax for rhythm and grandeur (“sure literary judgment”).",
+      "text_reference": "EXACTITUDE lecture — Leonardo da Vinci example, Codex Atlanticus, folio 265 (sea-monster sentence revisions)",
+      "full_text_snippet": "On folio 265 of the Codex Atlanticus, Leonardo begins to jot down evidence to prove a theory of the growth of the earth. After giving examples of buried cities swallowed up by the soil, he goes on to the marine fossils found in the mountains and in particular to certain bones that he supposes must have belonged to an antediluvian sea monster. At this moment his imagination must have been caught by a vision of the immense animal as it was swimming among the waves. At any rate, he turns the page upside down and tries to capture the image of the animal, three times attempting a sentence that will convey all the wonder of that evocation. O quante volte fusti tu veduto in fra Ponde del gonfiato e grande oceano, col setoluto e nero dosso, a guisa di montagna e con grave e superbo andamento! O how many times were you seen among the waves of the great swollen ocean, with your black and bristly back, looming like a mountain, and with grave and stately bearing! Then he tries to give more movement to the monster’s progress by introducing the verb volteggiare (to whirl). E spesse volte eri veduto in fra Ponde del gonfiato e grande oceano, e col superbo e grave moto gir volteggiando in fra 80 \\- EXACTITUDE le marine acque. E con setoluto e nero dosso, a guisa di montagna, quelle vincere e sopraffare! And many times were you seen among the waves of the great swollen ocean, and with stately and grave bearing go swirling in the sea waters. And with your black and bristly back, looming like a mountain, defeating and overwhelming them! But the word volteggiare seems to him to have lessened the impression of grandeur and majesty that he wants to evoke. So he chooses the verb solcare (to furrow) and alters the whole construction of the passage, giving it compactness and rhythm with sure literary judgment: O quante volte fusti tu veduto in fra l'onde del gonfiato e grande oceano, a guisa di montagna quelle vincere e sopraffare, e col setoluto e nero dosso solcare le marine acque, e con superbo e grave andamento! O how many times were you scen among the waves of the great swollen ocean, looming like a mountain, defeating and overwhelming them, and with your black and bristly back furrowing the sea waters, and with stately and grave bearing! His pursuit of the apparition, which is presented almost as a symbol of the solemn force of nature, gives us an inkling of how Leonardo’s imagination worked. I leave you this image at the very end of my talk so that you may carry it in your memories as long as possible, in all its transparency and its mystery.",
+      "textual_tools": [
+        "exemplum",
+        "contrast",
+        "catalog"
+      ],
+      "supports_arguments": [
+        "A1",
+        "A6"
+      ]
+    },
+    {
+      "move": "PATHOS: Closing gesture—offer the final image to memory “in all its transparency and mystery.”",
+      "contribution": "Calvino closes the lecture by directly addressing the audience and bequeathing a vivid, awe-laden image (Leonardo’s sea-monster) as an emotional and mnemonic takeaway—meant to linger in memory as both clear (“transparent”) and enigmatic (“mysterious”).",
+      "text_reference": "End of the EXACTITUDE lecture, concluding sentence of the Leonardo sea-monster passage: “I leave you this image at the very end of my talk so that you may carry it in your memories as long as possible, in all its transparency and its mystery.”",
+      "full_text_snippet": "On folio 265 of the Codex Atlanticus, Leonardo begins to jot down evidence to prove a theory of the growth of the earth. After giving examples of buried cities swallowed up by the soil, he goes on to the marine fossils found in the mountains and in particular to certain bones that he supposes must have belonged to an antediluvian sea monster. At this moment his imagination must have been caught by a vision of the immense animal as it was swimming among the waves. At any rate, he turns the page upside down and tries to capture the image of the animal, three times attempting a sentence that will convey all the wonder of that evocation. O quante volte fusti tu veduto in fra Ponde del gonfiato e grande oceano, col setoluto e nero dosso, a guisa di montagna e con grave e superbo andamento\\! O how many times were you seen among the waves of the great swollen ocean, with your black and bristly back, looming like a mountain, and with grave and stately bearing\\! Then he tries to give more movement to the monster’s progress by introducing the verb volteggiare (to whirl). E spesse volte eri veduto in fra Ponde del gonfiato e grande oceano, e col superbo e grave moto gir volteggiando in fra le marine acque. E con setoluto e nero dosso, a guisa di montagna, quelle vincere e sopraffare\\! And many times were you seen among the waves of the great swollen ocean, and with stately and grave bearing go swirling in the sea waters. And with your black and bristly back, looming like a mountain, defeating and overwhelming them\\! But the word volteggiare seems to him to have lessened the impression of grandeur and majesty that he wants to evoke. So he chooses the verb solcare (to furrow) and alters the whole construction of the passage, giving it compactness and rhythm with sure literary judgment: O quante volte fusti tu veduto in fra l'onde del gonfiato e grande oceano, a guisa di montagna quelle vincere e sopraffare, e col setoluto e nero dosso solcare le marine acque, e con superbo e grave andamento\\! O how many times were you scen among the waves of the great swollen ocean, looming like a mountain, defeating and overwhelming them, and with your black and bristly back furrowing the sea waters, and with stately and grave bearing\\! His pursuit of the apparition, which is presented almost as a symbol of the solemn force of nature, gives us an inkling of how Leonardo’s imagination worked. I leave you this image at the very end of my talk so that you may carry it in your memories as long as possible, in all its transparency and its mystery.",
+      "textual_tools": [
+        "metaphor"
+      ],
+      "supports_arguments": [
+        "A6",
+        "A1"
+      ]
+    }
+  ]
+}
